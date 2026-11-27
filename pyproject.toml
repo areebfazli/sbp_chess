@@ -1,0 +1,47 @@
+[build-system]
+# setup.py only declares the pybind11 C++ extension; all metadata lives here.
+requires = ["setuptools>=77", "pybind11>=3.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbp-chess-engine"
+version = "0.1.0"
+description = "Scenario-Based Programming (bppy) chess engine with a pybind11 C++ alpha-beta search (cpp_search)"
+readme = { text = "SBP chess engine (bppy B-threads) with a C++ alpha-beta search extension.", content-type = "text/plain" }
+# The paper's results were produced with CPython 3.14 (pinned in .python-version).
+requires-python = ">=3.14"
+dependencies = [
+    "bppy>=1.0.4",
+    "chess>=1.11.2",
+    # sbp_engine.llm_commentary (Groq via the OpenAI-compatible client)
+    "openai>=2.36.0,<3",
+    "python-dotenv>=1.2.2",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.0.3"]
+# Extra packages used only by experiments/explanation_eval/ scripts
+# (they also use chess, openai and python-dotenv from the main dependencies).
+experiments = ["requests>=2.34.2", "openpyxl>=3.1"]
+
+[tool.uv]
+# `uv sync` installs everything, so one environment serves the whole repo.
+default-groups = ["dev", "experiments"]
+# Rebuild the in-place C++ extension (cpp_search*.so at the repo root) when its sources change.
+# If the .so is deleted without a source change, uv reuses its cached editable build and
+# `import cpp_search` finds only the cpp_search/ source dir: run
+# `uv sync --reinstall-package sbp-chess-engine` to rebuild it.
+cache-keys = [
+    { file = "pyproject.toml" },
+    { file = "setup.py" },
+    { file = "cpp_search/*.cpp" },
+    { file = "cpp_search/*.h" },
+]
+
+[tool.setuptools]
+# Only the Python package is distributed; cpp_search/ holds C++ sources for the
+# top-level `cpp_search` extension module defined in setup.py.
+packages = ["sbp_engine", "sbp_engine.threads"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

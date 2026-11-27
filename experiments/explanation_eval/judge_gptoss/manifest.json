@@ -1,0 +1,184 @@
+{
+  "created_utc": "2026-09-26T13:40:19Z",
+  "what": "Full GPT-OSS-120B judging: Llama 3.3 70B, Gemma 4 31B, DeepSeek V4 Flash (no main narrator) and ChessGPT, 20 cases x 10 reps each = 800 blinded packets; same rubric, packets and validation as the earlier runs. Case 032 judged, excluded from analysis.",
+  "decisions_file": "chessgpt-verification/DECISIONS.md",
+  "active_host": "akashml",
+  "judge": {
+    "config": {
+      "key": "gptoss120b_akashml_medium",
+      "model": "openai/gpt-oss-120b",
+      "endpoint_tag": "akashml/bf16",
+      "provider_name": "AkashML",
+      "service_tier": null,
+      "price_in_per_m": 0.03,
+      "price_out_per_m": 0.17,
+      "temperature": 0,
+      "max_tokens": 16384,
+      "reasoning_effort": "medium"
+    },
+    "request_template": {
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 16384,
+      "messages": [
+        {
+          "role": "system",
+          "content": "<SYSTEM>"
+        },
+        {
+          "role": "user",
+          "content": "<packet user message>"
+        }
+      ],
+      "provider": {
+        "order": [
+          "akashml/bf16"
+        ],
+        "only": [
+          "akashml/bf16"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": false
+      },
+      "reasoning": {
+        "effort": "medium"
+      },
+      "usage": {
+        "include": true
+      }
+    },
+    "system_prompt_sha256": "b95634d4a807a68de04b9667361082b0afa3f5e17422feff9d9f89ea7d4ba1af",
+    "endpoint_at_freeze": {
+      "name": "AkashML | openai/gpt-oss-120b",
+      "tag": "akashml/bf16",
+      "provider_name": "AkashML",
+      "quantization": "bf16",
+      "pricing": {
+        "prompt": "0.00000003",
+        "completion": "0.00000017",
+        "input_cache_read": "0.00000003",
+        "discount": 0
+      },
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "temperature",
+        "top_p",
+        "top_k",
+        "stop",
+        "seed",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "max_tokens",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "logprobs",
+        "top_logprobs",
+        "tool_choice",
+        "reasoning_effort"
+      ],
+      "status": 0
+    },
+    "all_endpoint_tags": [
+      "akashml/bf16",
+      "coreweave/fp4",
+      "dekallm/bf16",
+      "deepinfra/bf16",
+      "crusoe/bf16",
+      "novita/fp4",
+      "mancer/fp8",
+      "digitalocean",
+      "google-vertex/global",
+      "baseten/fp4",
+      "baseten/fp4",
+      "parasail/fp4",
+      "sambanova",
+      "amazon-bedrock/eu-west-1",
+      "nebius/fp4",
+      "amazon-bedrock",
+      "deepinfra/turbo",
+      "siliconflow/fp8",
+      "phala",
+      "together",
+      "groq",
+      "mara",
+      "deepinfra/fp8",
+      "cerebras/fp16"
+    ],
+    "fallback_host_config": {
+      "key": "gptoss120b_deepinfra_medium",
+      "model": "openai/gpt-oss-120b",
+      "endpoint_tag": "deepinfra/bf16",
+      "provider_name": "DeepInfra",
+      "service_tier": null,
+      "price_in_per_m": 0.037,
+      "price_out_per_m": 0.17,
+      "temperature": 0,
+      "max_tokens": 16384,
+      "reasoning_effort": "medium"
+    },
+    "host_rule": "Pilot 5 packets on AkashML; if refused/unusable at the pilot, switch to DeepInfra bf16 and re-run the pilot there (pilot records kept in superseded/). Never switch hosts after the full run starts."
+  },
+  "seeds": {
+    "packet_shuffle": 2026092608,
+    "pilot": 2026092609,
+    "bootstrap": 2026092603,
+    "permutation": 2026092604,
+    "friedman_permutation": 2026092610
+  },
+  "budget": {
+    "cap_usd": 0.5,
+    "ledger": "gptoss-full/ledger.jsonl"
+  },
+  "packets_sha256": {
+    "gptoss-full/packets/packets.jsonl": "5561a723a0a76d21dd7f2f32cde1297da4780d828299d82d94a9fa6f9392be5c",
+    "gptoss-full/packets/mapping_sealed.json": "511d486aff411f0d761644b3c587d35fda12079ede48efea3eb9b0aa7600d7c9",
+    "gptoss-full/packets/build_report.json": "c355492b1c0da0e3b84d5c97dcd0542e5320d3c1a40378cf44e929c3930a2672",
+    "gptoss-full/packets/pilot_ids.json": "78be734d0bdd91a54685e34f00bef38e394ee8c0713f633bbb09568bf6a5c1e7"
+  },
+  "frozen_scripts_sha256": {
+    "common.py": "bf3f29c7b42eaf12cc15e8e59357667eebef81d02945002e8d9ca962f163ca8e",
+    "old_protocol.py": "c936454d1d85eb4f25ab78c0f2e37806e298c5c1717dfd16f75482996352caf3",
+    "run_reviews.py": "c5e0d383ec5f640523963c425d4941e55b24bdac9715b68f510b610908c6d755",
+    "full_judge.py": "6dddbb74dbf0acb96f2b9bc26951f4110df971e04e00e720905bc15b709ed61c"
+  },
+  "other_scripts_sha256_at_freeze": {
+    "import_chessgpt.py": "48a81859fb8b28d6b4105a13e630162c10e9519abee955fc0e95b7bcc64ed564",
+    "summarize.py": "0c002d414133a041fabb050353204bee0eabfefc15af6d0fe9dfc3d7ff3a388c"
+  },
+  "copied_verbatim_from_repeated10x": [
+    "old_protocol.py",
+    "run_reviews.py",
+    "summarize.py",
+    "import_chessgpt.py"
+  ],
+  "reused_sha256": {
+    "thesis/paper/chessgpt-verification/api-review-v2/evidence.json": "998ef4a5e2fc4cfc2e8b54e49f088323a648a891fed371c97c550b99032b223b",
+    "thesis/paper/chessgpt-verification/api-review-v2/manifest.json": "101889d452b3387ee115715db75e269fb3dc3d15dbc1afa98f63515b03dff6d9",
+    "thesis/paper/eval_cases.csv": "713e695defb5d008217ea3f1eb9f7e425ede482cdcecc84546039a4f06837577",
+    "thesis/paper/chessgpt-verification/test results/Human Evaluation of Explanations.xlsx": "7999ef55872b2ad95f13f9593cbf3f5fba09b7e1ed88bc7cd245a06770f326bd",
+    "thesis/paper/chessgpt-verification/test results/Results10Repetitions.csv": "ef7d73a851c1aedaeec9c61577b3719cba88ab1a8f27684a2458b3e7dd53b174",
+    "thesis/paper/chessgpt-verification/repeated-10x/packets/packets.jsonl": "58353df3020a622887e6fdc9c41eb2a47aea0bafe655406166eb76c67ac97d4b",
+    "thesis/paper/chessgpt-verification/repeated-10x/packets/mapping_sealed.json": "01672623c4b6d79bbf08ccefb1137f145adc39f6e00e95efd835097b09ad6328",
+    "thesis/paper/chessgpt-verification/repeated-10x/generations/ours.jsonl": "36f0efd9a37b02986c8b7150654a7d3bb74204fa2664e578a9a6355b4dcbd967",
+    "thesis/paper/chessgpt-verification/repeated-10x/generations/chessgpt.jsonl": "fbf660f49770513308ea042c8fda011e054b56581c2c94524a243ecc1acc3e7c",
+    "thesis/paper/chessgpt-verification/repeated-10x/manifest.json": "68bc8444dcd68761465a25a5506b693f35d539c78c59a4d19e1d9e26c5420280",
+    "thesis/paper/chessgpt-verification/scripts/run_reviews.py": "af13b2428810198943e53c1a3d4c8f194e97a28e378d8148a0e6ac9da83bf9f9",
+    "thesis/paper/chessgpt-verification/reviews/manifest.json": "fa1cd8c737d1d70787196ce5c13cc780b79b9d7752be81b635e412685c29508b",
+    "thesis/paper/chessgpt-verification/evidence/engine_evidence.json": "6aa7641b4fc02867c0d6640b44a4d1069bd5ea156b8c10da1adca23eb85b98eb",
+    "thesis/paper/chessgpt-verification/narrators-10x/judge-subset/packets/packets.jsonl": "98dbe13e889cb12d6bb66dd6347eb7c22793378f6530b074369b94081c3adbd4",
+    "thesis/paper/chessgpt-verification/narrators-10x/judge-subset/packets/mapping_sealed.json": "f05410a4f2824ec2c0e476f797776d9f0a925e4cbf2b2cedce79cc321f2c5d82",
+    "thesis/paper/chessgpt-verification/narrators-10x/judge-subset-gptoss/packets/packets.jsonl": "c4493d3a569943229f333384333c7b45821044e9ed1cc4bbd47855bd7b6f4ccc",
+    "thesis/paper/chessgpt-verification/narrators-10x/judge-subset-gptoss/packets/mapping_sealed.json": "18b700183e96b109800d7b4d0a8ac097e15349a719b670e9383750bf7c8a242d",
+    "thesis/paper/chessgpt-verification/narrators-10x/judge-subset-gptoss/manifest.json": "5dacc2699a20c6fb657c2eb6927bc1ed754deb2d03feab8ca908c33821b9457f",
+    "thesis/paper/chessgpt-verification/DECISIONS.md": "55263aa3ea249a008f5957b83090709a6e68be445282533c8d0d7b6dd70b5710",
+    "thesis/paper/chessgpt-verification/narrators-10x/generations/gemma_4_31b.jsonl": "2db0996e88deba101b1a14d38ae29a74d2d98a312d96403e932369469babc6d9",
+    "thesis/paper/chessgpt-verification/narrators-10x/generations/deepseek_v4_flash.jsonl": "a7d54d62c71eb57d727e5cafeb365380b53fea00ec1a1c0fc7b40fb59b7cdace"
+  },
+  "amendments": []
+}

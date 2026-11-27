@@ -1,0 +1,476 @@
+{
+  "what": "Four-narrator repeated-generation run (20 cases x 10 reps each), generations only; no judge calls.",
+  "written_utc": "2026-09-26T13:07:09Z",
+  "budget_cap_usd": 0.4,
+  "ledger": {
+    "narrators-10x/ledger.jsonl": "364c8cd63ea1d12a06a9b114a283f10cf022f375dd54afc59b9403c92b4e8ee8"
+  },
+  "ledger_total_usd": 0.0475215,
+  "temperature": 0.4,
+  "max_tokens": "not sent (as in the Llama run); no model required one",
+  "thinking": "OFF for all four narrators (user decision; replaced \"provider default\" for DeepSeek/GLM before any generation)",
+  "transport": {
+    "base_url": "https://openrouter.ai/api/v1",
+    "provider_routing": "order=[tag], only=[tag], allow_fallbacks=false",
+    "retries": "429/5xx only, max 3 attempts, backoff",
+    "stop_all_on": "401/402/403, budget cap",
+    "stop_model_on": "other non-retryable status, served provider/model mismatch, billed cost != pinned endpoint price, reasoning not off",
+    "key": "dotenv thesis_project/.env OPENROUTER_API_KEY; GET /key label ends a06; never saved"
+  },
+  "cases": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "009",
+    "010",
+    "027",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "047"
+  ],
+  "reps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "fallback_cases": [
+    "009",
+    "027",
+    "032",
+    "038",
+    "047"
+  ],
+  "case_032_note": "Selected move \"None\"; generated as in the Llama run (excluded from its analyses)",
+  "prompts": {
+    "byte_identical_to_llama_run": true,
+    "all_pairs_sha256": "2873296fe725b91b9b75d42ee41a2e41a0561ce4ef9690d7c1d9ecd27a427050",
+    "prompt_hashes_file": {
+      "narrators-10x/generations/prompt_hashes.json": "64f35dd58790d2f0a86e1cf4116523b692830b1df3e201c8c550fb6b252b9933"
+    },
+    "narrator_prompts_file": {
+      "narrators-10x/generations/narrator_prompts.json": "c6c0719fa9ccd8a841b89af21583c795901ca9f7fd8d7684d8bed624e7f0cfa6"
+    },
+    "extract_file": {
+      "narrators-10x/generations/narrator_prompt_extract.json": "ed3548470c8d35059ac99fc9ddce00a77db55e725d35e61c81a71e760a7e73b2"
+    },
+    "per_case": {
+      "001": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+        "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+      },
+      "002": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+        "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+      },
+      "003": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "7dc0a69db6fdc5dd8811f2e4476b025673d4d42295a0eebe2ab13fe3a456f934",
+        "pair_sha256": "c4fe19e0ac03310668a4f758998df4c8ea0f41919e03cf2fe987096a4b406f2a"
+      },
+      "004": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "4366b9a6ca11ca2829af43a276365a4c1721e032b16109cd3d3f8f6c060a64a9",
+        "pair_sha256": "c1712e04f9d20f7804295c39de682c9c415a158dcfa55162b29a5cc35c1f21d0"
+      },
+      "005": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "cc76c7e10541eba37132bd757462740cf0a67e93bc23fa527b1448b954f1312f",
+        "pair_sha256": "bc90f5e9dabb467cc2c0c9d104684540460d2477d3ae9cc3db2399d57513cc4f"
+      },
+      "006": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+        "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+      },
+      "007": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "cc76c7e10541eba37132bd757462740cf0a67e93bc23fa527b1448b954f1312f",
+        "pair_sha256": "bc90f5e9dabb467cc2c0c9d104684540460d2477d3ae9cc3db2399d57513cc4f"
+      },
+      "009": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "21f16ae4a40e023bcc41cfb646cff8aba5efc568c18cb1ede48e04d419529aac",
+        "pair_sha256": "2b5180ebba366a3e3fbb3e0e3000a5529a679eb40169ff80f0eafb2b33d6d340"
+      },
+      "010": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "4366b9a6ca11ca2829af43a276365a4c1721e032b16109cd3d3f8f6c060a64a9",
+        "pair_sha256": "c1712e04f9d20f7804295c39de682c9c415a158dcfa55162b29a5cc35c1f21d0"
+      },
+      "027": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "0622c99b19da909eaa656c8a19d1a18245a5268286b9149ac7e2934e61704c15",
+        "pair_sha256": "c7c00f5c71effd5fc249f8464ff8ce23c10fd635a28047dc7ff4d1b200cc0d21"
+      },
+      "031": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "9821c0c4570662df12d7150d7dbccf953b26c055ad4b99d0a1525c96542b97c0",
+        "pair_sha256": "69247c132e51dafe8d9fd329f4ac78ad22fab169bc2efb2081b1186ab67f34cc"
+      },
+      "032": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "6899cd318357941a5066f39ee0db00a1d658190a2b0c466651185608896df8f6",
+        "pair_sha256": "d68d918e38c02cd5db161e9d092077b6fa96d8a20cb9de593b5aa3269bc5e987"
+      },
+      "033": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "252f2e855d0516b9359ef140a07f1edce0afe4635e8ec28a9f40f95679706b6e",
+        "pair_sha256": "7543f3947d56677f5053d8e259140a571b004eb9cab3c79e914bb4bbd07b79d8"
+      },
+      "034": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "46d59c6a3f81990a0608fc3c7e88ebece28b8f3b2206e93c01621e4d7a40edfe",
+        "pair_sha256": "f19d6ca1e365f6cf02c5f332044e5ba473fb0baa013e62d70e4a56a242217cf0"
+      },
+      "035": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "badd9e120967d5cdcf1cc1f94b4eec3b235e1b577635610592aabd6185ad3179",
+        "pair_sha256": "158b3cf6778967268a30797dc14f4dfe8126840c824cf35c5152eed92a36f697"
+      },
+      "036": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "cc76c7e10541eba37132bd757462740cf0a67e93bc23fa527b1448b954f1312f",
+        "pair_sha256": "bc90f5e9dabb467cc2c0c9d104684540460d2477d3ae9cc3db2399d57513cc4f"
+      },
+      "037": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "252f2e855d0516b9359ef140a07f1edce0afe4635e8ec28a9f40f95679706b6e",
+        "pair_sha256": "7543f3947d56677f5053d8e259140a571b004eb9cab3c79e914bb4bbd07b79d8"
+      },
+      "038": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "21f16ae4a40e023bcc41cfb646cff8aba5efc568c18cb1ede48e04d419529aac",
+        "pair_sha256": "2b5180ebba366a3e3fbb3e0e3000a5529a679eb40169ff80f0eafb2b33d6d340"
+      },
+      "039": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+        "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+      },
+      "047": {
+        "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+        "user_sha256": "0622c99b19da909eaa656c8a19d1a18245a5268286b9149ac7e2934e61704c15",
+        "pair_sha256": "c7c00f5c71effd5fc249f8464ff8ce23c10fd635a28047dc7ff4d1b200cc0d21"
+      }
+    }
+  },
+  "inputs_read_only": {
+    "thesis_project/regenerate_final_explanations.py": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+    "paper/chessgpt-verification/inputs/thesis_results_appendix.csv": "527350d41e95e79502355e4cc719e24a7fb8ef00f1d9a274ee3c50bc13b25371",
+    "thesis_project/thesis_results_appendix.csv": "527350d41e95e79502355e4cc719e24a7fb8ef00f1d9a274ee3c50bc13b25371",
+    "paper/eval_cases.csv": "713e695defb5d008217ea3f1eb9f7e425ede482cdcecc84546039a4f06837577",
+    "paper/chessgpt-verification/repeated-10x/generations/narrator_prompts.json": "126ac8b13a4f147d3d29d7628878a7c8761c98a0f568ece8474d2a554c8e208e",
+    "paper/chessgpt-verification/repeated-10x/generations/narrator_prompt_extract.json": "ed3548470c8d35059ac99fc9ddce00a77db55e725d35e61c81a71e760a7e73b2",
+    "paper/chessgpt-verification/repeated-10x/generations/ours.jsonl": "36f0efd9a37b02986c8b7150654a7d3bb74204fa2664e578a9a6355b4dcbd967",
+    "paper/chessgpt-verification/repeated-10x/generations/ours_run_config.json": "6166b0ec0f22e1827db1c94bfb5eb04f05ea02c6dc6552419031c950bd70296d",
+    "paper/chessgpt-verification/repeated-10x/scripts/common.py": "ddf9d32ee8115a940eb6ca5d49ee4baf8a3e2b667df31bd9160526b09af78829",
+    "paper/chessgpt-verification/repeated-10x/scripts/generate_ours.py": "30f58b9fa601b688791a7c7aea800f799f281772a9bd47f5150db38a24f11e8f",
+    "paper/chessgpt-verification/repeated-10x/PROTOCOL.md": "f693075c70d98a376054ffe3f0fb87acea1bdba6d630f63e920905e291fec0ce",
+    "paper/chessgpt-verification/repeated-10x/PLAN.md": "3f3292da730557b9d926a261f69065627d71f1276c51e3a26b28634e99708e6c"
+  },
+  "scripts": {
+    "narrators-10x/scripts/common.py": "b58df5b4a58f6983c5ac076c26c9e2c0098ed9f71268d0b9db95a4009d9f5c97",
+    "narrators-10x/scripts/generate_narrators.py": "bb27f7c795786ed5390a01c0de704229b456312f09ae35b10f1026f65bfd897b",
+    "narrators-10x/scripts/summarize_generations.py": "082479a7987d7173ba7214df817e9f1e14190d89b3c2f861cbeb28f7a77662d0",
+    "narrators-10x/scripts/write_manifest.py": "553e7b11b4c239f2343e4ac9012d286fe1a45e42679e6abb60b4be69b610ded5"
+  },
+  "models": {
+    "deepseek_v4_flash": {
+      "config": {
+        "key": "deepseek_v4_flash",
+        "model": "deepseek/deepseek-v4-flash",
+        "endpoint_tag": "deepinfra/fp8",
+        "provider_name": "DeepInfra",
+        "quantization": "fp8",
+        "price_in_per_m": 0.09,
+        "price_out_per_m": 0.18,
+        "price_cache_read_per_m": 0.018,
+        "temperature": 0.4,
+        "max_tokens": null,
+        "reasoning": {
+          "enabled": false
+        },
+        "reasoning_setting": "off (reasoning: {\"enabled\": false})",
+        "thinking_must_be_off": true
+      },
+      "request_body_template": {
+        "model": "deepseek/deepseek-v4-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "<GEN_SYSTEM>"
+          },
+          {
+            "role": "user",
+            "content": "<user>"
+          }
+        ],
+        "temperature": 0.4,
+        "stream": false,
+        "provider": {
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false
+        },
+        "usage": {
+          "include": true
+        },
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "status": "complete (200/200)",
+      "output": {
+        "narrators-10x/generations/deepseek_v4_flash.jsonl": "a7d54d62c71eb57d727e5cafeb365380b53fea00ec1a1c0fc7b40fb59b7cdace"
+      },
+      "errors": {},
+      "run_config": {
+        "narrators-10x/generations/deepseek_v4_flash_run_config.json": "9957d7f71cf601fbcb67bdba237258e53557a135ece924a6d92bc7ec3342e98c"
+      },
+      "pilot_files": {
+        "narrators-10x/generations/pilot/deepseek_v4_flash__reasoning-enabled_false.jsonl": "ca819c898b4226f2248d23bea74b50f9ea1be2193b1a9253d89fdf61420e3859"
+      },
+      "endpoint_snapshots": {
+        "narrators-10x/generations/endpoints/deepseek_v4_flash_20260926T124126Z.json": "340909c5c28a58096aa8e76154f4667a80df8209b7bb1ec6e61a0de739aac71e",
+        "narrators-10x/generations/endpoints/deepseek_v4_flash_20260926T124822Z.json": "340909c5c28a58096aa8e76154f4667a80df8209b7bb1ec6e61a0de739aac71e"
+      },
+      "providers_served": [
+        "DeepInfra"
+      ],
+      "models_served": [
+        "deepseek/deepseek-v4-flash"
+      ]
+    },
+    "glm_5_3_flash": {
+      "config": {
+        "key": "glm_5_3_flash",
+        "model": "z-ai/glm-5.3-flash",
+        "endpoint_tag": "novita/fp8",
+        "provider_name": "Novita",
+        "quantization": "fp8",
+        "price_in_per_m": 0.1125,
+        "price_out_per_m": 0.375,
+        "price_cache_read_per_m": 0.0225,
+        "temperature": 0.4,
+        "max_tokens": null,
+        "reasoning": {
+          "enabled": false
+        },
+        "reasoning_setting": "off (reasoning: {\"enabled\": false})",
+        "thinking_must_be_off": true
+      },
+      "request_body_template": {
+        "model": "z-ai/glm-5.3-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "<GEN_SYSTEM>"
+          },
+          {
+            "role": "user",
+            "content": "<user>"
+          }
+        ],
+        "temperature": 0.4,
+        "stream": false,
+        "provider": {
+          "order": [
+            "novita/fp8"
+          ],
+          "only": [
+            "novita/fp8"
+          ],
+          "allow_fallbacks": false
+        },
+        "usage": {
+          "include": true
+        },
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "status": "dropped by the user: thinking cannot be disabled on its endpoint; not run",
+      "output": {},
+      "errors": {},
+      "run_config": {},
+      "pilot_files": {
+        "narrators-10x/generations/pilot/glm_5_3_flash__reasoning-effort_none_errors.jsonl": "0fb380b45f96d6e58f4301a7cd7a9e7f75272ecabd361ef16737819a62939f40",
+        "narrators-10x/generations/pilot/glm_5_3_flash__reasoning-enabled_false_errors.jsonl": "f83e411d35236e747156d11c067adb9d865c529b21501cebc592680b93b44753"
+      },
+      "endpoint_snapshots": {
+        "narrators-10x/generations/endpoints/glm_5_3_flash_20260926T124128Z.json": "9073de459cebb1b9841d62f264808442217825918db74d9ab7a3f094c9bd31db",
+        "narrators-10x/generations/endpoints/glm_5_3_flash_20260926T124142Z.json": "e7af39ed4de560f92d0aff2212df39e2d03807c8e9c494f6d0eb35a0274ffa82"
+      },
+      "providers_served": [],
+      "models_served": [],
+      "blocked": "Thinking cannot be turned off on the pinned endpoint novita/fp8: OpenRouter returned HTTP 400 \"Reasoning is mandatory for this endpoint and cannot be disabled.\" for both reasoning:{enabled:false} and reasoning:{effort:\"none\"} (pilot, not billed). Stopped as instructed; no generation made."
+    },
+    "nemotron_3_ultra": {
+      "config": {
+        "key": "nemotron_3_ultra",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "endpoint_tag": "deepinfra/fp4",
+        "provider_name": "DeepInfra",
+        "quantization": "fp4",
+        "price_in_per_m": 0.5,
+        "price_out_per_m": 2.2,
+        "price_cache_read_per_m": 0.1,
+        "temperature": 0.4,
+        "max_tokens": null,
+        "reasoning": {
+          "enabled": false
+        },
+        "reasoning_setting": "off (reasoning: {\"enabled\": false})",
+        "thinking_must_be_off": true
+      },
+      "request_body_template": {
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "<GEN_SYSTEM>"
+          },
+          {
+            "role": "user",
+            "content": "<user>"
+          }
+        ],
+        "temperature": 0.4,
+        "stream": false,
+        "provider": {
+          "order": [
+            "deepinfra/fp4"
+          ],
+          "only": [
+            "deepinfra/fp4"
+          ],
+          "allow_fallbacks": false
+        },
+        "usage": {
+          "include": true
+        },
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "status": "complete (200/200)",
+      "output": {
+        "narrators-10x/generations/nemotron_3_ultra.jsonl": "5df8be95e112fc335a9c454f9d56ca02369ee1f64576ed04a691c60e7cdc3c3c"
+      },
+      "errors": {},
+      "run_config": {
+        "narrators-10x/generations/nemotron_3_ultra_run_config.json": "1e81bf5c62293d698803b0d3d6738fb7c5654298391a1be39b33580b464ca084"
+      },
+      "pilot_files": {
+        "narrators-10x/generations/pilot/nemotron_3_ultra__reasoning-enabled_false.jsonl": "2249d3fa08740d03106108e28bb8903a2ea6dd72ff4a95d07e48b8470279ee9d"
+      },
+      "endpoint_snapshots": {
+        "narrators-10x/generations/endpoints/nemotron_3_ultra_20260926T124124Z.json": "09bb1bb96c21f5f1329d0cb6b36cf16d616d44cd577ea5f963b6afd462789b42",
+        "narrators-10x/generations/endpoints/nemotron_3_ultra_20260926T125007Z.json": "ee49a8694a1433580f395d3822e4434abd2da3e92ed58820a4215d0677a8533a",
+        "narrators-10x/generations/endpoints/nemotron_3_ultra_20260926T125105Z.json": "ee49a8694a1433580f395d3822e4434abd2da3e92ed58820a4215d0677a8533a"
+      },
+      "providers_served": [
+        "DeepInfra"
+      ],
+      "models_served": [
+        "nvidia/nemotron-3-ultra-550b-a55b"
+      ]
+    },
+    "gemma_4_31b": {
+      "config": {
+        "key": "gemma_4_31b",
+        "model": "google/gemma-4-31b-it",
+        "endpoint_tag": "deepinfra/fp8",
+        "provider_name": "DeepInfra",
+        "quantization": "fp8",
+        "price_in_per_m": 0.13,
+        "price_out_per_m": 0.38,
+        "price_cache_read_per_m": null,
+        "temperature": 0.4,
+        "max_tokens": null,
+        "reasoning": {
+          "enabled": false
+        },
+        "reasoning_setting": "off (reasoning: {\"enabled\": false})",
+        "thinking_must_be_off": true
+      },
+      "request_body_template": {
+        "model": "google/gemma-4-31b-it",
+        "messages": [
+          {
+            "role": "system",
+            "content": "<GEN_SYSTEM>"
+          },
+          {
+            "role": "user",
+            "content": "<user>"
+          }
+        ],
+        "temperature": 0.4,
+        "stream": false,
+        "provider": {
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false
+        },
+        "usage": {
+          "include": true
+        },
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "status": "complete (200/200)",
+      "output": {
+        "narrators-10x/generations/gemma_4_31b.jsonl": "2db0996e88deba101b1a14d38ae29a74d2d98a312d96403e932369469babc6d9"
+      },
+      "errors": {
+        "narrators-10x/generations/gemma_4_31b_errors.jsonl": "aaf95097ca5e63a6ee14d1da346455fa44ce54de0d72d1722d55326aa2dfe3b3"
+      },
+      "run_config": {
+        "narrators-10x/generations/gemma_4_31b_run_config.json": "f7f51d69ffce6238d38e46d31f3564ac8ebd964c2be07babddffe1fc006d7a37"
+      },
+      "pilot_files": {
+        "narrators-10x/generations/pilot/gemma_4_31b__reasoning-enabled_false.jsonl": "91e05820872448aab72aad1cfd1dff5fcb697a4960e2381ae862e7820c79413c"
+      },
+      "endpoint_snapshots": {
+        "narrators-10x/generations/endpoints/gemma_4_31b_20260926T124109Z.json": "bacd488f89fcd864e58e0d7de818db08e86e5df5065aff25f99092deac13f504",
+        "narrators-10x/generations/endpoints/gemma_4_31b_20260926T124154Z.json": "00b07ee0d2fcd80b94e888ac51d9ebc2f8aac2bdb4c808612fbd26c15c45d9c7"
+      },
+      "providers_served": [
+        "DeepInfra"
+      ],
+      "models_served": [
+        "google/gemma-4-31b-it"
+      ]
+    }
+  }
+}

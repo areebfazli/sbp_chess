@@ -1,0 +1,47 @@
+{
+  "run_id": "repeated10x-ours-llama33-novita-v1",
+  "narrator": {
+    "key": "llama33_70b_novita",
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "endpoint_tag": "novita/bf16",
+    "provider_name": "Novita",
+    "quantization": "bf16",
+    "price_in_per_m": 0.135,
+    "price_out_per_m": 0.4,
+    "temperature": 0.4,
+    "max_tokens": null
+  },
+  "body_template": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "system",
+        "content": "<GEN_SYSTEM>"
+      },
+      {
+        "role": "user",
+        "content": "<user>"
+      }
+    ],
+    "temperature": 0.4,
+    "stream": false,
+    "provider": {
+      "order": [
+        "novita/bf16"
+      ],
+      "only": [
+        "novita/bf16"
+      ],
+      "allow_fallbacks": false
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "prompt_source_sha256": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+  "appendix_sha256": "527350d41e95e79502355e4cc719e24a7fb8ef00f1d9a274ee3c50bc13b25371",
+  "eval_cases_sha256": "713e695defb5d008217ea3f1eb9f7e425ede482cdcecc84546039a4f06837577",
+  "generate_ours_sha256": "30f58b9fa601b688791a7c7aea800f799f281772a9bd47f5150db38a24f11e8f",
+  "common_sha256": "1c7c4602f211df61a7001428ac058f97bf7d141b05d57f186d75a23d6b51823c",
+  "order": "rep-major (rep 1 all cases, then rep 2, ...)"
+}

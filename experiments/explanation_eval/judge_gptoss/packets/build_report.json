@@ -1,0 +1,71 @@
+{
+  "packets": 800,
+  "per_system": {
+    "llama": 200,
+    "gemma_4_31b": 200,
+    "deepseek_v4_flash": 200,
+    "chessgpt": 200
+  },
+  "shuffle_seed": 2026092608,
+  "pilot_seed": 2026092609,
+  "pilot_ids": [
+    "F665",
+    "F423",
+    "F430",
+    "F366",
+    "F589"
+  ],
+  "evidence_sha256": "998ef4a5e2fc4cfc2e8b54e49f088323a648a891fed371c97c550b99032b223b",
+  "system_prompt_sha256": "b95634d4a807a68de04b9667361082b0afa3f5e17422feff9d9f89ea7d4ba1af",
+  "encoding_parity_verified_on_old_requests": [
+    "A001",
+    "A002",
+    "A004",
+    "A006",
+    "A007",
+    "A008",
+    "A011",
+    "A012",
+    "A013",
+    "A014",
+    "A019",
+    "A023",
+    "A024",
+    "A026",
+    "A027",
+    "A029",
+    "A030",
+    "A034",
+    "A037",
+    "A038"
+  ],
+  "llama_chessgpt_reused_and_rebuild_identical": 400,
+  "existing_packets_byte_identical (judge-subset + judge-subset-gptoss, Nemotron skipped)": 60,
+  "user_chars": {
+    "min": 5291,
+    "max": 7720,
+    "mean": 6959.4425
+  },
+  "leak_check_tokens": [
+    "<|endoftext",
+    "endoftext",
+    "chessgpt",
+    "llama",
+    "\"system\"",
+    "\"ours\"",
+    "waterhorse",
+    "novita",
+    "deepseek",
+    "nemotron",
+    "nvidia",
+    "gemma",
+    "google",
+    "deepinfra",
+    "model_key",
+    "akashml",
+    "groq"
+  ],
+  "leaks": [],
+  "degenerate_runs": 1,
+  "chessgpt_without_eot": 15
+}

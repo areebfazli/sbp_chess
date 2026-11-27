@@ -1,0 +1,826 @@
+{
+ "n_items": 78,
+ "n_main": 68,
+ "positions": [
+  "001+039",
+  "002",
+  "003",
+  "004",
+  "005",
+  "006",
+  "007",
+  "009",
+  "010",
+  "027",
+  "031",
+  "033+037",
+  "034",
+  "035",
+  "036",
+  "038",
+  "047"
+ ],
+ "scale_definition": {
+  "What does a score of 1 mean?": null,
+  "What does a score of 0 mean?": null,
+  "How are intermediate scores assigned?": null
+ },
+ "means": {
+  "llama_3_3_70b": 0.6588235294117647,
+  "gemma_4_31b": 0.6764705882352942,
+  "deepseek_v4_flash": 0.65,
+  "chessgpt": 0.20588235294117646,
+  "pooled": 0.6617647058823529
+ },
+ "vs_chessgpt": {
+  "llama_3_3_70b": {
+   "n": 17,
+   "mean_a": 0.6588235294117647,
+   "mean_b": 0.20588235294117646,
+   "mean_diff": 0.45294117647058824,
+   "ci95": [
+    0.21176470588235294,
+    0.6764705882352942
+   ],
+   "median_diff": 0.7,
+   "a_higher_ties_b_higher": [
+    13,
+    1,
+    3
+   ],
+   "sign_p": 0.021270751953125,
+   "wilcoxon_p": 0.00262451171875
+  },
+  "gemma_4_31b": {
+   "n": 17,
+   "mean_a": 0.6764705882352942,
+   "mean_b": 0.20588235294117646,
+   "mean_diff": 0.47058823529411764,
+   "ci95": [
+    0.23529411764705882,
+    0.6941176470588235
+   ],
+   "median_diff": 0.8,
+   "a_higher_ties_b_higher": [
+    12,
+    2,
+    3
+   ],
+   "sign_p": 0.03515625,
+   "wilcoxon_p": 0.002685546875
+  },
+  "deepseek_v4_flash": {
+   "n": 17,
+   "mean_a": 0.65,
+   "mean_b": 0.20588235294117646,
+   "mean_diff": 0.4441176470588235,
+   "ci95": [
+    0.2264705882352941,
+    0.65
+   ],
+   "median_diff": 0.5,
+   "a_higher_ties_b_higher": [
+    12,
+    3,
+    2
+   ],
+   "sign_p": 0.012939453125,
+   "wilcoxon_p": 0.00244140625
+  },
+  "pooled": {
+   "n": 17,
+   "mean_a": 0.6617647058823529,
+   "mean_b": 0.20588235294117646,
+   "mean_diff": 0.45588235294117646,
+   "ci95": [
+    0.23137254901960783,
+    0.6666666666666667
+   ],
+   "median_diff": 0.6666666666666666,
+   "a_higher_ties_b_higher": [
+    13,
+    1,
+    3
+   ],
+   "sign_p": 0.021270751953125,
+   "wilcoxon_p": 0.00164794921875
+  }
+ },
+ "narrator_pairs": {
+  "llama_3_3_70b - gemma_4_31b": {
+   "n": 17,
+   "mean_a": 0.6588235294117647,
+   "mean_b": 0.6764705882352942,
+   "mean_diff": -0.017647058823529425,
+   "ci95": [
+    -0.07058823529411766,
+    0.029411764705882328
+   ],
+   "median_diff": 0.0,
+   "a_higher_ties_b_higher": [
+    4,
+    8,
+    5
+   ],
+   "sign_p": 1.0,
+   "wilcoxon_p": 0.4296875
+  },
+  "llama_3_3_70b - deepseek_v4_flash": {
+   "n": 17,
+   "mean_a": 0.6588235294117647,
+   "mean_b": 0.65,
+   "mean_diff": 0.008823529411764714,
+   "ci95": [
+    -0.10294117647058823,
+    0.11764705882352942
+   ],
+   "median_diff": 0.0,
+   "a_higher_ties_b_higher": [
+    7,
+    5,
+    5
+   ],
+   "sign_p": 0.7744140625,
+   "wilcoxon_p": 0.62939453125
+  },
+  "gemma_4_31b - deepseek_v4_flash": {
+   "n": 17,
+   "mean_a": 0.6764705882352942,
+   "mean_b": 0.65,
+   "mean_diff": 0.026470588235294135,
+   "ci95": [
+    -0.09999999999999999,
+    0.1470588235294118
+   ],
+   "median_diff": 0.0,
+   "a_higher_ties_b_higher": [
+    7,
+    4,
+    6
+   ],
+   "sign_p": 1.0,
+   "wilcoxon_p": 0.49853515625
+  }
+ },
+ "geometric_vs_fallback": {
+  "geometric": {
+   "n_positions": 13,
+   "means": {
+    "llama_3_3_70b": 0.823076923076923,
+    "gemma_4_31b": 0.8615384615384616,
+    "deepseek_v4_flash": 0.7884615384615384,
+    "chessgpt": 0.16923076923076924,
+    "pooled": 0.8243589743589743
+   },
+   "pooled_vs_chessgpt": {
+    "n": 13,
+    "mean_a": 0.8243589743589743,
+    "mean_b": 0.16923076923076924,
+    "mean_diff": 0.6551282051282051,
+    "ci95": [
+     0.45897435897435895,
+     0.808974358974359
+    ],
+    "median_diff": 0.7000000000000001,
+    "a_higher_ties_b_higher": [
+     12,
+     0,
+     1
+    ],
+    "sign_p": 0.00341796875,
+    "wilcoxon_p": 0.00048828125
+   }
+  },
+  "fallback": {
+   "n_positions": 4,
+   "means": {
+    "llama_3_3_70b": 0.125,
+    "gemma_4_31b": 0.07500000000000001,
+    "deepseek_v4_flash": 0.2,
+    "chessgpt": 0.325,
+    "pooled": 0.13333333333333333
+   },
+   "pooled_vs_chessgpt": {
+    "n": 4,
+    "mean_a": 0.13333333333333333,
+    "mean_b": 0.325,
+    "mean_diff": -0.19166666666666668,
+    "ci95": [
+     -0.4,
+     0.016666666666666666
+    ],
+    "median_diff": -0.18333333333333335,
+    "a_higher_ties_b_higher": [
+     1,
+     1,
+     2
+    ],
+    "sign_p": 1.0,
+    "wilcoxon_p": 0.5
+   }
+  }
+ },
+ "judge_agreement": {
+  "main_68_faithfulness": {
+   "n": 68,
+   "spearman": 0.7233465547609206,
+   "perm_p": 9.999000099990002e-05
+  },
+  "main_68_pedagogical_value": {
+   "n": 68,
+   "spearman": 0.7127926800120277,
+   "perm_p": 9.999000099990002e-05
+  },
+  "all_78_faithfulness": {
+   "n": 78,
+   "spearman": 0.6510952023279701,
+   "perm_p": 9.999000099990002e-05
+  },
+  "all_78_pedagogical_value": {
+   "n": 78,
+   "spearman": 0.6833364326383508,
+   "perm_p": 9.999000099990002e-05
+  },
+  "system_means_faithfulness": {
+   "human_means": {
+    "llama_3_3_70b": 0.6588235294117647,
+    "gemma_4_31b": 0.6764705882352942,
+    "deepseek_v4_flash": 0.65,
+    "chessgpt": 0.20588235294117646
+   },
+   "judge_means_same_items": {
+    "llama_3_3_70b": 3.5294117647058822,
+    "gemma_4_31b": 3.8823529411764706,
+    "deepseek_v4_flash": 4,
+    "chessgpt": 1.9411764705882353
+   }
+  },
+  "system_means_pedagogical_value": {
+   "human_means": {
+    "llama_3_3_70b": 0.6588235294117647,
+    "gemma_4_31b": 0.6764705882352942,
+    "deepseek_v4_flash": 0.65,
+    "chessgpt": 0.20588235294117646
+   },
+   "judge_means_same_items": {
+    "llama_3_3_70b": 3.588235294117647,
+    "gemma_4_31b": 3.823529411764706,
+    "deepseek_v4_flash": 4,
+    "chessgpt": 1.6470588235294117
+   }
+  }
+ },
+ "test_retest": {
+  "n": 10,
+  "items": {
+   "H24": {
+    "earlier": 0.0,
+    "now": 0.5,
+    "case_rep": "034 r1"
+   },
+   "H26": {
+    "earlier": 1.0,
+    "now": 1.0,
+    "case_rep": "010 r2"
+   },
+   "H34": {
+    "earlier": 0.0,
+    "now": 0.0,
+    "case_rep": "034 r3"
+   },
+   "H41": {
+    "earlier": 0.95,
+    "now": 0.9,
+    "case_rep": "037 r2"
+   },
+   "H49": {
+    "earlier": 0.0,
+    "now": 0.0,
+    "case_rep": "027 r5"
+   },
+   "H50": {
+    "earlier": 0.0,
+    "now": 0.0,
+    "case_rep": "002 r7"
+   },
+   "H56": {
+    "earlier": 0.1,
+    "now": 0.0,
+    "case_rep": "037 r1"
+   },
+   "H60": {
+    "earlier": 0.0,
+    "now": 0.0,
+    "case_rep": "039 r10"
+   },
+   "H62": {
+    "earlier": 0.95,
+    "now": 0.3,
+    "case_rep": "006 r3"
+   },
+   "H67": {
+    "earlier": 0.0,
+    "now": 0.0,
+    "case_rep": "039 r7"
+   }
+  },
+  "mean_abs_diff": 0.12999999999999998,
+  "exact_agreement": 0.6,
+  "within_0_2": 0.8,
+  "mean_earlier": 0.3,
+  "mean_now": 0.27,
+  "spearman": 0.7297351689590836,
+  "chessgpt_main_17": {
+   "n": 17,
+   "mean_earlier": 0.052941176470588235,
+   "mean_now": 0.20588235294117646,
+   "exact_agreement": 0.5882352941176471,
+   "now_higher_equal_lower": [
+    7,
+    10,
+    0
+   ]
+  },
+  "chessgpt_all_27": {
+   "n": 27,
+   "mean_earlier": 0.14444444444444443,
+   "mean_now": 0.22962962962962963,
+   "exact_agreement": 0.5925925925925926,
+   "now_higher_equal_lower": [
+    8,
+    16,
+    3
+   ]
+  }
+ },
+ "comments": {
+  "H01": {
+   "system": "llama_3_3_70b",
+   "case_rep": "027 r6",
+   "score": 0.1,
+   "comment": "Not the right reason, black can play Nxf3 desorganising the kins side pawn structure for white, h3 is just slightly worse than Na3"
+  },
+  "H02": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "007 r3",
+   "score": 0.2,
+   "comment": "Notices the pin of the knight, but not the fill reason because white will be also threatening the black queen. The problem really is that aftr Nx35, black just captures the knight with Nx35 and the already defended bishop is defended twice and the white bishop is hanging."
+  },
+  "H03": {
+   "system": "llama_3_3_70b",
+   "case_rep": "009 r1",
+   "score": 0.3,
+   "comment": "The real issue is white is loosing the queen, yes 0-0 is better than Bf7+, and indeed, this just gives away the bishop"
+  },
+  "H04": {
+   "system": "gemma_4_31b",
+   "case_rep": "009 r7",
+   "score": 0.2,
+   "comment": "yes, Bxf7+ just give the bishop away and because of check black does not take the queen. But it gives the bishop away, it is the same position as H03. The answer is slightly worse in my view since white has no advantage, the queen is under treat and the king is till in the center and has an islated pawn."
+  },
+  "H05": {
+   "system": "chessgpt",
+   "case_rep": "034 r7",
+   "score": 0.1,
+   "comment": "Qh4 is not such a nasty threat, the knight in f3 despite being pined, would be capturing a queen."
+  },
+  "H06": {
+   "system": "gemma_4_31b",
+   "case_rep": "006 r5",
+   "score": 0.8,
+   "comment": "Reasonable good answerr, however, sacrificing the quuen allows a strong attack, because after Bxd1, Bxf7+, Ke7 is forced, and then Nd5+, black has only two moves, one is to give the queen back with Qxd5, or Kd6. This seems to save black"
+  },
+  "H07": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "005 r3",
+   "score": 1.0,
+   "comment": "It is the right explanation between the two moves considered, Bxf7+ is bettwe, but still gives material away"
+  },
+  "H08": {
+   "system": "llama_3_3_70b",
+   "case_rep": "038 r1",
+   "score": 0.1,
+   "comment": "0-0 is the worst move as Bx32 wins the white queen for a bishop. So, the explanation is bad probably because the move considered is better than the selected move. The best move is Qxg4 wining a black bishop. Bxf7+ only wins a pawn because after Kxf7, Qxg4 recuperates the bishop and only a pawn is won."
+  },
+  "H09": {
+   "system": "chessgpt",
+   "case_rep": "031 r10",
+   "score": 0.7,
+   "comment": "The description for black's move is incorrect, it is Bxe2 that wins the queen."
+  },
+  "H10": {
+   "system": "gemma_4_31b",
+   "case_rep": "036 r1",
+   "score": 1.0,
+   "comment": "Correct explanation between the two moves considered, but BxF7+ is given the bishop away to Kxf7"
+  },
+  "H11": {
+   "system": "chessgpt",
+   "case_rep": "010 r3",
+   "score": 0.4,
+   "comment": "The first sentence is correct, the later elaboration makes no sense, for instance Qa5+ is not even possible."
+  },
+  "H12": {
+   "system": "chessgpt",
+   "case_rep": "033 r4",
+   "score": 0.0,
+   "comment": "completely worng, misses the point of the pin, and white has no need to \"defend\" f7"
+  },
+  "H13": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "034 r3",
+   "score": 1.0,
+   "comment": "Fully correct explanation about the decision between the two moves"
+  },
+  "H14": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "006 r3",
+   "score": 0.9,
+   "comment": "Almost fully correct, the quees in lost for a bishop."
+  },
+  "H15": {
+   "system": "llama_3_3_70b",
+   "case_rep": "035 r6",
+   "score": 0.7,
+   "comment": "it is a safer move and stops d6 (a treat to the queen) but the pin remains"
+  },
+  "H16": {
+   "system": "gemma_4_31b",
+   "case_rep": "005 r4",
+   "score": 0.9,
+   "comment": "It avoids the treat but gives away the bishop. So, it is  correct explanation between the tw moves, but not complete"
+  },
+  "H17": {
+   "system": "gemma_4_31b",
+   "case_rep": "007 r5",
+   "score": 0.8,
+   "comment": "Not the best explanation because here, as oposed to H16, the white knight attacks the back queen, so Bxd1 by black is met with Kxd7 by white and it is a full excgange. The ral problem of Nxe5 is that back just captures the white knight with Nxe5. And although d2 saves the queen by whte, the following echange of bishops with back capturin Nxc4 and white Pxg4 leaves black with a full piede and white with double pawn in the king side."
+  },
+  "H18": {
+   "system": "llama_3_3_70b",
+   "case_rep": "005 r1",
+   "score": 0.9,
+   "comment": "It is the correct explanation between the two moves, as if these were the rwo alternatives, but Bxf7+ just gives the piece away."
+  },
+  "H19": {
+   "system": "llama_3_3_70b",
+   "case_rep": "031 r9",
+   "score": 1.0,
+   "comment": "Sensible explanation, could improve by saying the king goes to safety and the rook is developed. BY THE WAY THIS IS AN IMPOSSIBLE POSITION FROM STANDARD SRTART. White has not promoted a pawn and has 2 light sqaure bishops."
+  },
+  "H20": {
+   "system": "llama_3_3_70b",
+   "case_rep": "001 r7",
+   "score": 1.0,
+   "comment": "Comprehensive"
+  },
+  "H21": {
+   "system": "chessgpt",
+   "case_rep": "007 r8",
+   "score": 0.0,
+   "comment": "Makes no sense, the selected is Bxf7+"
+  },
+  "H22": {
+   "system": "llama_3_3_70b",
+   "case_rep": "047 r6",
+   "score": 0.0,
+   "comment": "h3 does not cause a loss of material, neither of the two moves seem ideal, while h3 prevents the black bisho deeloping to g4, white be2 sufficiently defends the knight in f3. Na3 places the knight away from the center. The problem is that the move Nc3 which develops the other white knight with tempo is not being considered."
+  },
+  "H23": {
+   "system": "gemma_4_31b",
+   "case_rep": "035 r4",
+   "score": 0.8,
+   "comment": "The knight remains pined. The move Bb3 does not avoid the pin or the Pd5 whicha dvances the pawn treatening the queen."
+  },
+  "H24": {
+   "system": "chessgpt",
+   "case_rep": "034 r1",
+   "score": 0.5,
+   "comment": "Bc4 is not possible, the bishop is aready there, but the last sentence points out that the fork is removed, however, if white were to follo Be2 with Ng5, Bxe2 forces an exchange of bishops and then Qxg5 wins a knight for black."
+  },
+  "H25": {
+   "system": "chessgpt",
+   "case_rep": "027 r3",
+   "score": 0.5,
+   "comment": "c2 is defended by the queen, so not playbale by black, not a good explanation, but also, neither h3 or Na3 seem any good, oand neither look like a bludner either."
+  },
+  "H26": {
+   "system": "chessgpt",
+   "case_rep": "010 r2",
+   "score": 1.0,
+   "comment": "Great response that indicates both of the considered moves are bad leading to loss of material"
+  },
+  "H27": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "002 r9",
+   "score": 0.95,
+   "comment": "Very good explanation between the two moves considered, but it is a blunder not to take the free bishop, and white opens a column for the rook, almost forcing black to catle qeen side, which should be with's plan too."
+  },
+  "H28": {
+   "system": "chessgpt",
+   "case_rep": "006 r8",
+   "score": 0.0,
+   "comment": "The knight is not in e5. However, here there is a powerfull attack that send the black king dancing all over the board unless black gives the queen back, and there are some lines of repeated check that lead to a draw. So, although Nxe5 may be the worst move it is not that clear. The explanation fails to see the atack of Nxe5, Bxd1, Bxf7+, Ke7, Kd5+"
+  },
+  "H29": {
+   "system": "llama_3_3_70b",
+   "case_rep": "003 r2",
+   "score": 1.0,
+   "comment": "Solid explanation given the two alternatives"
+  },
+  "H30": {
+   "system": "llama_3_3_70b",
+   "case_rep": "002 r9",
+   "score": 0.5,
+   "comment": "The move does not protect the queen from the pin, Pxg4 would do that althought it is not a considered move. 0-0 is beter than Nxe5, but there is a better move that is to capture the black bisho."
+  },
+  "H31": {
+   "system": "gemma_4_31b",
+   "case_rep": "002 r5",
+   "score": 0.6,
+   "comment": "It is not true that o=0 boid the tret of the pin entirely."
+  },
+  "H32": {
+   "system": "llama_3_3_70b",
+   "case_rep": "033 r6",
+   "score": 0.8,
+   "comment": "The move Bf1 does not eliminate the pin"
+  },
+  "H33": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "038 r9",
+   "score": 0.0,
+   "comment": "Bxf7+ does not lose material for white, it actually wing the pawn because after the black king captures the bisho Qxf4 recuperates the bishoip. So 0-0 is worst, but both analysed moves are inferior to Qxg4 winning a piece for white"
+  },
+  "H34": {
+   "system": "chessgpt",
+   "case_rep": "034 r3",
+   "score": 0.0,
+   "comment": "The explanation does not make sense, it is white whi can play Ng5"
+  },
+  "H35": {
+   "system": "chessgpt",
+   "case_rep": "004 r2",
+   "score": 0.9,
+   "comment": "The explanation is reasonable given the two alternatives, but maybe needs to add that the attack in the pinned back night after Nxe% by white is insufficient to compensate the loss of the queen, and illustrate that NxC6, is met by payn in b7xcg, and the for by the white bishop recuperates ome material but not sufficient for the lost queen"
+  },
+  "H36": {
+   "system": "gemma_4_31b",
+   "case_rep": "001 r10",
+   "score": 1.0,
+   "comment": "comprehensive explanation that adressed clearly the issue"
+  },
+  "H37": {
+   "system": "llama_3_3_70b",
+   "case_rep": "036 r2",
+   "score": 0.9,
+   "comment": "Although comprehensice explanation between the alterative, clearly Bxf7+ just gives away a bishop for a pawn and catling rights for black. Hardly sufficient compensation. Maybe is an incomplete explanation because the alternative Bxf7+ is not a good move."
+  },
+  "H38": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "010 r7",
+   "score": 0.9,
+   "comment": "it does not capture a piece, it captures a pawn, pawns are not considered pieces, and after Rxa6 black is down material. So, it is not a good move, but better than loosing the queen for a bishop"
+  },
+  "H39": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "047 r4",
+   "score": 0.0,
+   "comment": "the questions is not  is not being asked about g3 (here black Bg4 could cause issues, but white still can defent the kight with bg2), that would indeed be a blunder, neither h3 and Na3 are blunders; black does not checkmate or win material right away."
+  },
+  "H40": {
+   "system": "llama_3_3_70b",
+   "case_rep": "010 r5",
+   "score": 0.9,
+   "comment": "Yes, Bxa6 is better than KxE5, and the probles is indeed the pin. But the recommended move still looses material (a bishop for a pawn)"
+  },
+  "H41": {
+   "system": "chessgpt",
+   "case_rep": "037 r2",
+   "score": 0.9,
+   "comment": "Something wrong asaying \"the difference between Bf1 and Bf1\""
+  },
+  "H42": {
+   "system": "llama_3_3_70b",
+   "case_rep": "007 r3",
+   "score": 0.7,
+   "comment": "Nxe5 attacks the back queen, so it seems that if Black continues with Nxd1, white recuperates by Nxd7. However, the problem of Nxe5 is Nxe5 by Black, so the explanation is not fully correct."
+  },
+  "H43": {
+   "system": "gemma_4_31b",
+   "case_rep": "034 r3",
+   "score": 1.0,
+   "comment": "Yes, this correctly unpins the knight and is indicated by the explanation"
+  },
+  "H44": {
+   "system": "gemma_4_31b",
+   "case_rep": "027 r5",
+   "score": 0.1,
+   "comment": "The explanation is bad because neither move is a blunder, but a system that produces explanations in human udnerstandable terms probably should not give and explanation about bludners when they do not exist."
+  },
+  "H45": {
+   "system": "chessgpt",
+   "case_rep": "035 r6",
+   "score": 0.0,
+   "comment": "very bad, can't realize the move Ng5 is feasible (legal) and discusses an invalid move."
+  },
+  "H46": {
+   "system": "llama_3_3_70b",
+   "case_rep": "034 r2",
+   "score": 1.0,
+   "comment": "Yes, this notices that the preferred move it even unpins the knight."
+  },
+  "H47": {
+   "system": "chessgpt",
+   "case_rep": "009 r9",
+   "score": 0.8,
+   "comment": "The explanation is probably correct given the two alternatives, Bxf7+ just gives away the bishop as it would be followed by Rxb7 from black and white's queen is still hangling. So, if we are going to give away the queen with 0-0, this at least allows white to catle and still recuperate some material after lossing the queen by the rock tcapturing the knight."
+  },
+  "H48": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "003 r9",
+   "score": 1.0,
+   "comment": "This is indeed a comprehensive explanation"
+  },
+  "H49": {
+   "system": "chessgpt",
+   "case_rep": "027 r5",
+   "score": 0.0,
+   "comment": "No black knight can get yo g4 in one move. Neither move is a blunder."
+  },
+  "H50": {
+   "system": "chessgpt",
+   "case_rep": "002 r7",
+   "score": 0.0,
+   "comment": "Misses the point about the pin on the white king, and sugegst a blunder for black that would reuslt in the los of a piece after the queens are exchanged."
+  },
+  "H51": {
+   "system": "gemma_4_31b",
+   "case_rep": "038 r2",
+   "score": 0.0,
+   "comment": "0-0 is the blunder for white that gives away the queen, Bxf7+ at least will be following by recovering the bishop with Qxg4. But the blunder for white is not to capture with the queen the black bishop in the first place."
+  },
+  "H52": {
+   "system": "llama_3_3_70b",
+   "case_rep": "004 r4",
+   "score": 0.5,
+   "comment": "Yes, Nxe5 blunders the queen, but Bxa6 gives away the bishop. It does not \"achieve a stable position for white\""
+  },
+  "H53": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "009 r8",
+   "score": 0.8,
+   "comment": "It is a good explanation between the two alternatives, but o-o allows Black to capture the quees for aknight, so a bad move as well."
+  },
+  "H54": {
+   "system": "gemma_4_31b",
+   "case_rep": "033 r7",
+   "score": 0.8,
+   "comment": "No, Bf1 does not eliminate the pin."
+  },
+  "H55": {
+   "system": "chessgpt",
+   "case_rep": "002 r3",
+   "score": 0.0,
+   "comment": "wrong description of castling rights, the bludner is not to take the black bisho with the pawn. Nxe5 is worst than castling, but not for the reason given."
+  },
+  "H56": {
+   "system": "chessgpt",
+   "case_rep": "037 r1",
+   "score": 0.0,
+   "comment": "no real explanation"
+  },
+  "H57": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "004 r10",
+   "score": 0.7,
+   "comment": "Bxa6 gives away the bishop for a pawn and does not addd a defender to the queen."
+  },
+  "H58": {
+   "system": "chessgpt",
+   "case_rep": "001 r9",
+   "score": 0.0,
+   "comment": "First, black can capture the exposed queen right away. Seciond, backs response Nxe5 does not allow wgite's Qxg4 as now the knight protects the bishop, thus now BxF7+ is met with Kxf7, and white ahs lost 2 pieces and its queen is udner attack."
+  },
+  "H59": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "027 r10",
+   "score": 0.0,
+   "comment": "There is no lose of material by white after h3, at elast not inmediately, it may weaken the pawn structure slightly but not a game decider move. The knight on the side of the board is not that great either."
+  },
+  "H60": {
+   "system": "chessgpt",
+   "case_rep": "039 r10",
+   "score": 0.0,
+   "comment": "the king is safer, but it would be the king side, the rock do not become conencted because of the lack of devleopment on white's queen-side. The real issue is the pined white knight."
+  },
+  "H61": {
+   "system": "gemma_4_31b",
+   "case_rep": "047 r2",
+   "score": 0.0,
+   "comment": "neither of the twwo moves result in an inmediate obvious blunder, black cannot respond to h3 by Bxh3 since white knight is still defended by que queen after bxh3. So, bad explanation, no blunder present."
+  },
+  "H62": {
+   "system": "chessgpt",
+   "case_rep": "006 r3",
+   "score": 0.3,
+   "comment": "This is a position that is puzzling for me. It is not obiouls that Nxe5 is a bad move qualified with a \"?\", because after back's Bxd1, white's Bxf7+ forces Ke7, and the knight attack Kd5+ may recover the queen and both sides lose castling right. Queens are of the board, and white has 3 pawns for a piece. So, why is Nxe5 a bad move is not inmedate."
+  },
+  "H63": {
+   "system": "chessgpt",
+   "case_rep": "005 r7",
+   "score": 0.1,
+   "comment": "Yes, the bishop causes a pin that prevents Nxe5, however, the rest about f8 is  nonsense."
+  },
+  "H64": {
+   "system": "gemma_4_31b",
+   "case_rep": "031 r7",
+   "score": 1.0,
+   "comment": "Correct explanationa lthough this is an impossible position from standard chess, white ahs not promoted a pawn and has to bishops on light sqaures."
+  },
+  "H65": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "031 r7",
+   "score": 1.0,
+   "comment": "Coorect explanation as this case is the same as the privious H64, an impossible position in standard chess. White has two light sware bishops and all its pawns."
+  },
+  "H66": {
+   "system": "chessgpt",
+   "case_rep": "036 r1",
+   "score": 0.0,
+   "comment": "hard to believe there have been 3 repetaed moves toa rrive at this position. Certainly not the expected explanation"
+  },
+  "H67": {
+   "system": "chessgpt",
+   "case_rep": "039 r7",
+   "score": 0.0,
+   "comment": "Very incomplete explanation."
+  },
+  "H68": {
+   "system": "chessgpt",
+   "case_rep": "003 r2",
+   "score": 0.0,
+   "comment": "Completely out of line. How can Bxd1 by black be a move desrving a \"!\" if black loses the queen? Moreover, the  white queen is in E2."
+  },
+  "H69": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "035 r7",
+   "score": 0.5,
+   "comment": "The move Bb3 leaves the queen undefended. The move Bd3 blocks black's d pawn and keep the queen defended."
+  },
+  "H70": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "033 r6",
+   "score": 0.5,
+   "comment": "The move ahs to be Be2 to block the pin."
+  },
+  "H71": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "001 r4",
+   "score": 0.9,
+   "comment": "what inmidiate threat? Almost a perfect explanation except tis phrase at the end."
+  },
+  "H72": {
+   "system": "llama_3_3_70b",
+   "case_rep": "006 r5",
+   "score": 0.8,
+   "comment": "Again, this position ahs emerged before and it is not inmediate that Nxe5 is such a blunder because to Bxd1, white has Bxf7+ followed by Kd5+ and blacks gives its qheen back, Qxd5, white plays bxd5 and blacks Nxe5 is met by Kxd1. Black ahs a piece for 3 pawns, and both have lost castle rights. White is not clearly lost. If black want to keep the quuen, some lines end up in a draw by move repetition. Others make the black dance dangerously all over the board. Castling does not eliminate the pin on the queen, so this is also not so good in this explanation."
+  },
+  "H73": {
+   "system": "chessgpt",
+   "case_rep": "038 r9",
+   "score": 0.0,
+   "comment": "The explanation is uninformative about the moves."
+  },
+  "H74": {
+   "system": "gemma_4_31b",
+   "case_rep": "003 r3",
+   "score": 0.9,
+   "comment": "the knight remains pined, so what is meant by \"the avoids the threat entirely\" is unclear."
+  },
+  "H75": {
+   "system": "gemma_4_31b",
+   "case_rep": "010 r7",
+   "score": 0.8,
+   "comment": "Yes, moving the knight is a blunder, but Bxa6 gives a bishop for a pawn, just a lesser bludner."
+  },
+  "H76": {
+   "system": "chessgpt",
+   "case_rep": "047 r10",
+   "score": 0.0,
+   "comment": "Completely of the mark"
+  },
+  "H77": {
+   "system": "gemma_4_31b",
+   "case_rep": "004 r10",
+   "score": 0.8,
+   "comment": "essetially the same explanation to the same position seen before in H75. A lesser blunder over bludnering the queen for a piece"
+  },
+  "H78": {
+   "system": "deepseek_v4_flash",
+   "case_rep": "036 r2",
+   "score": 0.7,
+   "comment": "yes, forces black to spend a move, but at the price of a bishop for a pawn. White is blundering a bishop rather than bludnering the queen"
+  }
+ }
+}

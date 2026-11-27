@@ -1,0 +1,110 @@
+{
+  "note": "sha256 of each prompt (UTF-8). pair_sha256 = sha256 of json.dumps([system, user], ensure_ascii=False). Every pair was asserted byte-identical to the Llama run (repeated-10x/generations/narrator_prompts.json and all 200 records of ours.jsonl).",
+  "llama_narrator_prompts_json_sha256": "126ac8b13a4f147d3d29d7628878a7c8761c98a0f568ece8474d2a554c8e208e",
+  "llama_ours_jsonl_sha256": "36f0efd9a37b02986c8b7150654a7d3bb74204fa2664e578a9a6355b4dcbd967",
+  "prompt_source_sha256": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+  "byte_identical_to_llama_run": true,
+  "cases": {
+    "001": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+      "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+    },
+    "002": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+      "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+    },
+    "003": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "7dc0a69db6fdc5dd8811f2e4476b025673d4d42295a0eebe2ab13fe3a456f934",
+      "pair_sha256": "c4fe19e0ac03310668a4f758998df4c8ea0f41919e03cf2fe987096a4b406f2a"
+    },
+    "004": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "4366b9a6ca11ca2829af43a276365a4c1721e032b16109cd3d3f8f6c060a64a9",
+      "pair_sha256": "c1712e04f9d20f7804295c39de682c9c415a158dcfa55162b29a5cc35c1f21d0"
+    },
+    "005": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "cc76c7e10541eba37132bd757462740cf0a67e93bc23fa527b1448b954f1312f",
+      "pair_sha256": "bc90f5e9dabb467cc2c0c9d104684540460d2477d3ae9cc3db2399d57513cc4f"
+    },
+    "006": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+      "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+    },
+    "007": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "cc76c7e10541eba37132bd757462740cf0a67e93bc23fa527b1448b954f1312f",
+      "pair_sha256": "bc90f5e9dabb467cc2c0c9d104684540460d2477d3ae9cc3db2399d57513cc4f"
+    },
+    "009": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "21f16ae4a40e023bcc41cfb646cff8aba5efc568c18cb1ede48e04d419529aac",
+      "pair_sha256": "2b5180ebba366a3e3fbb3e0e3000a5529a679eb40169ff80f0eafb2b33d6d340"
+    },
+    "010": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "4366b9a6ca11ca2829af43a276365a4c1721e032b16109cd3d3f8f6c060a64a9",
+      "pair_sha256": "c1712e04f9d20f7804295c39de682c9c415a158dcfa55162b29a5cc35c1f21d0"
+    },
+    "027": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "0622c99b19da909eaa656c8a19d1a18245a5268286b9149ac7e2934e61704c15",
+      "pair_sha256": "c7c00f5c71effd5fc249f8464ff8ce23c10fd635a28047dc7ff4d1b200cc0d21"
+    },
+    "031": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "9821c0c4570662df12d7150d7dbccf953b26c055ad4b99d0a1525c96542b97c0",
+      "pair_sha256": "69247c132e51dafe8d9fd329f4ac78ad22fab169bc2efb2081b1186ab67f34cc"
+    },
+    "032": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "6899cd318357941a5066f39ee0db00a1d658190a2b0c466651185608896df8f6",
+      "pair_sha256": "d68d918e38c02cd5db161e9d092077b6fa96d8a20cb9de593b5aa3269bc5e987"
+    },
+    "033": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "252f2e855d0516b9359ef140a07f1edce0afe4635e8ec28a9f40f95679706b6e",
+      "pair_sha256": "7543f3947d56677f5053d8e259140a571b004eb9cab3c79e914bb4bbd07b79d8"
+    },
+    "034": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "46d59c6a3f81990a0608fc3c7e88ebece28b8f3b2206e93c01621e4d7a40edfe",
+      "pair_sha256": "f19d6ca1e365f6cf02c5f332044e5ba473fb0baa013e62d70e4a56a242217cf0"
+    },
+    "035": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "badd9e120967d5cdcf1cc1f94b4eec3b235e1b577635610592aabd6185ad3179",
+      "pair_sha256": "158b3cf6778967268a30797dc14f4dfe8126840c824cf35c5152eed92a36f697"
+    },
+    "036": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "cc76c7e10541eba37132bd757462740cf0a67e93bc23fa527b1448b954f1312f",
+      "pair_sha256": "bc90f5e9dabb467cc2c0c9d104684540460d2477d3ae9cc3db2399d57513cc4f"
+    },
+    "037": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "252f2e855d0516b9359ef140a07f1edce0afe4635e8ec28a9f40f95679706b6e",
+      "pair_sha256": "7543f3947d56677f5053d8e259140a571b004eb9cab3c79e914bb4bbd07b79d8"
+    },
+    "038": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "21f16ae4a40e023bcc41cfb646cff8aba5efc568c18cb1ede48e04d419529aac",
+      "pair_sha256": "2b5180ebba366a3e3fbb3e0e3000a5529a679eb40169ff80f0eafb2b33d6d340"
+    },
+    "039": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "d3a9ceb5c86eb1fdf157bc23386ff5ee3010f8ea94a78becf71722780110cab9",
+      "pair_sha256": "9a6e81fb546461ccb7ee03e6bae1cc1c274608747e2e099ee6c4ad58123b2bf2"
+    },
+    "047": {
+      "system_sha256": "b1cee6d464cb574674d366fd9b731d0125316a4faa4d682d74a0196f486cc719",
+      "user_sha256": "0622c99b19da909eaa656c8a19d1a18245a5268286b9149ac7e2934e61704c15",
+      "pair_sha256": "c7c00f5c71effd5fc249f8464ff8ce23c10fd635a28047dc7ff4d1b200cc0d21"
+    }
+  },
+  "all_pairs_sha256": "2873296fe725b91b9b75d42ee41a2e41a0561ce4ef9690d7c1d9ecd27a427050"
+}

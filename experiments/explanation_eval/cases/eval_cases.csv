@@ -1,0 +1,21 @@
+Test ID,Category,Starting FEN,Considered Move,Blocked By,Selected Move
+001,Blunder,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5,Nxe5,prevent_tactical_blunders,O-O
+002,Blunder,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N1P/PPPP1PP1/RNBQK2R w KQkq - 0 6,Nxe5,prevent_tactical_blunders,O-O
+003,Blunder,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPPQPPP/RNB1K2R w KQkq - 2 5,Nxe5,prevent_tactical_blunders,O-O
+004,Blunder,r2qkbnr/1pp2ppp/p1n5/1B2p3/3pP1b1/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 6,Nxe5,prevent_tactical_blunders,Bxa6
+005,Blunder,r2qkbnr/ppp2ppp/2n5/4p3/2B1P1b1/3P1N2/PPP2PPP/RNBQK2R w KQkq - 1 5,Nxe5,prevent_tactical_blunders,Bxf7+
+006,Blunder,r2qkbnr/ppp2ppp/2n5/4p3/2B1P1b1/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 2 5,Nxe5,prevent_tactical_blunders,O-O
+007,Blunder,r3kbnr/pppq1ppp/2n5/4p3/2B1P1b1/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 6,Nxe5,prevent_tactical_blunders,Bxf7+
+009,Blunder,r2q1rk1/ppp2ppp/2n5/4p3/2B1P1b1/2nP1N2/P1P2PPP/R1BQK2R w KQ - 0 10,Bxf7+,prevent_tactical_blunders,O-O
+010,Blunder,r2qkbnr/1pp2ppp/p1n5/4p3/2BpP1b1/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 6,Nxe5,prevent_tactical_blunders,Bxa6
+027,Check Override,r1bqkbnr/pppp1ppp/8/4p3/3nP3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 4,h3,prevent_tactical_blunders,Na3
+031,Castling,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPPQPPP/R3KB1R w KQkq - 2 5,Nxe5,prevent_tactical_blunders,O-O-O
+032,Castling,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/8/PPPPQPPP/R1B1K1NR w KQkq - 2 5,Bxf7+,prevent_tactical_blunders,None
+033,Castling,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPP1PPP/RNBQK2R w - - 2 5,Ng5,prevent_tactical_blunders,Bf1
+034,Castling,r2q1rk1/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPP1PPP/RNBQ1RK1 w - - 4 6,Ng5,prevent_tactical_blunders,Be2
+035,Castling,2kr2nr/ppp1qppp/2n5/4p3/1bBpP1b1/5N2/PPPPQPPP/2KR3R w - - 6 8,Ng5,prevent_tactical_blunders,Bb3
+036,Castling,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPP1PPP/RNBQK2R w KQq - 2 5,Nxe5,prevent_tactical_blunders,Bxf7+
+037,Castling,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPP1PPP/RNBQK2R w - - 2 5,Ng5,prevent_tactical_blunders,Bf1
+038,Castling,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/7N/PPPPQPPP/RNB1K2R w KQkq - 2 5,Bxf7+,prevent_tactical_blunders,O-O
+039,Castling,r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5,Nxe5,prevent_tactical_blunders,O-O
+047,Fallback,rnb1kbnr/ppp1pppp/8/3q4/8/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3,h3,prevent_tactical_blunders,Na3

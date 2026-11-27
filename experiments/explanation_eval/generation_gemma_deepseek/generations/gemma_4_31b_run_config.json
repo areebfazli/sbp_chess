@@ -1,0 +1,56 @@
+{
+  "run_id": "narrators10x-gemma_4_31b-v1",
+  "narrator": {
+    "key": "gemma_4_31b",
+    "model": "google/gemma-4-31b-it",
+    "endpoint_tag": "deepinfra/fp8",
+    "provider_name": "DeepInfra",
+    "quantization": "fp8",
+    "price_in_per_m": 0.13,
+    "price_out_per_m": 0.38,
+    "temperature": 0.4,
+    "max_tokens": null,
+    "reasoning": {
+      "enabled": false
+    },
+    "reasoning_setting": "off (reasoning: {\"enabled\": false})",
+    "thinking_must_be_off": true
+  },
+  "body_template": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "system",
+        "content": "<GEN_SYSTEM>"
+      },
+      {
+        "role": "user",
+        "content": "<user>"
+      }
+    ],
+    "temperature": 0.4,
+    "stream": false,
+    "provider": {
+      "order": [
+        "deepinfra/fp8"
+      ],
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false
+    },
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "prompt_source_sha256": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+  "appendix_sha256": "527350d41e95e79502355e4cc719e24a7fb8ef00f1d9a274ee3c50bc13b25371",
+  "eval_cases_sha256": "713e695defb5d008217ea3f1eb9f7e425ede482cdcecc84546039a4f06837577",
+  "prompt_hashes_sha256": "64f35dd58790d2f0a86e1cf4116523b692830b1df3e201c8c550fb6b252b9933",
+  "generate_narrators_sha256": "a98c08fe92bcd08f20bc91bb2df74cc4e80be437f1dbff6c909221bd1f0e205f",
+  "common_sha256": "d6dd4fbae6a3e5a64b93d311e5802f92d642e215993d2c9e0b28528277f49476",
+  "order": "rep-major (rep 1 all cases, then rep 2, ...), up to --workers requests in flight"
+}

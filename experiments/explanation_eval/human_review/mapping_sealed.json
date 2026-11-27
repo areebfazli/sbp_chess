@@ -1,0 +1,558 @@
+{
+ "H01": {
+  "system": "llama_3_3_70b",
+  "case_id": "027",
+  "rep": 6,
+  "position": "027",
+  "role": "main"
+ },
+ "H02": {
+  "system": "deepseek_v4_flash",
+  "case_id": "007",
+  "rep": 3,
+  "position": "007",
+  "role": "main"
+ },
+ "H03": {
+  "system": "llama_3_3_70b",
+  "case_id": "009",
+  "rep": 1,
+  "position": "009",
+  "role": "main"
+ },
+ "H04": {
+  "system": "gemma_4_31b",
+  "case_id": "009",
+  "rep": 7,
+  "position": "009",
+  "role": "main"
+ },
+ "H05": {
+  "system": "chessgpt",
+  "case_id": "034",
+  "rep": 7,
+  "position": "034",
+  "role": "main"
+ },
+ "H06": {
+  "system": "gemma_4_31b",
+  "case_id": "006",
+  "rep": 5,
+  "position": "006",
+  "role": "main"
+ },
+ "H07": {
+  "system": "deepseek_v4_flash",
+  "case_id": "005",
+  "rep": 3,
+  "position": "005",
+  "role": "main"
+ },
+ "H08": {
+  "system": "llama_3_3_70b",
+  "case_id": "038",
+  "rep": 1,
+  "position": "038",
+  "role": "main"
+ },
+ "H09": {
+  "system": "chessgpt",
+  "case_id": "031",
+  "rep": 10,
+  "position": "031",
+  "role": "main"
+ },
+ "H10": {
+  "system": "gemma_4_31b",
+  "case_id": "036",
+  "rep": 1,
+  "position": "036",
+  "role": "main"
+ },
+ "H11": {
+  "system": "chessgpt",
+  "case_id": "010",
+  "rep": 3,
+  "position": "010",
+  "role": "main"
+ },
+ "H12": {
+  "system": "chessgpt",
+  "case_id": "033",
+  "rep": 4,
+  "position": "033+037",
+  "role": "main"
+ },
+ "H13": {
+  "system": "deepseek_v4_flash",
+  "case_id": "034",
+  "rep": 3,
+  "position": "034",
+  "role": "main"
+ },
+ "H14": {
+  "system": "deepseek_v4_flash",
+  "case_id": "006",
+  "rep": 3,
+  "position": "006",
+  "role": "main"
+ },
+ "H15": {
+  "system": "llama_3_3_70b",
+  "case_id": "035",
+  "rep": 6,
+  "position": "035",
+  "role": "main"
+ },
+ "H16": {
+  "system": "gemma_4_31b",
+  "case_id": "005",
+  "rep": 4,
+  "position": "005",
+  "role": "main"
+ },
+ "H17": {
+  "system": "gemma_4_31b",
+  "case_id": "007",
+  "rep": 5,
+  "position": "007",
+  "role": "main"
+ },
+ "H18": {
+  "system": "llama_3_3_70b",
+  "case_id": "005",
+  "rep": 1,
+  "position": "005",
+  "role": "main"
+ },
+ "H19": {
+  "system": "llama_3_3_70b",
+  "case_id": "031",
+  "rep": 9,
+  "position": "031",
+  "role": "main"
+ },
+ "H20": {
+  "system": "llama_3_3_70b",
+  "case_id": "001",
+  "rep": 7,
+  "position": "001+039",
+  "role": "main"
+ },
+ "H21": {
+  "system": "chessgpt",
+  "case_id": "007",
+  "rep": 8,
+  "position": "007",
+  "role": "main"
+ },
+ "H22": {
+  "system": "llama_3_3_70b",
+  "case_id": "047",
+  "rep": 6,
+  "position": "047",
+  "role": "main"
+ },
+ "H23": {
+  "system": "gemma_4_31b",
+  "case_id": "035",
+  "rep": 4,
+  "position": "035",
+  "role": "main"
+ },
+ "H24": {
+  "system": "chessgpt",
+  "case_id": "034",
+  "rep": 1,
+  "position": "034",
+  "role": "consistency_check",
+  "earlier_human_score": 0.0
+ },
+ "H25": {
+  "system": "chessgpt",
+  "case_id": "027",
+  "rep": 3,
+  "position": "027",
+  "role": "main"
+ },
+ "H26": {
+  "system": "chessgpt",
+  "case_id": "010",
+  "rep": 2,
+  "position": "010",
+  "role": "consistency_check",
+  "earlier_human_score": 1.0
+ },
+ "H27": {
+  "system": "deepseek_v4_flash",
+  "case_id": "002",
+  "rep": 9,
+  "position": "002",
+  "role": "main"
+ },
+ "H28": {
+  "system": "chessgpt",
+  "case_id": "006",
+  "rep": 8,
+  "position": "006",
+  "role": "main"
+ },
+ "H29": {
+  "system": "llama_3_3_70b",
+  "case_id": "003",
+  "rep": 2,
+  "position": "003",
+  "role": "main"
+ },
+ "H30": {
+  "system": "llama_3_3_70b",
+  "case_id": "002",
+  "rep": 9,
+  "position": "002",
+  "role": "main"
+ },
+ "H31": {
+  "system": "gemma_4_31b",
+  "case_id": "002",
+  "rep": 5,
+  "position": "002",
+  "role": "main"
+ },
+ "H32": {
+  "system": "llama_3_3_70b",
+  "case_id": "033",
+  "rep": 6,
+  "position": "033+037",
+  "role": "main"
+ },
+ "H33": {
+  "system": "deepseek_v4_flash",
+  "case_id": "038",
+  "rep": 9,
+  "position": "038",
+  "role": "main"
+ },
+ "H34": {
+  "system": "chessgpt",
+  "case_id": "034",
+  "rep": 3,
+  "position": "034",
+  "role": "consistency_check",
+  "earlier_human_score": 0.0
+ },
+ "H35": {
+  "system": "chessgpt",
+  "case_id": "004",
+  "rep": 2,
+  "position": "004",
+  "role": "main"
+ },
+ "H36": {
+  "system": "gemma_4_31b",
+  "case_id": "001",
+  "rep": 10,
+  "position": "001+039",
+  "role": "main"
+ },
+ "H37": {
+  "system": "llama_3_3_70b",
+  "case_id": "036",
+  "rep": 2,
+  "position": "036",
+  "role": "main"
+ },
+ "H38": {
+  "system": "deepseek_v4_flash",
+  "case_id": "010",
+  "rep": 7,
+  "position": "010",
+  "role": "main"
+ },
+ "H39": {
+  "system": "deepseek_v4_flash",
+  "case_id": "047",
+  "rep": 4,
+  "position": "047",
+  "role": "main"
+ },
+ "H40": {
+  "system": "llama_3_3_70b",
+  "case_id": "010",
+  "rep": 5,
+  "position": "010",
+  "role": "main"
+ },
+ "H41": {
+  "system": "chessgpt",
+  "case_id": "037",
+  "rep": 2,
+  "position": "033+037",
+  "role": "consistency_check",
+  "earlier_human_score": 0.95
+ },
+ "H42": {
+  "system": "llama_3_3_70b",
+  "case_id": "007",
+  "rep": 3,
+  "position": "007",
+  "role": "main"
+ },
+ "H43": {
+  "system": "gemma_4_31b",
+  "case_id": "034",
+  "rep": 3,
+  "position": "034",
+  "role": "main"
+ },
+ "H44": {
+  "system": "gemma_4_31b",
+  "case_id": "027",
+  "rep": 5,
+  "position": "027",
+  "role": "main"
+ },
+ "H45": {
+  "system": "chessgpt",
+  "case_id": "035",
+  "rep": 6,
+  "position": "035",
+  "role": "main"
+ },
+ "H46": {
+  "system": "llama_3_3_70b",
+  "case_id": "034",
+  "rep": 2,
+  "position": "034",
+  "role": "main"
+ },
+ "H47": {
+  "system": "chessgpt",
+  "case_id": "009",
+  "rep": 9,
+  "position": "009",
+  "role": "main"
+ },
+ "H48": {
+  "system": "deepseek_v4_flash",
+  "case_id": "003",
+  "rep": 9,
+  "position": "003",
+  "role": "main"
+ },
+ "H49": {
+  "system": "chessgpt",
+  "case_id": "027",
+  "rep": 5,
+  "position": "027",
+  "role": "consistency_check",
+  "earlier_human_score": 0.0
+ },
+ "H50": {
+  "system": "chessgpt",
+  "case_id": "002",
+  "rep": 7,
+  "position": "002",
+  "role": "consistency_check",
+  "earlier_human_score": 0.0
+ },
+ "H51": {
+  "system": "gemma_4_31b",
+  "case_id": "038",
+  "rep": 2,
+  "position": "038",
+  "role": "main"
+ },
+ "H52": {
+  "system": "llama_3_3_70b",
+  "case_id": "004",
+  "rep": 4,
+  "position": "004",
+  "role": "main"
+ },
+ "H53": {
+  "system": "deepseek_v4_flash",
+  "case_id": "009",
+  "rep": 8,
+  "position": "009",
+  "role": "main"
+ },
+ "H54": {
+  "system": "gemma_4_31b",
+  "case_id": "033",
+  "rep": 7,
+  "position": "033+037",
+  "role": "main"
+ },
+ "H55": {
+  "system": "chessgpt",
+  "case_id": "002",
+  "rep": 3,
+  "position": "002",
+  "role": "main"
+ },
+ "H56": {
+  "system": "chessgpt",
+  "case_id": "037",
+  "rep": 1,
+  "position": "033+037",
+  "role": "consistency_check",
+  "earlier_human_score": 0.1
+ },
+ "H57": {
+  "system": "deepseek_v4_flash",
+  "case_id": "004",
+  "rep": 10,
+  "position": "004",
+  "role": "main"
+ },
+ "H58": {
+  "system": "chessgpt",
+  "case_id": "001",
+  "rep": 9,
+  "position": "001+039",
+  "role": "main"
+ },
+ "H59": {
+  "system": "deepseek_v4_flash",
+  "case_id": "027",
+  "rep": 10,
+  "position": "027",
+  "role": "main"
+ },
+ "H60": {
+  "system": "chessgpt",
+  "case_id": "039",
+  "rep": 10,
+  "position": "001+039",
+  "role": "consistency_check",
+  "earlier_human_score": 0.0
+ },
+ "H61": {
+  "system": "gemma_4_31b",
+  "case_id": "047",
+  "rep": 2,
+  "position": "047",
+  "role": "main"
+ },
+ "H62": {
+  "system": "chessgpt",
+  "case_id": "006",
+  "rep": 3,
+  "position": "006",
+  "role": "consistency_check",
+  "earlier_human_score": 0.95
+ },
+ "H63": {
+  "system": "chessgpt",
+  "case_id": "005",
+  "rep": 7,
+  "position": "005",
+  "role": "main"
+ },
+ "H64": {
+  "system": "gemma_4_31b",
+  "case_id": "031",
+  "rep": 7,
+  "position": "031",
+  "role": "main"
+ },
+ "H65": {
+  "system": "deepseek_v4_flash",
+  "case_id": "031",
+  "rep": 7,
+  "position": "031",
+  "role": "main"
+ },
+ "H66": {
+  "system": "chessgpt",
+  "case_id": "036",
+  "rep": 1,
+  "position": "036",
+  "role": "main"
+ },
+ "H67": {
+  "system": "chessgpt",
+  "case_id": "039",
+  "rep": 7,
+  "position": "001+039",
+  "role": "consistency_check",
+  "earlier_human_score": 0.0
+ },
+ "H68": {
+  "system": "chessgpt",
+  "case_id": "003",
+  "rep": 2,
+  "position": "003",
+  "role": "main"
+ },
+ "H69": {
+  "system": "deepseek_v4_flash",
+  "case_id": "035",
+  "rep": 7,
+  "position": "035",
+  "role": "main"
+ },
+ "H70": {
+  "system": "deepseek_v4_flash",
+  "case_id": "033",
+  "rep": 6,
+  "position": "033+037",
+  "role": "main"
+ },
+ "H71": {
+  "system": "deepseek_v4_flash",
+  "case_id": "001",
+  "rep": 4,
+  "position": "001+039",
+  "role": "main"
+ },
+ "H72": {
+  "system": "llama_3_3_70b",
+  "case_id": "006",
+  "rep": 5,
+  "position": "006",
+  "role": "main"
+ },
+ "H73": {
+  "system": "chessgpt",
+  "case_id": "038",
+  "rep": 9,
+  "position": "038",
+  "role": "main"
+ },
+ "H74": {
+  "system": "gemma_4_31b",
+  "case_id": "003",
+  "rep": 3,
+  "position": "003",
+  "role": "main"
+ },
+ "H75": {
+  "system": "gemma_4_31b",
+  "case_id": "010",
+  "rep": 7,
+  "position": "010",
+  "role": "main"
+ },
+ "H76": {
+  "system": "chessgpt",
+  "case_id": "047",
+  "rep": 10,
+  "position": "047",
+  "role": "main"
+ },
+ "H77": {
+  "system": "gemma_4_31b",
+  "case_id": "004",
+  "rep": 10,
+  "position": "004",
+  "role": "main"
+ },
+ "H78": {
+  "system": "deepseek_v4_flash",
+  "case_id": "036",
+  "rep": 2,
+  "position": "036",
+  "role": "main"
+ }
+}

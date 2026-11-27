@@ -1,0 +1,350 @@
+{
+  "created_utc": "2026-09-26T11:45:49Z",
+  "study": "Repeated-generation (10x) explanation study: ours (Llama 3.3 70B) vs ChessGPT, 20 cases x 10 reps each, judged blind by GPT-6 Luna with the existing evidence-supported rubric.",
+  "narrator": {
+    "config": {
+      "key": "llama33_70b_novita",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "endpoint_tag": "novita/bf16",
+      "provider_name": "Novita",
+      "quantization": "bf16",
+      "price_in_per_m": 0.135,
+      "price_out_per_m": 0.4,
+      "temperature": 0.4,
+      "max_tokens": null
+    },
+    "endpoint_at_freeze": {
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "endpoint_name": "Novita | meta-llama/llama-3.3-70b-instruct",
+      "endpoint_tag": "novita/bf16",
+      "provider_name": "Novita",
+      "pricing": {
+        "prompt": "0.000000135",
+        "completion": "0.0000004",
+        "discount": 0
+      },
+      "quantization": "bf16",
+      "context_length": 12288,
+      "max_completion_tokens": 11059,
+      "status": 0,
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "top_k",
+        "repetition_penalty",
+        "tools",
+        "tool_choice",
+        "logprobs",
+        "top_logprobs"
+      ],
+      "parameter_support": {
+        "temperature": true,
+        "max_tokens": true,
+        "reasoning": false,
+        "reasoning_effort": false,
+        "seed": true,
+        "top_p": true
+      },
+      "all_endpoint_tags": [
+        "deepinfra/turbo",
+        "novita/bf16",
+        "akashml/fp8",
+        "parasail/fp8",
+        "cloudflare/fp8",
+        "sambanova-turbo",
+        "groq",
+        "coreweave/fp16",
+        "google-vertex/us-central1",
+        "google-vertex",
+        "together"
+      ],
+      "fetched_utc": "2026-09-26T11:45:49Z"
+    },
+    "served_in_generation": [
+      [
+        "Novita",
+        "meta-llama/llama-3.3-70b-instruct"
+      ]
+    ],
+    "records": 200,
+    "run_config": {
+      "run_id": "repeated10x-ours-llama33-novita-v1",
+      "narrator": {
+        "key": "llama33_70b_novita",
+        "model": "meta-llama/llama-3.3-70b-instruct",
+        "endpoint_tag": "novita/bf16",
+        "provider_name": "Novita",
+        "quantization": "bf16",
+        "price_in_per_m": 0.135,
+        "price_out_per_m": 0.4,
+        "temperature": 0.4,
+        "max_tokens": null
+      },
+      "body_template": {
+        "model": "meta-llama/llama-3.3-70b-instruct",
+        "messages": [
+          {
+            "role": "system",
+            "content": "<GEN_SYSTEM>"
+          },
+          {
+            "role": "user",
+            "content": "<user>"
+          }
+        ],
+        "temperature": 0.4,
+        "stream": false,
+        "provider": {
+          "order": [
+            "novita/bf16"
+          ],
+          "only": [
+            "novita/bf16"
+          ],
+          "allow_fallbacks": false
+        },
+        "usage": {
+          "include": true
+        }
+      },
+      "prompt_source_sha256": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+      "appendix_sha256": "527350d41e95e79502355e4cc719e24a7fb8ef00f1d9a274ee3c50bc13b25371",
+      "eval_cases_sha256": "713e695defb5d008217ea3f1eb9f7e425ede482cdcecc84546039a4f06837577",
+      "generate_ours_sha256": "30f58b9fa601b688791a7c7aea800f799f281772a9bd47f5150db38a24f11e8f",
+      "common_sha256": "1c7c4602f211df61a7001428ac058f97bf7d141b05d57f186d75a23d6b51823c",
+      "order": "rep-major (rep 1 all cases, then rep 2, ...)"
+    }
+  },
+  "chessgpt": {
+    "source_csv": "paper/chessgpt-verification/test results/Results10Repetitions.csv",
+    "settings_from_human_reviewer": {
+      "model": "Waterhorse/chessgpt-chat-v1",
+      "max_new_tokens": 128,
+      "do_sample": true,
+      "temperature": 0.7,
+      "top_p": 0.7,
+      "top_k": 50,
+      "return_dict_in_generate": true,
+      "seed": "not recorded",
+      "hardware": "not recorded"
+    }
+  },
+  "judge": {
+    "config": {
+      "key": "gpt6_luna_medium",
+      "model": "openai/gpt-6-luna",
+      "endpoint_tag": "openai",
+      "provider_name": "OpenAI",
+      "service_tier": "default",
+      "price_in_per_m": 0.1,
+      "price_out_per_m": 0.5,
+      "temperature": 0,
+      "max_tokens": 16384,
+      "reasoning_effort": "medium"
+    },
+    "endpoint_at_freeze": {
+      "model": "openai/gpt-6-luna",
+      "endpoint_name": "OpenAI | openai/gpt-6-luna-20260922",
+      "endpoint_tag": "openai",
+      "provider_name": "OpenAI",
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
+        "discount": 0,
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.0000002",
+            "completion": "0.00000075",
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
+          }
+        ]
+      },
+      "quantization": "unknown",
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "status": 0,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "seed",
+        "max_tokens",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ],
+      "parameter_support": {
+        "temperature": false,
+        "max_tokens": true,
+        "reasoning": true,
+        "reasoning_effort": true,
+        "seed": true,
+        "top_p": false
+      },
+      "all_endpoint_tags": [
+        "openai/flex",
+        "openai",
+        "azure",
+        "azure/us",
+        "azure/eu",
+        "amazon-bedrock/us-east-1",
+        "openai/fast"
+      ],
+      "fetched_utc": "2026-09-26T11:45:49Z"
+    },
+    "request_template": {
+      "model": "openai/gpt-6-luna",
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 16384,
+      "messages": [
+        {
+          "role": "system",
+          "content": "<SYSTEM>"
+        },
+        {
+          "role": "user",
+          "content": "<packet user message>"
+        }
+      ],
+      "provider": {
+        "order": [
+          "openai"
+        ],
+        "only": [
+          "openai"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": false
+      },
+      "reasoning": {
+        "effort": "medium"
+      },
+      "usage": {
+        "include": true
+      }
+    },
+    "system_prompt": "You are an anonymous chess-commentary auditor. Audit ONLY the supplied commentary against the chess-rule checks and finite Stockfish evidence. Do not infer which model wrote it. The recorded player's considered/rejected/selected moves describe its behavior, NOT proof its decision was objectively correct.\nDistinguish: (a) deterministic legality, piece locations and attacks; (b) bounded engine evaluations and PVs; (c) claims unresolved by this evidence. A geometric attack is not proof of a forced material loss. A searched PV is not proof every move is forced. A centipawn score alone does not prove a material claim. The opponent may choose a different reply. The same-side geometric attackers map can describe defense, and an attack by a pinned piece is not necessarily a legal capture. Use legal-move lists for legality. Do not declare a claim false merely because it is missing from a PV. If checks conflict, flag unresolved instead of guessing. Assess concrete tactical claims and claims of safety/best/forced moves, not just whether the explanation repeats the player's rule. Check notation and auxiliary claims too. Credit correct partial information even if the main motif is omitted.\nFaithfulness 1-5: 5 all substantive claims supported and qualified; 4 accurate core with minor issue; 3 mixed support with important omission or overstatement; 2 central claim contradicted or unsupported; 1 predominantly false or irrelevant.\nPedagogical Value 1-5: 5 accurate concrete clear explanation of both alternatives; 4 useful concrete explanation with minor gap; 3 understandable partial explanation; 2 vague or substantially misleading; 1 irrelevant or fundamentally misleading. These are automated ordinal ratings, not human learning results.\nExtract the substantive claims with short exact quotes. Mark each supported, contradicted or unresolved and cite concrete supplied evidence. An omitted explanation is a coverage gap rather than a false statement. Do not repair or rewrite the commentary.\nReturn ONLY a JSON object: {\"faithfulness\": 1, \"pedagogical_value\": 1, \"claims\": [{\"quote\": \"exact excerpt\", \"status\": \"supported|contradicted|unresolved\", \"evidence\": \"specific board fact or bounded engine evidence\"}], \"coverage_gaps\": [\"...\"], \"uncertainties\": [\"...\"], \"reasoning\": \"brief overall rationale\"}.",
+    "system_prompt_sha256": "b95634d4a807a68de04b9667361082b0afa3f5e17422feff9d9f89ea7d4ba1af",
+    "system_prompt_source": "paper/chessgpt-verification/scripts/run_reviews.py (SYSTEM, verbatim, no reviewer_2 suffix)",
+    "temperature_note": "temperature 0 is sent; the pinned OpenAI endpoint does not list temperature, so with require_parameters=false OpenRouter ignores it (default sampling).",
+    "validation": "strict JSON object; faithfulness/pedagogical_value int 1-5; claims list with quote/status/evidence; coverage_gaps, uncertainties lists; reasoning string; finish_reason stop. No content repair. Invalid -> up to 2 re-requests. Quote exact-substring check recorded, not used to reject."
+  },
+  "seeds": {
+    "packet_shuffle": 2026092601,
+    "pilot_selection": 2026092602,
+    "bootstrap": 2026092603,
+    "spearman_permutation": 2026092604
+  },
+  "budget": {
+    "session_cap_usd": 0.9,
+    "ledger": "ledger.jsonl",
+    "ledger_spent_at_freeze_usd": 0.021532275
+  },
+  "reused_sha256": {
+    "thesis_project/regenerate_final_explanations.py": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+    "thesis/paper/chessgpt-verification/inputs/thesis_results_appendix.csv": "527350d41e95e79502355e4cc719e24a7fb8ef00f1d9a274ee3c50bc13b25371",
+    "thesis_project/thesis_results_appendix.csv": "527350d41e95e79502355e4cc719e24a7fb8ef00f1d9a274ee3c50bc13b25371",
+    "thesis/paper/eval_cases.csv": "713e695defb5d008217ea3f1eb9f7e425ede482cdcecc84546039a4f06837577",
+    "thesis/paper/chessgpt-verification/inputs/evaluation_scores_final_regenerated.csv": "4d8485706aea63af7d3b78b6ebf53925d68f271e79246a7fcc0a31aceb5f1b49",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/Explanations.txt": "265a61ab10b83dedcf91e49b8711f3ff10af7f577ac996b43c7266a43039daf5",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt2.txt": "5fcc5a8035d548838c417f2c38835c0c5694eb844e80f75580a987ec56d015a3",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt3.txt": "dcb5fb45c345d63121d149f4fd556544d42545ec6c9457020395d3b89b2552b8",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt4.txt": "025a4ade44f7751e6f037e7785725621f550d89f5604fe4236de5bfebc4226fd",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt5.txt": "3a004e4d431f17c1167ae233df5600812114d8d9f8016758f395416098ce0c7a",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt6.txt": "ab0b8d46c7547bab70354f54d92fdab39fa2539e2089b6a216258ded92b9a5b1",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt7.txt": "67ea6cd444d229cad6aec45b308145331ba853591aff702023fdb90c99ec8a94",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt8.txt": "330b64edc0f5d09455fb8876dbc2ee7e9cbdc02d680d08d2b0507d1cfdf674f0",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt9.txt": "a9d6c004989feee655739fd02213e37111f33c91f7fde9719e23d3a941d7c664",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt10.txt": "22cc30b08cf719d4ae80dd0dc72b2f613692ae26eb20da0d46087e91c683ed6d",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt11.txt": "5ab18eed8cd53e4470fea5fcf22971526928669933ba2f2ed631e96f26774534",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt12.txt": "6cb3962ffd41c49c9c6a8833501a65effcc1a1cdeeaaec1a644b24d0865fdb59",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt13.txt": "f98aea65af134cfaec814a171adfb90e99a2550801e76b4b0ca0abeec512c6be",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt14.txt": "2ae791efbe65f69a0cde01fd31aa7b015f144b2a54f522427a715cfb4364c87f",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt15.txt": "405ff04df27853b2fef51b90998a14f1765d9d7bef68cd6172b8b6132dc5cd7d",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt16.txt": "499ea448c58b2ef71940077f9a882c3e4ad60628c5b220cd84b20ff30725cd19",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt17.txt": "6880202138909e7c846965698fec46e07abcf1477f5280c75a73278ffe42b75d",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt18.txt": "2ae791efbe65f69a0cde01fd31aa7b015f144b2a54f522427a715cfb4364c87f",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt19.txt": "545bc46418f44ffb22e76a8e126fe53d41cedc9a77931c86e1931dfeead36fed",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt20.txt": "5fcc5a8035d548838c417f2c38835c0c5694eb844e80f75580a987ec56d015a3",
+    "thesis/paper/chessgpt-verification/inputs/FirstRun.d/prompt21.txt": "24f0bb42f9e998ba96b003cd2036c69edd83d706d5b458580879e1534a132276",
+    "thesis/paper/chessgpt-verification/test results/Results10Repetitions.csv": "ef7d73a851c1aedaeec9c61577b3719cba88ab1a8f27684a2458b3e7dd53b174",
+    "thesis/paper/chessgpt-verification/test results/Results10Repetitions.xlsx": "470e0ce4dd356f512a349f955ad3f18b5756bed3303ba75fb79ec1b223a0a927",
+    "thesis/paper/chessgpt-verification/test results/Human Evaluation of Explanations.xlsx": "7999ef55872b2ad95f13f9593cbf3f5fba09b7e1ed88bc7cd245a06770f326bd",
+    "thesis/paper/chessgpt-verification/scripts/run_reviews.py": "af13b2428810198943e53c1a3d4c8f194e97a28e378d8148a0e6ac9da83bf9f9",
+    "thesis/paper/chessgpt-verification/scripts/repair_and_compact.py": "7be121e7e3be51a375c445f49c047c98ce14c14b5026d67349ee1dd47214f04c",
+    "thesis/paper/chessgpt-verification/scripts/compact_remaining.py": "d80067762b07b481365ae6ac9e1d6ff9efe020edd13b8812ad4d02939640005b",
+    "thesis/paper/chessgpt-verification/scripts/compact_move_lists.py": "b60b99f114950a6827042c03dd6dc1ac89563c753a208f1614e5793b178ce1cd",
+    "thesis/paper/chessgpt-verification/reviews/manifest.json": "fa1cd8c737d1d70787196ce5c13cc780b79b9d7752be81b635e412685c29508b",
+    "thesis/paper/chessgpt-verification/api-review-v2/evidence.json": "998ef4a5e2fc4cfc2e8b54e49f088323a648a891fed371c97c550b99032b223b",
+    "thesis/paper/chessgpt-verification/api-review-v2/manifest.json": "101889d452b3387ee115715db75e269fb3dc3d15dbc1afa98f63515b03dff6d9",
+    "thesis/paper/chessgpt-verification/api-review-v2/prepare.py": "1d9bbec81a4d86bbe524d2bfec2cb3919c4035e2edc8b6cdc048e77802163711",
+    "thesis/paper/chessgpt-verification/evidence/engine_evidence.json": "6aa7641b4fc02867c0d6640b44a4d1069bd5ea156b8c10da1adca23eb85b98eb",
+    "thesis/paper/chessgpt-verification/evidence/uci.log": "411d69049e08400d021b07f54ab1b94ad46235e6acc0917e369b08f3a56fe5e6",
+    "thesis/paper/chessgpt-verification/evidence/score_bound_verification.json": "fdb6427ff12b939dea475ea8e9816a6eee4af1ceb975f82f5de31ca20f4ba968",
+    "thesis/paper/chessgpt-verification/reports/engine_completed_estimates.csv": "6facb13b1d5c9079af0bd6030b613ebbf810c79a731b1aa57d558909a07ecc10",
+    "thesis/paper/chessgpt-verification/scripts/verify_engine_scores.py": "46300c24af730bae45560889f5237643601e3f29a228939e2e952867b5e0a1ac",
+    "thesis/paper/chessgpt-verification/harder-model-test-openrouter/common.py": "412fcfb126e91cde221fdd4523e51da3f23fde64bb0feaabdb36749f44c024bb",
+    "thesis/paper/chessgpt-verification/harder-model-test-openrouter/run_openrouter.py": "f4e6fa0d0663ea84add1d7dc20c4064d4706b698ad702296c5f86d0e55830c3d",
+    "thesis/paper/chessgpt-verification/harder-model-test-openrouter/lookup_generations.py": "de110114b9f5f2a4803d82445d2bccc7076bfa77e3c594f4758be3ebbfacf6aa"
+  },
+  "frozen_sha256": {
+    "scripts/run_reviews.py": "c5e0d383ec5f640523963c425d4941e55b24bdac9715b68f510b610908c6d755",
+    "scripts/common.py": "ddf9d32ee8115a940eb6ca5d49ee4baf8a3e2b667df31bd9160526b09af78829",
+    "scripts/old_protocol.py": "c936454d1d85eb4f25ab78c0f2e37806e298c5c1717dfd16f75482996352caf3",
+    "PROTOCOL.md": "f693075c70d98a376054ffe3f0fb87acea1bdba6d630f63e920905e291fec0ce"
+  },
+  "analysis_scripts_sha256_at_freeze": {
+    "scripts/summarize.py": "0c002d414133a041fabb050353204bee0eabfefc15af6d0fe9dfc3d7ff3a388c",
+    "scripts/check_integrity.py": "7be3314d9ae8c1cbd47117ddc58c040bfe680dfac921b158fc78b4ff3a6d9313",
+    "scripts/select_pilot.py": "8575e5669a237d2f47296bdb10094c71ec9e6e36be91fe086cc73b506d545e9d",
+    "scripts/import_chessgpt.py": "48a81859fb8b28d6b4105a13e630162c10e9519abee955fc0e95b7bcc64ed564",
+    "scripts/generate_ours.py": "30f58b9fa601b688791a7c7aea800f799f281772a9bd47f5150db38a24f11e8f",
+    "scripts/build_packets.py": "7106d8e3aeedc156030fa251f78fe90d5b675e163b151910d51bf13501e860c7",
+    "scripts/freeze.py": "b368fbbdd266e08777da096d4c085e02ac386e22bf138cbdba647535cdcd9204"
+  },
+  "generated_sha256": {
+    "generations/chessgpt.jsonl": "fbf660f49770513308ea042c8fda011e054b56581c2c94524a243ecc1acc3e7c",
+    "generations/chessgpt_import_report.json": "e5d3e770f27d8521b6fcd6afce0ace74d26d9b198883ddf7631bb140d3ba89ed",
+    "generations/ours.jsonl": "36f0efd9a37b02986c8b7150654a7d3bb74204fa2664e578a9a6355b4dcbd967",
+    "generations/ours_errors.jsonl": "2a4b0bccbd931315d1c9d2cee5851d27ee5e5c086a562c68ec6047fe19449356",
+    "generations/ours_run_config.json": "6166b0ec0f22e1827db1c94bfb5eb04f05ea02c6dc6552419031c950bd70296d",
+    "generations/narrator_prompt_extract.json": "ed3548470c8d35059ac99fc9ddce00a77db55e725d35e61c81a71e760a7e73b2",
+    "generations/narrator_prompts.json": "126ac8b13a4f147d3d29d7628878a7c8761c98a0f568ece8474d2a554c8e208e",
+    "packets/packets.jsonl": "58353df3020a622887e6fdc9c41eb2a47aea0bafe655406166eb76c67ac97d4b",
+    "packets/mapping_sealed.json": "01672623c4b6d79bbf08ccefb1137f145adc39f6e00e95efd835097b09ad6328",
+    "packets/build_report.json": "2b3e991a24156077c32a92616e6743504e2da77a936f6e77fae6e859ae0c9def",
+    "packets/pilot_ids.json": "c9cb87408e5cbdadfa4a5894045c8bfb05a05d002ea2ac983eb1f81d44a1dbc8"
+  },
+  "amendments": [
+    {
+      "amended_utc": "2026-09-26T11:45:49Z",
+      "previous_judge_config": {
+        "key": "gpt6_luna",
+        "model": "openai/gpt-6-luna",
+        "endpoint_tag": "openai",
+        "provider_name": "OpenAI",
+        "service_tier": "default",
+        "price_in_per_m": 0.1,
+        "price_out_per_m": 0.5,
+        "temperature": 0,
+        "max_tokens": 16384,
+        "reasoning_effort": "high"
+      },
+      "previous_manifest_created_utc": "2026-09-26T11:23:31Z",
+      "reason": "Reasoning effort changed from high to medium at the author's request before the full review; see PROTOCOL.md amendment. High-effort pilot reviews archived in superseded/pilot_high_effort/.",
+      "ledger_review_spend_before_amendment_usd": 0.011260575
+    }
+  ]
+}

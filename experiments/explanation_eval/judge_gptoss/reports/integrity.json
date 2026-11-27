@@ -1,0 +1,167 @@
+{
+  "generated_utc": "2026-11-26T13:35:53Z",
+  "ok": true,
+  "problems": [],
+  "checks": {
+    "frozen_data_pins_packets_prompt_host_config": {
+      "ok": true
+    },
+    "800_packets_unique_ids": {
+      "ok": true,
+      "detail": {
+        "packets": 800,
+        "mapping": 800
+      }
+    },
+    "200_per_system": {
+      "ok": true,
+      "detail": {
+        "deepseek_v4_flash": 200,
+        "llama": 200,
+        "chessgpt": 200,
+        "gemma_4_31b": 200
+      }
+    },
+    "every_system_case_rep_once": {
+      "ok": true
+    },
+    "every_packet_reviewed_exactly_once": {
+      "ok": true,
+      "detail": {
+        "reviews": 800
+      }
+    },
+    "reviews_readable_against_manifest_and_packets": {
+      "ok": true
+    },
+    "all_reviews_valid": {
+      "ok": true,
+      "detail": {
+        "statuses": {
+          "valid": 800
+        },
+        "not_valid": []
+      }
+    },
+    "request_equals_judge_body_for_frozen_host": {
+      "ok": true,
+      "detail": []
+    },
+    "served_by_pinned_provider_and_model_every_attempt": {
+      "ok": true,
+      "detail": []
+    },
+    "finish_reason_stop_on_accepted_attempt": {
+      "ok": true,
+      "detail": []
+    },
+    "billed_cost_equals_listed_price": {
+      "ok": true,
+      "detail": []
+    },
+    "ledger_total_under_cap": {
+      "ok": true,
+      "detail": {
+        "ledger_total": 0.30193481,
+        "reviews_total": 0.2989960200000004,
+        "ledger_entries": 917
+      }
+    },
+    "runner_never_reads_sealed_mapping": {
+      "ok": true,
+      "detail": "cmd_run and run_reviews.py reference no mapping; verify_frozen_data() only sha256-hashes the mapping file (bytes, never parsed) to detect changes"
+    },
+    "summary_recomputed_from_raw_reviews": {
+      "ok": true,
+      "detail": {
+        "pooled/faithfulness": {
+          "recomputed": [
+            3.8,
+            2.0470588235294116
+          ],
+          "summary": [
+            3.8,
+            2.0470588235294116
+          ]
+        },
+        "pooled/pedagogical_value": {
+          "recomputed": [
+            3.734313725490196,
+            1.7029411764705882
+          ],
+          "summary": [
+            3.734313725490196,
+            1.7029411764705882
+          ]
+        },
+        "llama/faithfulness": {
+          "recomputed": [
+            3.7735294117647062,
+            2.0470588235294116
+          ],
+          "summary": [
+            3.7735294117647062,
+            2.0470588235294116
+          ]
+        },
+        "llama/pedagogical_value": {
+          "recomputed": [
+            3.6558823529411764,
+            1.7029411764705882
+          ],
+          "summary": [
+            3.6558823529411764,
+            1.7029411764705882
+          ]
+        },
+        "gemma_4_31b/faithfulness": {
+          "recomputed": [
+            4.105882352941176,
+            2.0470588235294116
+          ],
+          "summary": [
+            4.105882352941176,
+            2.0470588235294116
+          ]
+        },
+        "gemma_4_31b/pedagogical_value": {
+          "recomputed": [
+            3.9558823529411766,
+            1.7029411764705882
+          ],
+          "summary": [
+            3.9558823529411766,
+            1.7029411764705882
+          ]
+        },
+        "deepseek_v4_flash/faithfulness": {
+          "recomputed": [
+            3.5205882352941176,
+            2.0470588235294116
+          ],
+          "summary": [
+            3.5205882352941176,
+            2.0470588235294116
+          ]
+        },
+        "deepseek_v4_flash/pedagogical_value": {
+          "recomputed": [
+            3.591176470588235,
+            1.7029411764705882
+          ],
+          "summary": [
+            3.591176470588235,
+            1.7029411764705882
+          ]
+        }
+      }
+    },
+    "summary_not_partial": {
+      "ok": true
+    },
+    "host": {
+      "active": "akashml",
+      "amendments": []
+    }
+  }
+}

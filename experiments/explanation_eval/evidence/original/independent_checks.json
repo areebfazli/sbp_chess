@@ -1,0 +1,117 @@
+{
+  "evidence_sha256": "6aa7641b4fc02867c0d6640b44a4d1069bd5ea156b8c10da1adca23eb85b98eb",
+  "all_saved_successor_boards_pvs_attack_maps_match": true,
+  "targeted_checks": [
+    {
+      "case": "004",
+      "claim": "Bxa6 is legal",
+      "result": true
+    },
+    {
+      "case": "006",
+      "claim": "After Nxe5 Nxe5, black Ne5 attacks Bc4",
+      "result": true
+    },
+    {
+      "case": "006",
+      "claim": "After Nxe5 Nxe5, Bc4 has no white defenders",
+      "result": true
+    },
+    {
+      "case": "037",
+      "claim": "Bf1 is legal",
+      "result": true
+    },
+    {
+      "case": "037",
+      "claim": "After Ng5, Ng5 attacks f7",
+      "result": true
+    },
+    {
+      "case": "037",
+      "claim": "After Ng5, Qd1 attacks g4",
+      "result": true
+    },
+    {
+      "case": "039",
+      "claim": "After O-O, white rooks are connected",
+      "result": false
+    },
+    {
+      "case": "003",
+      "claim": "Original Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "003",
+      "claim": "After Nxe5, Bg4 attacks white queen",
+      "result": true
+    },
+    {
+      "case": "003",
+      "claim": "After O-O, Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "031",
+      "claim": "Original Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "031",
+      "claim": "After Nxe5, Bg4 attacks white queen",
+      "result": true
+    },
+    {
+      "case": "031",
+      "claim": "After O-O-O, Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "033",
+      "claim": "Original Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "033",
+      "claim": "After Ng5, Bg4 attacks white queen",
+      "result": true
+    },
+    {
+      "case": "033",
+      "claim": "After Bf1, Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "037",
+      "claim": "Original Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "037",
+      "claim": "After Ng5, Bg4 attacks white queen",
+      "result": true
+    },
+    {
+      "case": "037",
+      "claim": "After Bf1, Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "039",
+      "claim": "Original Bg4 attacks white queen",
+      "result": false
+    },
+    {
+      "case": "039",
+      "claim": "After Nxe5, Bg4 attacks white queen",
+      "result": true
+    },
+    {
+      "case": "039",
+      "claim": "After O-O, Bg4 attacks white queen",
+      "result": false
+    }
+  ],
+  "scope": "These are narrow rule facts, not a complete factual grading of every AI statement."
+}

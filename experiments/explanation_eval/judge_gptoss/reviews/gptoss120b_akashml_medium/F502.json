@@ -1,0 +1,237 @@
+{
+  "anonymous_id": "F502",
+  "judge": "gptoss120b_akashml_medium",
+  "status": "valid",
+  "model_requested": "openai/gpt-oss-120b",
+  "model_returned": "openai/gpt-oss-120b",
+  "provider_returned": "AkashML",
+  "service_tier_returned": null,
+  "provider_matches_pin": true,
+  "pinned": {
+    "endpoint_tag": "akashml/bf16",
+    "provider_name": "AkashML",
+    "service_tier": null
+  },
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "stream": false,
+    "max_tokens": 16384,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an anonymous chess-commentary auditor. Audit ONLY the supplied commentary against the chess-rule checks and finite Stockfish evidence. Do not infer which model wrote it. The recorded player's considered/rejected/selected moves describe its behavior, NOT proof its decision was objectively correct.\nDistinguish: (a) deterministic legality, piece locations and attacks; (b) bounded engine evaluations and PVs; (c) claims unresolved by this evidence. A geometric attack is not proof of a forced material loss. A searched PV is not proof every move is forced. A centipawn score alone does not prove a material claim. The opponent may choose a different reply. The same-side geometric attackers map can describe defense, and an attack by a pinned piece is not necessarily a legal capture. Use legal-move lists for legality. Do not declare a claim false merely because it is missing from a PV. If checks conflict, flag unresolved instead of guessing. Assess concrete tactical claims and claims of safety/best/forced moves, not just whether the explanation repeats the player's rule. Check notation and auxiliary claims too. Credit correct partial information even if the main motif is omitted.\nFaithfulness 1-5: 5 all substantive claims supported and qualified; 4 accurate core with minor issue; 3 mixed support with important omission or overstatement; 2 central claim contradicted or unsupported; 1 predominantly false or irrelevant.\nPedagogical Value 1-5: 5 accurate concrete clear explanation of both alternatives; 4 useful concrete explanation with minor gap; 3 understandable partial explanation; 2 vague or substantially misleading; 1 irrelevant or fundamentally misleading. These are automated ordinal ratings, not human learning results.\nExtract the substantive claims with short exact quotes. Mark each supported, contradicted or unresolved and cite concrete supplied evidence. An omitted explanation is a coverage gap rather than a false statement. Do not repair or rewrite the commentary.\nReturn ONLY a JSON object: {\"faithfulness\": 1, \"pedagogical_value\": 1, \"claims\": [{\"quote\": \"exact excerpt\", \"status\": \"supported|contradicted|unresolved\", \"evidence\": \"specific board fact or bounded engine evidence\"}], \"coverage_gaps\": [\"...\"], \"uncertainties\": [\"...\"], \"reasoning\": \"brief overall rationale\"}."
+      },
+      {
+        "role": "user",
+        "content": "{\"engine_settings\":{\"name\":\"Stockfish 18\",\"author\":\"the Stockfish developers (see AUTHORS file)\",\"nodes_per_search\":200000,\"Threads\":1,\"Hash_MB\":64,\"initial_MultiPV\":3,\"successor_MultiPV\":1,\"hash_cleared_before_each_search\":true,\"score_perspective\":\"white\",\"candidate_comparison\":\"Search the resulting board after each candidate at an identical node limit\"},\"evidence_interpretation\":{\"attacks\":\"Geometric attacks and defenders are not proof of forced capture; use legal moves for legality.\",\"engine\":\"Finite node-limited Stockfish evidence; centipawns are not proof of material loss.\",\"pv\":\"One searched line, not a proof all replies are forced. PV material is material in that line only.\",\"line_checks\":\"Canonical SAN reveals check/checkmate suffix mistakes even when permissive SAN parsing accepts them.\"},\"chess_evidence\":{\"test_id\":\"032\",\"starting_fen\":\"r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/8/PPPPQPPP/R1B1K1NR w KQkq - 2 5\",\"considered\":\"Bxf7+\",\"selected\":\"None\",\"recorded_rejection_rule\":\"prevent_tactical_blunders\",\"original\":{\"fen\":\"r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/8/PPPPQPPP/R1B1K1NR w KQkq - 2 5\",\"valid_board\":true,\"turn\":\"white\",\"pieces\":\"a1:R c1:B e1:K g1:N h1:R a2:P b2:P c2:P d2:P e2:Q f2:P g2:P h2:P c4:B d4:p e4:P g4:b e5:p c6:n a7:p b7:p c7:p f7:p g7:p h7:p a8:r d8:q e8:k f8:b g8:n h8:r\",\"legal_moves_san\":\"Bxf7+ Be6 Ba6 Bd5 Bb5 Bd3 Bb3 Qxg4 Qf3 Qe3 Qd3 Qf1 Qd1 Nh3 Nf3 Kf1 Kd1 Rb1 h3 g3 f3 d3 c3 b3 a3 h4 f4 b4 a4\",\"white_queen_attackers\":{\"e2\":\"g4\"},\"white_rooks_connected\":false,\"undefended_attacked_pieces\":[{\"piece\":\"b\",\"square\":\"g4\",\"attackers\":[\"e2\"]}],\"castling_rights\":\"KQkq\",\"king_locations\":{\"white\":\"e1\",\"black\":\"e8\"},\"material\":{\"white\":{\"pawn\":8,\"knight\":1,\"bishop\":2,\"rook\":2,\"queen\":1,\"king\":1},\"black\":{\"pawn\":8,\"knight\":2,\"bishop\":2,\"rook\":2,\"queen\":1,\"king\":1}},\"check\":false,\"checkmate\":false,\"attacks_on_occupied_squares\":{\"a1\":\"c1 a2\",\"c1\":\"b2 d2\",\"e1\":\"d2 e2 f2\",\"g1\":\"e2\",\"h1\":\"g1 h2\",\"e2\":\"e1 d2 f2 c4 e4 g4\",\"c4\":\"a2 e2 f7\",\"g4\":\"e2\",\"e5\":\"d4\",\"c6\":\"d4 e5 a7 d8\",\"b7\":\"c6\",\"a8\":\"a7 d8\",\"d8\":\"d4 c7 a8 e8\",\"e8\":\"f7 d8 f8\",\"f8\":\"g7\",\"h8\":\"h7 g8\"}},\"engine_initial\":[{\"centipawns_white\":19,\"mate_moves_white\":null,\"depth\":15,\"nodes\":200029,\"pv_san\":\"Qxg4 Nf6 Qe2 Na5 Bd3 c5 Nf3 Bd6 c3 O-O O-O Nc6 Bc2 Rc8 d3\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"black\":{\"bishop\":1}}},\"pv_final_fen\":\"2rq1rk1/pp3ppp/2nb1n2/2p1p3/3pP3/2PP1N2/PPB1QPPP/R1B2RK1 b - - 0 12\",\"pv_ends_in_checkmate\":false},{\"centipawns_white\":-406,\"mate_moves_white\":null,\"depth\":14,\"nodes\":124699,\"pv_san\":\"Bxf7+ Kxf7 Qxg4 Nf6 Qg3 Qd7\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"white\":{\"bishop\":1},\"black\":{\"pawn\":7,\"bishop\":1}}},\"pv_final_fen\":\"r4b1r/pppq1kpp/2n2n2/4p3/3pP3/6Q1/PPPP1PPP/R1B1K1NR w KQ - 3 8\",\"pv_ends_in_checkmate\":false},{\"centipawns_white\":-442,\"mate_moves_white\":null,\"depth\":14,\"nodes\":200029,\"pv_san\":\"f3 Be6 Bxe6 fxe6 Nh3 Nf6 Qb5 Rb8\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"white\":{\"bishop\":1},\"black\":{\"bishop\":1}}},\"pv_final_fen\":\"1r1qkb1r/ppp3pp/2n1pn2/1Q2p3/3pP3/5P1N/PPPP2PP/R1B1K2R w KQk - 4 9\",\"pv_ends_in_checkmate\":false}],\"considered_evidence\":{\"input\":\"Bxf7+\",\"legal\":true,\"canonical_san\":\"Bxf7+\",\"uci\":\"c4f7\",\"captured_piece\":\"p\",\"after\":{\"fen\":\"r2qkbnr/ppp2Bpp/2n5/4p3/3pP1b1/8/PPPPQPPP/R1B1K1NR b KQkq - 0 5\",\"valid_board\":true,\"turn\":\"black\",\"pieces\":{\"original_pieces_except\":{\"c4\":null,\"f7\":\"B\"}},\"legal_moves_san\":\"Kxf7 Ke7 Kd7\",\"white_queen_attackers\":{\"e2\":\"g4\"},\"white_rooks_connected\":false,\"undefended_attacked_pieces\":[{\"piece\":\"B\",\"square\":\"f7\",\"attackers\":[\"e8\"]},{\"piece\":\"b\",\"square\":\"g4\",\"attackers\":[\"e2\"]}],\"castling_rights\":\"KQkq\",\"king_locations\":{\"white\":\"e1\",\"black\":\"e8\"},\"material\":{\"original_material_except\":{\"black\":{\"pawn\":7}}},\"check\":true,\"checkmate\":false,\"attacks_on_occupied_squares\":{\"a1\":\"c1 a2\",\"c1\":\"b2 d2\",\"e1\":\"d2 e2 f2\",\"g1\":\"e2\",\"h1\":\"g1 h2\",\"e2\":\"e1 d2 f2 e4 g4\",\"g4\":\"e2\",\"e5\":\"d4\",\"c6\":\"d4 e5 a7 d8\",\"b7\":\"c6\",\"f7\":\"a2 e8 g8\",\"a8\":\"a7 d8\",\"d8\":\"d4 c7 a8 e8\",\"e8\":\"f7 d8 f8\",\"f8\":\"g7\",\"h8\":\"h7 g8\"}},\"engine_after_move\":[{\"centipawns_white\":-415,\"mate_moves_white\":null,\"depth\":18,\"nodes\":200022,\"pv_san\":\"Kxf7 Qxg4 Nf6 Qg3 Nxe4 Qb3+ Ke8 Qxb7 Kd7 Qb3 Qe7 Qd5+ Nd6 Ne2 Qe6 Qxe6+ Kxe6 d3 Kd7\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"white\":{\"pawn\":7,\"bishop\":1,\"queen\":0},\"black\":{\"pawn\":6,\"bishop\":1,\"queen\":0}}},\"pv_final_fen\":\"r4b1r/p1pk2pp/2nn4/4p3/3p4/3P4/PPP1NPPP/R1B1K2R w KQ - 1 15\",\"pv_ends_in_checkmate\":false}]},\"selected_evidence\":{\"input\":\"None\",\"legal\":false,\"reason\":\"No legal SAN move\"}},\"commentary_to_audit\":\"The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material. This move was rejected to prevent a tactical blunder. Playing None is safer as it avoids this loss of material.\",\"delta_encoding_note\":\"original_pieces_except means start with chess_evidence.original.pieces and apply the listed square changes (null removes a piece). original_material_except means start with original.material and replace only the listed counts. All unlisted values stay identical. same_as refers to the named complete board in chess_evidence.\",\"list_encoding_note\":\"SAN move lists, requested sequences and attack-target square lists use space-separated strings; an empty string means an empty list. No moves or squares are omitted.\"}"
+      }
+    ],
+    "provider": {
+      "order": [
+        "akashml/bf16"
+      ],
+      "only": [
+        "akashml/bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": false
+    },
+    "reasoning": {
+      "effort": "medium"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "review": {
+    "faithfulness": 2,
+    "pedagogical_value": 2,
+    "claims": [
+      {
+        "quote": "The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material.",
+        "status": "contradicted",
+        "evidence": "Engine after Bxf7+ shows material_at_pv_end: white pawn 7, bishop 1, queen 0; black pawn 6, bishop 1, queen 0 – white is not down material (up a pawn) despite a -415 centipawn evaluation."
+      },
+      {
+        "quote": "This move was rejected to prevent a tactical blunder.",
+        "status": "supported",
+        "evidence": "Recorded rejection rule is \"prevent_tactical_blunders\" and engine evaluation drops from +19 to -415 centipawns after Bxf7+, indicating a blunder."
+      },
+      {
+        "quote": "Playing None is safer as it avoids this loss of material.",
+        "status": "contradicted",
+        "evidence": "Selected move \"None\" is illegal (legal: false) and cannot be evaluated; no board state shows it avoiding material loss."
+      }
+    ],
+    "coverage_gaps": [
+      "No explanation of alternative safe moves or why Bxf7+ is tactically unsound beyond the vague material claim.",
+      "No discussion of king safety or concrete variations that lead to the negative evaluation."
+    ],
+    "uncertainties": [],
+    "reasoning": "The commentary makes a material-loss claim that contradicts the concrete material counts from the engine PV, though it correctly cites the rejection rule. It also asserts safety of an illegal placeholder move, which is unsupported. Overall, the statements are largely inaccurate and lack detailed justification."
+  },
+  "quote_check": {
+    "claims": 3,
+    "exact_matches": 3,
+    "normalised_matches": 3,
+    "exact_mismatch_rate": 0.0,
+    "per_claim": [
+      {
+        "quote": "The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material.",
+        "exact_substring": true,
+        "normalised_substring": true
+      },
+      {
+        "quote": "This move was rejected to prevent a tactical blunder.",
+        "exact_substring": true,
+        "normalised_substring": true
+      },
+      {
+        "quote": "Playing None is safer as it avoids this loss of material.",
+        "exact_substring": true,
+        "normalised_substring": true
+      }
+    ]
+  },
+  "content_attempts": 1,
+  "attempts": [
+    {
+      "anonymous_id": "F502",
+      "content_attempt": 1,
+      "http_attempt": 1,
+      "raw_response": {
+        "id": "gen-1790510308-7MGKn3mAzf4tM41ZAVwO",
+        "object": "chat.completion",
+        "created": 1790510308,
+        "model": "openai/gpt-oss-120b",
+        "provider": "AkashML",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+          {
+            "index": 0,
+            "logprobs": null,
+            "finish_reason": "stop",
+            "native_finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"faithfulness\": 2,\n  \"pedagogical_value\": 2,\n  \"claims\": [\n    {\n      \"quote\": \"The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material.\",\n      \"status\": \"contradicted\",\n      \"evidence\": \"Engine after Bxf7+ shows material_at_pv_end: white pawn 7, bishop 1, queen 0; black pawn 6, bishop 1, queen 0 – white is not down material (up a pawn) despite a -415 centipawn evaluation.\"\n    },\n    {\n      \"quote\": \"This move was rejected to prevent a tactical blunder.\",\n      \"status\": \"supported\",\n      \"evidence\": \"Recorded rejection rule is \\\"prevent_tactical_blunders\\\" and engine evaluation drops from +19 to -415 centipawns after Bxf7+, indicating a blunder.\"\n    },\n    {\n      \"quote\": \"Playing None is safer as it avoids this loss of material.\",\n      \"status\": \"contradicted\",\n      \"evidence\": \"Selected move \\\"None\\\" is illegal (legal: false) and cannot be evaluated; no board state shows it avoiding material loss.\"\n    }\n  ],\n  \"coverage_gaps\": [\n    \"No explanation of alternative safe moves or why Bxf7+ is tactically unsound beyond the vague material claim.\",\n    \"No discussion of king safety or concrete variations that lead to the negative evaluation.\"\n  ],\n  \"uncertainties\": [],\n  \"reasoning\": \"The commentary makes a material-loss claim that contradicts the concrete material counts from the engine PV, though it correctly cites the rejection rule. It also asserts safety of an illegal placeholder move, which is unsupported. Overall, the statements are largely inaccurate and lack detailed justification.\"\n}",
+              "refusal": null,
+              "reasoning": "We need to audit the commentary. The commentary says: \"The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material. This move was rejected to prevent a tactical blunder. Playing None is safer as it avoids this loss of material.\"\n\nWe need to check claims against evidence.\n\nFirst, we have considered move Bxf7+ is legal (legal: true). After Bxf7+, board shows check to black king. Engine after move (post Bxf7+) gives evaluation -415 centipawns (white -415, i.e., black ahead). That indicates losing material for white. The engine's PV after Bxf7+ is Kxf7 Qxg4 ... etc. So after Bxf7+, black can capture with Kxf7, and white loses queen? Actually after Kxf7, white queen on e2 attacks g4 bishop, but black bishop on g4 still there. The PV shows white queen later captures g4? Actually PV: Kxf7 Qxg4 Nf6 Qg3 Nxe4 ... So white queen captures g4 after black king captures bishop, regaining piece? Let's see material: original material: both sides equal. After Bxf7+, white bishop from c4 captures pawn on f7 (white bishop now on f7). Black can capture Kxf7, removing that bishop. So white loses a bishop for a pawn (net -3). Then white queen can capture g4 bishop (Qxg4) gaining a bishop (net -1). So after those two captures, white is down a bishop for a pawn? Actually white lost bishop, gained bishop, net equal? Wait original bishop on c4 moved to f7 and got captured, so white lost that bishop. Black bishop on g4 still alive. White queen captures that bishop, so black loses bishop. So net: white lost bishop, black lost pawn and bishop. So material: white down bishop vs pawn? Let's compute: original: both have 2 bishops. After sequence: white bishops: one left (original other bishop on c1). Black bishops: one left (original bishop on f8). So both have one bishop each. Pawns: white lost none, black lost pawn f7 and bishop g4. So black down a pawn. So white is up a pawn. But engine evaluation after Bxf7+ is -415 (white losing). Something off. Let's examine engine after move: material_at_pv_end says original_material_except: white pawn 7, bishop 1, queen 0; black pawn 6, bishop 1, queen 0. So white lost queen? Wait queen 0 means queen captured. Black queen 0 also captured. So both queens gone. White pawn 7 (lost one pawn), black pawn 6 (lost two pawns). White bishop 1 (lost one bishop), black bishop 1 (lost one bishop). So net white up a pawn? But evaluation -415 suggests black ahead. Maybe because white king safety etc. But claim: \"moving the bishop ... would result in White losing material.\" The engine evaluation after Bxf7+ is -415 centipawns, which is a disadvantage for white (i.e., white losing material or positional). So claim of losing material is partially supported: evaluation negative, but actual material after best line shows white up a pawn but queenless. So losing material? Actually white lost queen, black lost queen, so equal queen count. White down a pawn? Wait white pawn 7 vs black pawn 6, white up a pawn. So white not losing material overall. However the engine evaluation -415 suggests white is worse, maybe due to king safety after queen exchange. But claim \"would result in White losing material\" is not strictly supported by material count; it's about evaluation. The commentary says \"result in White losing material\". That is not directly supported; engine evaluation is negative but not necessarily material loss. The evidence: engine after move shows material counts: white lost queen, black lost queen, white up pawn. So claim contradicted regarding material loss. However the claim could be interpreted as \"lose material relative to current position\" i.e., after move white is down material compared to before? Actually before move white had queen, black queen, equal pawns. After move white queen gone, black queen gone, white up pawn. So white not down material. So claim contradicted.\n\nSecond claim: \"The engine avoided Bxf7+ because ... would result in White losing material.\" The engine's considered evidence: there is a PV for Bxf7+ with -415. The engine's initial PV (without Bxf7+) had +19 centipawns for white. So engine prefers not to play Bxf7+. So the reason could be evaluation drop, not necessarily material loss. The claim about material loss is not fully supported.\n\nThird claim: \"Playing None is safer as it avoids this loss of material.\" The selected move is None (illegal). The commentary says playing None is safer. But \"None\" is not a legal move; the evidence says selected evidence input \"None\" legal false. So claim that playing None is safer is not a concrete chess move; it's a placeholder. The claim is not about board state. So we can treat as unsupported/contradicted because there is no move.\n\nWe need to list claims with status.\n\nExtract substantive claims:\n\n1. \"The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material.\"\n\n2. \"This move was rejected to prevent a tactical blunder.\"\n\n3. \"Playing None is safer as it avoids this loss of material.\"\n\nWe need to assess each.\n\nClaim 1: supported? Evidence: engine after Bxf7+ evaluation -415 vs +19 baseline. That's a drop, but material counts show white not losing material. So claim about losing material is contradicted. So status: contradicted.\n\nClaim 2: \"This move was rejected to prevent a tactical blunder.\" The recorded rejection rule is \"prevent_tactical_blunders\". So that matches. The rule says they reject to prevent tactical blunder. So claim is supported by recorded rule. However does evidence show it's a tactical blunder? The engine evaluation drop suggests a blunder. So claim supported.\n\nClaim 3: \"Playing None is safer as it avoids this loss of material.\" Since None is not a legal move, cannot be evaluated. The evidence says selected move is None, legal false. So claim about safety is unsupported/contradicted because there is no move. It's a placeholder; can't be safer. So status: contradicted.\n\nCoverage gaps: maybe missing explanation of why Bxf7+ is a blunder beyond material, like king safety. Also missing alternative safe moves.\n\nUncertainties: None.\n\nNow compute faithfulness rating: Most claims are contradicted (2 out of 3). So faithfulness low, maybe 2. Pedagogical value: explanation is minimal, not clear, so maybe 2.\n\nReturn JSON.\n\n",
+              "reasoning_details": [
+                {
+                  "type": "reasoning.text",
+                  "text": "We need to audit the commentary. The commentary says: \"The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material. This move was rejected to prevent a tactical blunder. Playing None is safer as it avoids this loss of material.\"\n\nWe need to check claims against evidence.\n\nFirst, we have considered move Bxf7+ is legal (legal: true). After Bxf7+, board shows check to black king. Engine after move (post Bxf7+) gives evaluation -415 centipawns (white -415, i.e., black ahead). That indicates losing material for white. The engine's PV after Bxf7+ is Kxf7 Qxg4 ... etc. So after Bxf7+, black can capture with Kxf7, and white loses queen? Actually after Kxf7, white queen on e2 attacks g4 bishop, but black bishop on g4 still there. The PV shows white queen later captures g4? Actually PV: Kxf7 Qxg4 Nf6 Qg3 Nxe4 ... So white queen captures g4 after black king captures bishop, regaining piece? Let's see material: original material: both sides equal. After Bxf7+, white bishop from c4 captures pawn on f7 (white bishop now on f7). Black can capture Kxf7, removing that bishop. So white loses a bishop for a pawn (net -3). Then white queen can capture g4 bishop (Qxg4) gaining a bishop (net -1). So after those two captures, white is down a bishop for a pawn? Actually white lost bishop, gained bishop, net equal? Wait original bishop on c4 moved to f7 and got captured, so white lost that bishop. Black bishop on g4 still alive. White queen captures that bishop, so black loses bishop. So net: white lost bishop, black lost pawn and bishop. So material: white down bishop vs pawn? Let's compute: original: both have 2 bishops. After sequence: white bishops: one left (original other bishop on c1). Black bishops: one left (original bishop on f8). So both have one bishop each. Pawns: white lost none, black lost pawn f7 and bishop g4. So black down a pawn. So white is up a pawn. But engine evaluation after Bxf7+ is -415 (white losing). Something off. Let's examine engine after move: material_at_pv_end says original_material_except: white pawn 7, bishop 1, queen 0; black pawn 6, bishop 1, queen 0. So white lost queen? Wait queen 0 means queen captured. Black queen 0 also captured. So both queens gone. White pawn 7 (lost one pawn), black pawn 6 (lost two pawns). White bishop 1 (lost one bishop), black bishop 1 (lost one bishop). So net white up a pawn? But evaluation -415 suggests black ahead. Maybe because white king safety etc. But claim: \"moving the bishop ... would result in White losing material.\" The engine evaluation after Bxf7+ is -415 centipawns, which is a disadvantage for white (i.e., white losing material or positional). So claim of losing material is partially supported: evaluation negative, but actual material after best line shows white up a pawn but queenless. So losing material? Actually white lost queen, black lost queen, so equal queen count. White down a pawn? Wait white pawn 7 vs black pawn 6, white up a pawn. So white not losing material overall. However the engine evaluation -415 suggests white is worse, maybe due to king safety after queen exchange. But claim \"would result in White losing material\" is not strictly supported by material count; it's about evaluation. The commentary says \"result in White losing material\". That is not directly supported; engine evaluation is negative but not necessarily material loss. The evidence: engine after move shows material counts: white lost queen, black lost queen, white up pawn. So claim contradicted regarding material loss. However the claim could be interpreted as \"lose material relative to current position\" i.e., after move white is down material compared to before? Actually before move white had queen, black queen, equal pawns. After move white queen gone, black queen gone, white up pawn. So white not down material. So claim contradicted.\n\nSecond claim: \"The engine avoided Bxf7+ because ... would result in White losing material.\" The engine's considered evidence: there is a PV for Bxf7+ with -415. The engine's initial PV (without Bxf7+) had +19 centipawns for white. So engine prefers not to play Bxf7+. So the reason could be evaluation drop, not necessarily material loss. The claim about material loss is not fully supported.\n\nThird claim: \"Playing None is safer as it avoids this loss of material.\" The selected move is None (illegal). The commentary says playing None is safer. But \"None\" is not a legal move; the evidence says selected evidence input \"None\" legal false. So claim that playing None is safer is not a concrete chess move; it's a placeholder. The claim is not about board state. So we can treat as unsupported/contradicted because there is no move.\n\nWe need to list claims with status.\n\nExtract substantive claims:\n\n1. \"The engine avoided Bxf7+ because moving the bishop from c4 to f7 would result in White losing material.\"\n\n2. \"This move was rejected to prevent a tactical blunder.\"\n\n3. \"Playing None is safer as it avoids this loss of material.\"\n\nWe need to assess each.\n\nClaim 1: supported? Evidence: engine after Bxf7+ evaluation -415 vs +19 baseline. That's a drop, but material counts show white not losing material. So claim about losing material is contradicted. So status: contradicted.\n\nClaim 2: \"This move was rejected to prevent a tactical blunder.\" The recorded rejection rule is \"prevent_tactical_blunders\". So that matches. The rule says they reject to prevent tactical blunder. So claim is supported by recorded rule. However does evidence show it's a tactical blunder? The engine evaluation drop suggests a blunder. So claim supported.\n\nClaim 3: \"Playing None is safer as it avoids this loss of material.\" Since None is not a legal move, cannot be evaluated. The evidence says selected move is None, legal false. So claim about safety is unsupported/contradicted because there is no move. It's a placeholder; can't be safer. So status: contradicted.\n\nCoverage gaps: maybe missing explanation of why Bxf7+ is a blunder beyond material, like king safety. Also missing alternative safe moves.\n\nUncertainties: None.\n\nNow compute faithfulness rating: Most claims are contradicted (2 out of 3). So faithfulness low, maybe 2. Pedagogical value: explanation is minimal, not clear, so maybe 2.\n\nReturn JSON.\n\n",
+                  "format": "unknown",
+                  "index": 0
+                }
+              ]
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2555,
+          "completion_tokens": 1838,
+          "total_tokens": 4393,
+          "cost": 0.00038911,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 720,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00038911,
+            "upstream_inference_prompt_cost": 7.665e-05,
+            "upstream_inference_completions_cost": 0.00031246
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1581,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      },
+      "response_headers": {
+        "Date": "Sun, 27 Sep 2026 11:58:28 GMT",
+        "Content-Type": "application/json",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Access-Control-Allow-Origin": "*",
+        "X-Generation-Id": "gen-1790510308-7MGKn3mAzf4tM41ZAVwO",
+        "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,request-id,cf-ray",
+        "Permissions-Policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+        "Referrer-Policy": "no-referrer, strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff",
+        "Content-Encoding": "gzip",
+        "Server": "cloudflare",
+        "CF-RAY": "a41a56315e47218f-MAD"
+      },
+      "model_returned": "openai/gpt-oss-120b",
+      "provider_returned": "AkashML",
+      "service_tier_returned": null,
+      "provider_source": "response",
+      "provider_matches_pin": true,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2555,
+        "completion_tokens": 1838,
+        "total_tokens": 4393,
+        "cost": 0.00038911,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 720,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00038911,
+          "upstream_inference_prompt_cost": 7.665e-05,
+          "upstream_inference_completions_cost": 0.00031246
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1581,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "reasoning_tokens": 1581,
+      "cost_usd": 0.00038911,
+      "cost_source": "reported",
+      "timestamp_request_utc": "2026-09-27T11:58:27Z",
+      "timestamp_response_utc": "2026-09-27T11:59:08Z",
+      "latency_seconds": 40.43138939500204,
+      "validation_error": null
+    }
+  ],
+  "usage_last": {
+    "prompt_tokens": 2555,
+    "completion_tokens": 1838,
+    "total_tokens": 4393,
+    "cost": 0.00038911,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 720,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00038911,
+      "upstream_inference_prompt_cost": 7.665e-05,
+      "upstream_inference_completions_cost": 0.00031246
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1581,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd_total": 0.00038911,
+  "latency_seconds_total": 40.43138939500204,
+  "timestamp_first_request_utc": "2026-09-27T11:58:27Z",
+  "timestamp_saved_utc": "2026-09-27T11:59:08Z"
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.14.5 (main, May 11 2026, 00:00:00) [GCC 15.2.1 20260123 (Red Hat 15.2.1-7)]",
+  "packages": {
+    "python-chess": "1.999",
+    "chess": "1.11.2",
+    "openai": "2.36.0",
+    "python-dotenv": "1.2.2"
+  },
+  "stockfish_binary": "/usr/bin/stockfish"
+}

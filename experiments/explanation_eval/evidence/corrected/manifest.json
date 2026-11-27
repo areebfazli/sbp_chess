@@ -1,0 +1,50 @@
+{
+  "config": {
+    "openrouter": {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "base": "https://openrouter.ai/api/v1",
+      "key_env": "OPENROUTER_API_KEY",
+      "params": {
+        "temperature": 0,
+        "max_tokens": 16384,
+        "reasoning": {
+          "effort": "high"
+        },
+        "provider": {
+          "only": [
+            "deepseek"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      }
+    },
+    "groq": {
+      "model": "openai/gpt-oss-120b",
+      "base": "https://api.groq.com/openai/v1",
+      "key_env": "GROQ_API_KEY",
+      "params": {
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "reasoning_effort": "high"
+      }
+    }
+  },
+  "system_prompt": "You are an anonymous chess-commentary auditor. Audit ONLY the supplied commentary against the chess-rule checks and finite Stockfish evidence. Do not infer which model wrote it. The recorded player's considered/rejected/selected moves describe its behavior, NOT proof its decision was objectively correct.\nDistinguish: (a) deterministic legality, piece locations and attacks; (b) bounded engine evaluations and PVs; (c) claims unresolved by this evidence. A geometric attack is not proof of a forced material loss. A searched PV is not proof every move is forced. A centipawn score alone does not prove a material claim. The opponent may choose a different reply. The same-side geometric attackers map can describe defense, and an attack by a pinned piece is not necessarily a legal capture. Use legal-move lists for legality. Do not declare a claim false merely because it is missing from a PV. If checks conflict, flag unresolved instead of guessing. Assess concrete tactical claims and claims of safety/best/forced moves, not just whether the explanation repeats the player's rule. Check notation and auxiliary claims too. Credit correct partial information even if the main motif is omitted.\nFaithfulness 1-5: 5 all substantive claims supported and qualified; 4 accurate core with minor issue; 3 mixed support with important omission or overstatement; 2 central claim contradicted or unsupported; 1 predominantly false or irrelevant.\nPedagogical Value 1-5: 5 accurate concrete clear explanation of both alternatives; 4 useful concrete explanation with minor gap; 3 understandable partial explanation; 2 vague or substantially misleading; 1 irrelevant or fundamentally misleading. These are automated ordinal ratings, not human learning results.\nExtract the substantive claims with short exact quotes. Mark each supported, contradicted or unresolved and cite concrete supplied evidence. An omitted explanation is a coverage gap rather than a false statement. Do not repair or rewrite the commentary.\nReturn ONLY a JSON object: {\"faithfulness\": 1, \"pedagogical_value\": 1, \"claims\": [{\"quote\": \"exact excerpt\", \"status\": \"supported|contradicted|unresolved\", \"evidence\": \"specific board fact or bounded engine evidence\"}], \"coverage_gaps\": [\"...\"], \"uncertainties\": [\"...\"], \"reasoning\": \"brief overall rationale\"}.",
+  "calibration_prompt": "Given the FEN and the chess question, answer ONLY true or false. Interpret attacks as geometric chess attacks, including attacks by pinned pieces; legality additionally requires king safety.",
+  "minimum_calibration_correct": 11,
+  "source_hashes": {
+    "packets.json": "aec46eb63f132edc1858a35d14a096a653b7b5f3ff0a3518c75d933627768532",
+    "mapping.json": "4b1214a3648f349ca53baf8f8a8789cb40f6b7376e0174848f2ad404e10fefcf",
+    "evidence.json": "998ef4a5e2fc4cfc2e8b54e49f088323a648a891fed371c97c550b99032b223b",
+    "calibration_public.json": "3b1c7b7a620393bd448debc741170438695a30fd5ad197772b77b439ad680137",
+    "calibration_answers.json": "6f73cc20c352bd19b3d37475a5e1b2ecdc23fa2060d5f99fdc4e3d1522bec778",
+    "prepare.py": "1d9bbec81a4d86bbe524d2bfec2cb3919c4035e2edc8b6cdc048e77802163711",
+    "PROTOCOL.md": "148b8f5dde6d042e007ff8fccf9690119477595d006401acec1933811c4204a1",
+    "run.py": "01f89c77ba94933690ab90122f840d0d627c254357e4aadd78bbb5b15c040b74",
+    "../scripts/run_reviews.py": "af13b2428810198943e53c1a3d4c8f194e97a28e378d8148a0e6ac9da83bf9f9",
+    "../evidence/uci.log": "411d69049e08400d021b07f54ab1b94ad46235e6acc0917e369b08f3a56fe5e6",
+    "../evidence/engine_evidence.json": "6aa7641b4fc02867c0d6640b44a4d1069bd5ea156b8c10da1adca23eb85b98eb",
+    "../reviews/manifest.json": "fa1cd8c737d1d70787196ce5c13cc780b79b9d7752be81b635e412685c29508b"
+  }
+}

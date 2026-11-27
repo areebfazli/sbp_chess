@@ -1,0 +1,5878 @@
+{
+  "generated_utc": "2026-11-26T13:35:56Z",
+  "partial": false,
+  "n_valid": 800,
+  "statuses": {
+    "valid": 800
+  },
+  "host": {
+    "name": "akashml",
+    "provider": "AkashML",
+    "endpoint_tag": "akashml/bf16",
+    "quantization": "bf16"
+  },
+  "served": {
+    "AkashML / openai/gpt-oss-120b": 800
+  },
+  "comparisons": {
+    "pooled": {
+      "primary_17_positions": {
+        "label": "position level, all reps",
+        "metrics": {
+          "faithfulness": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 3.8,
+            "chessgpt_mean": 2.0470588235294116,
+            "mean_paired_difference": 1.7529411764705882,
+            "median_paired_difference": 1.9999999999999998,
+            "ours_higher": 14,
+            "ties": 1,
+            "chessgpt_higher": 2,
+            "sign_test_p": 0.004180908203125,
+            "wilcoxon_w_plus": 133.0,
+            "wilcoxon_n_nonzero": 16,
+            "wilcoxon_exact_p": 0.000152587890625,
+            "bootstrap_95ci_mean_difference": [
+              1.215686274509804,
+              2.238235294117647
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.45,
+                "chessgpt": 2.8,
+                "difference": 1.6500000000000004
+              },
+              "002": {
+                "ours": 4.533333333333333,
+                "chessgpt": 2.2,
+                "difference": 2.333333333333333
+              },
+              "003": {
+                "ours": 4.6,
+                "chessgpt": 1.9,
+                "difference": 2.6999999999999997
+              },
+              "004": {
+                "ours": 4.733333333333333,
+                "chessgpt": 1.9,
+                "difference": 2.8333333333333335
+              },
+              "005": {
+                "ours": 4.533333333333333,
+                "chessgpt": 1.7,
+                "difference": 2.833333333333333
+              },
+              "006": {
+                "ours": 4.266666666666667,
+                "chessgpt": 2.3,
+                "difference": 1.9666666666666668
+              },
+              "007": {
+                "ours": 3.8,
+                "chessgpt": 1.8,
+                "difference": 1.9999999999999998
+              },
+              "009": {
+                "ours": 2.6666666666666665,
+                "chessgpt": 1.7,
+                "difference": 0.9666666666666666
+              },
+              "010": {
+                "ours": 4.4,
+                "chessgpt": 1.7,
+                "difference": 2.7
+              },
+              "027": {
+                "ours": 1.5,
+                "chessgpt": 1.9,
+                "difference": -0.3999999999999999
+              },
+              "031": {
+                "ours": 4.233333333333333,
+                "chessgpt": 2.3,
+                "difference": 1.9333333333333336
+              },
+              "033+037": {
+                "ours": 4.116666666666667,
+                "chessgpt": 2.0,
+                "difference": 2.116666666666667
+              },
+              "034": {
+                "ours": 4.733333333333333,
+                "chessgpt": 2.0,
+                "difference": 2.7333333333333334
+              },
+              "035": {
+                "ours": 4.266666666666667,
+                "chessgpt": 2.3,
+                "difference": 1.9666666666666668
+              },
+              "036": {
+                "ours": 4.4,
+                "chessgpt": 2.3,
+                "difference": 2.1000000000000005
+              },
+              "038": {
+                "ours": 1.7666666666666666,
+                "chessgpt": 2.4,
+                "difference": -0.6333333333333333
+              },
+              "047": {
+                "ours": 1.6,
+                "chessgpt": 1.6,
+                "difference": 0.0
+              }
+            },
+            "sign_test_p_holm": 0.00836181640625,
+            "wilcoxon_exact_p_holm": 0.0006103515625,
+            "pct_improvement_over_chessgpt": 85.63218390804597
+          },
+          "pedagogical_value": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 3.734313725490196,
+            "chessgpt_mean": 1.7029411764705882,
+            "mean_paired_difference": 2.0313725490196077,
+            "median_paired_difference": 2.483333333333333,
+            "ours_higher": 14,
+            "ties": 0,
+            "chessgpt_higher": 3,
+            "sign_test_p": 0.012725830078125,
+            "wilcoxon_w_plus": 147.0,
+            "wilcoxon_n_nonzero": 17,
+            "wilcoxon_exact_p": 0.000213623046875,
+            "bootstrap_95ci_mean_difference": [
+              1.4833333333333332,
+              2.514705882352941
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.383333333333333,
+                "chessgpt": 1.9,
+                "difference": 2.483333333333333
+              },
+              "002": {
+                "ours": 4.5,
+                "chessgpt": 1.9,
+                "difference": 2.6
+              },
+              "003": {
+                "ours": 4.5,
+                "chessgpt": 1.6,
+                "difference": 2.9
+              },
+              "004": {
+                "ours": 4.5,
+                "chessgpt": 1.6,
+                "difference": 2.9
+              },
+              "005": {
+                "ours": 4.566666666666666,
+                "chessgpt": 1.4,
+                "difference": 3.1666666666666665
+              },
+              "006": {
+                "ours": 4.233333333333333,
+                "chessgpt": 2.0,
+                "difference": 2.2333333333333334
+              },
+              "007": {
+                "ours": 4.0,
+                "chessgpt": 1.8,
+                "difference": 2.2
+              },
+              "009": {
+                "ours": 2.6333333333333333,
+                "chessgpt": 1.4,
+                "difference": 1.2333333333333334
+              },
+              "010": {
+                "ours": 4.133333333333334,
+                "chessgpt": 1.5,
+                "difference": 2.6333333333333337
+              },
+              "027": {
+                "ours": 1.4333333333333333,
+                "chessgpt": 1.8,
+                "difference": -0.3666666666666667
+              },
+              "031": {
+                "ours": 4.1,
+                "chessgpt": 1.7,
+                "difference": 2.3999999999999995
+              },
+              "033+037": {
+                "ours": 4.066666666666666,
+                "chessgpt": 1.65,
+                "difference": 2.4166666666666665
+              },
+              "034": {
+                "ours": 4.566666666666666,
+                "chessgpt": 1.8,
+                "difference": 2.7666666666666666
+              },
+              "035": {
+                "ours": 4.233333333333333,
+                "chessgpt": 1.7,
+                "difference": 2.533333333333333
+              },
+              "036": {
+                "ours": 4.3,
+                "chessgpt": 1.7,
+                "difference": 2.5999999999999996
+              },
+              "038": {
+                "ours": 1.7666666666666666,
+                "chessgpt": 1.9,
+                "difference": -0.1333333333333333
+              },
+              "047": {
+                "ours": 1.5666666666666667,
+                "chessgpt": 1.6,
+                "difference": -0.03333333333333344
+              }
+            },
+            "sign_test_p_holm": 0.012725830078125,
+            "wilcoxon_exact_p_holm": 0.000640869140625,
+            "pct_improvement_over_chessgpt": 119.28612550374208
+          }
+        },
+        "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+      },
+      "sensitivity": {
+        "exclude_chessgpt_without_eot": {
+          "label": "position level, ChessGPT responses without <|endoftext|> removed",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.8,
+              "chessgpt_mean": 2.0725490196078433,
+              "mean_paired_difference": 1.727450980392157,
+              "median_paired_difference": 2.05,
+              "ours_higher": 15,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.002349853515625,
+              "wilcoxon_w_plus": 148.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                1.1977124183006536,
+                2.2091503267973858
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.45,
+                  "chessgpt": 2.888888888888889,
+                  "difference": 1.5611111111111113
+                },
+                "002": {
+                  "ours": 4.533333333333333,
+                  "chessgpt": 2.25,
+                  "difference": 2.283333333333333
+                },
+                "003": {
+                  "ours": 4.6,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 2.711111111111111
+                },
+                "004": {
+                  "ours": 4.733333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.7333333333333334
+                },
+                "005": {
+                  "ours": 4.533333333333333,
+                  "chessgpt": 1.7,
+                  "difference": 2.833333333333333
+                },
+                "006": {
+                  "ours": 4.266666666666667,
+                  "chessgpt": 2.3,
+                  "difference": 1.9666666666666668
+                },
+                "007": {
+                  "ours": 3.8,
+                  "chessgpt": 1.75,
+                  "difference": 2.05
+                },
+                "009": {
+                  "ours": 2.6666666666666665,
+                  "chessgpt": 1.7,
+                  "difference": 0.9666666666666666
+                },
+                "010": {
+                  "ours": 4.4,
+                  "chessgpt": 1.75,
+                  "difference": 2.6500000000000004
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": -0.38888888888888884
+                },
+                "031": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 2.5,
+                  "difference": 1.7333333333333334
+                },
+                "033+037": {
+                  "ours": 4.116666666666667,
+                  "chessgpt": 2.061111111111111,
+                  "difference": 2.0555555555555562
+                },
+                "034": {
+                  "ours": 4.733333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.7333333333333334
+                },
+                "035": {
+                  "ours": 4.266666666666667,
+                  "chessgpt": 2.3,
+                  "difference": 1.9666666666666668
+                },
+                "036": {
+                  "ours": 4.4,
+                  "chessgpt": 2.3,
+                  "difference": 2.1000000000000005
+                },
+                "038": {
+                  "ours": 1.7666666666666666,
+                  "chessgpt": 2.4,
+                  "difference": -0.6333333333333333
+                },
+                "047": {
+                  "ours": 1.6,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 0.04444444444444451
+                }
+              },
+              "sign_test_p_holm": 0.00469970703125,
+              "wilcoxon_exact_p_holm": 0.0006103515625,
+              "pct_improvement_over_chessgpt": 83.34910122989592
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.734313725490196,
+              "chessgpt_mean": 1.7075163398692812,
+              "mean_paired_difference": 2.026797385620915,
+              "median_paired_difference": 2.494444444444444,
+              "ours_higher": 15,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.002349853515625,
+              "wilcoxon_w_plus": 148.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                1.4857843137254902,
+                2.510294117647059
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.383333333333333,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 2.494444444444444
+                },
+                "002": {
+                  "ours": 4.5,
+                  "chessgpt": 1.875,
+                  "difference": 2.625
+                },
+                "003": {
+                  "ours": 4.5,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 2.9444444444444446
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6666666666666667,
+                  "difference": 2.833333333333333
+                },
+                "005": {
+                  "ours": 4.566666666666666,
+                  "chessgpt": 1.4,
+                  "difference": 3.1666666666666665
+                },
+                "006": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.2333333333333334
+                },
+                "007": {
+                  "ours": 4.0,
+                  "chessgpt": 1.75,
+                  "difference": 2.25
+                },
+                "009": {
+                  "ours": 2.6333333333333333,
+                  "chessgpt": 1.4,
+                  "difference": 1.2333333333333334
+                },
+                "010": {
+                  "ours": 4.133333333333334,
+                  "chessgpt": 1.5,
+                  "difference": 2.6333333333333337
+                },
+                "027": {
+                  "ours": 1.4333333333333333,
+                  "chessgpt": 1.7777777777777777,
+                  "difference": -0.34444444444444433
+                },
+                "031": {
+                  "ours": 4.1,
+                  "chessgpt": 1.875,
+                  "difference": 2.2249999999999996
+                },
+                "033+037": {
+                  "ours": 4.066666666666666,
+                  "chessgpt": 1.6833333333333333,
+                  "difference": 2.383333333333333
+                },
+                "034": {
+                  "ours": 4.566666666666666,
+                  "chessgpt": 1.8,
+                  "difference": 2.7666666666666666
+                },
+                "035": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 1.7,
+                  "difference": 2.533333333333333
+                },
+                "036": {
+                  "ours": 4.3,
+                  "chessgpt": 1.7,
+                  "difference": 2.5999999999999996
+                },
+                "038": {
+                  "ours": 1.7666666666666666,
+                  "chessgpt": 1.9,
+                  "difference": -0.1333333333333333
+                },
+                "047": {
+                  "ours": 1.5666666666666667,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 0.011111111111111072
+                }
+              },
+              "sign_test_p_holm": 0.00469970703125,
+              "wilcoxon_exact_p_holm": 0.0006103515625,
+              "pct_improvement_over_chessgpt": 118.69856459330143
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "case_level_19": {
+          "label": "case level, 19 cases, no FEN merge",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 3.8508771929824563,
+              "chessgpt_mean": 2.0842105263157897,
+              "mean_paired_difference": 1.7666666666666668,
+              "median_paired_difference": 1.9999999999999998,
+              "ours_higher": 16,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.001312255859375,
+              "wilcoxon_w_plus": 168.0,
+              "wilcoxon_n_nonzero": 18,
+              "wilcoxon_exact_p": 3.814697265625e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.280701754385965,
+                2.2017543859649122
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.466666666666667,
+                  "chessgpt": 2.8,
+                  "difference": 1.666666666666667
+                },
+                "002": {
+                  "ours": 4.533333333333333,
+                  "chessgpt": 2.2,
+                  "difference": 2.333333333333333
+                },
+                "003": {
+                  "ours": 4.6,
+                  "chessgpt": 1.9,
+                  "difference": 2.6999999999999997
+                },
+                "004": {
+                  "ours": 4.733333333333333,
+                  "chessgpt": 1.9,
+                  "difference": 2.8333333333333335
+                },
+                "005": {
+                  "ours": 4.533333333333333,
+                  "chessgpt": 1.7,
+                  "difference": 2.833333333333333
+                },
+                "006": {
+                  "ours": 4.266666666666667,
+                  "chessgpt": 2.3,
+                  "difference": 1.9666666666666668
+                },
+                "007": {
+                  "ours": 3.8,
+                  "chessgpt": 1.8,
+                  "difference": 1.9999999999999998
+                },
+                "009": {
+                  "ours": 2.6666666666666665,
+                  "chessgpt": 1.7,
+                  "difference": 0.9666666666666666
+                },
+                "010": {
+                  "ours": 4.4,
+                  "chessgpt": 1.7,
+                  "difference": 2.7
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.9,
+                  "difference": -0.3999999999999999
+                },
+                "031": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 2.3,
+                  "difference": 1.9333333333333336
+                },
+                "033": {
+                  "ours": 4.133333333333334,
+                  "chessgpt": 2.1,
+                  "difference": 2.0333333333333337
+                },
+                "034": {
+                  "ours": 4.733333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.7333333333333334
+                },
+                "035": {
+                  "ours": 4.266666666666667,
+                  "chessgpt": 2.3,
+                  "difference": 1.9666666666666668
+                },
+                "036": {
+                  "ours": 4.4,
+                  "chessgpt": 2.3,
+                  "difference": 2.1000000000000005
+                },
+                "037": {
+                  "ours": 4.1,
+                  "chessgpt": 1.9,
+                  "difference": 2.1999999999999997
+                },
+                "038": {
+                  "ours": 1.7666666666666666,
+                  "chessgpt": 2.4,
+                  "difference": -0.6333333333333333
+                },
+                "039": {
+                  "ours": 4.433333333333334,
+                  "chessgpt": 2.8,
+                  "difference": 1.6333333333333337
+                },
+                "047": {
+                  "ours": 1.6,
+                  "chessgpt": 1.6,
+                  "difference": 0.0
+                }
+              },
+              "sign_test_p_holm": 0.00262451171875,
+              "wilcoxon_exact_p_holm": 0.000152587890625,
+              "pct_improvement_over_chessgpt": 84.76430976430976
+            },
+            "pedagogical_value": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 3.785964912280702,
+              "chessgpt_mean": 1.7105263157894737,
+              "mean_paired_difference": 2.075438596491228,
+              "median_paired_difference": 2.4666666666666663,
+              "ours_higher": 16,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.004425048828125,
+              "wilcoxon_w_plus": 184.0,
+              "wilcoxon_n_nonzero": 19,
+              "wilcoxon_exact_p": 5.340576171875e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.575438596491228,
+                2.505263157894737
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.433333333333334,
+                  "chessgpt": 2.0,
+                  "difference": 2.4333333333333336
+                },
+                "002": {
+                  "ours": 4.5,
+                  "chessgpt": 1.9,
+                  "difference": 2.6
+                },
+                "003": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6,
+                  "difference": 2.9
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6,
+                  "difference": 2.9
+                },
+                "005": {
+                  "ours": 4.566666666666666,
+                  "chessgpt": 1.4,
+                  "difference": 3.1666666666666665
+                },
+                "006": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.2333333333333334
+                },
+                "007": {
+                  "ours": 4.0,
+                  "chessgpt": 1.8,
+                  "difference": 2.2
+                },
+                "009": {
+                  "ours": 2.6333333333333333,
+                  "chessgpt": 1.4,
+                  "difference": 1.2333333333333334
+                },
+                "010": {
+                  "ours": 4.133333333333334,
+                  "chessgpt": 1.5,
+                  "difference": 2.6333333333333337
+                },
+                "027": {
+                  "ours": 1.4333333333333333,
+                  "chessgpt": 1.8,
+                  "difference": -0.3666666666666667
+                },
+                "031": {
+                  "ours": 4.1,
+                  "chessgpt": 1.7,
+                  "difference": 2.3999999999999995
+                },
+                "033": {
+                  "ours": 4.066666666666666,
+                  "chessgpt": 1.6,
+                  "difference": 2.4666666666666663
+                },
+                "034": {
+                  "ours": 4.566666666666666,
+                  "chessgpt": 1.8,
+                  "difference": 2.7666666666666666
+                },
+                "035": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 1.7,
+                  "difference": 2.533333333333333
+                },
+                "036": {
+                  "ours": 4.3,
+                  "chessgpt": 1.7,
+                  "difference": 2.5999999999999996
+                },
+                "037": {
+                  "ours": 4.066666666666666,
+                  "chessgpt": 1.7,
+                  "difference": 2.3666666666666663
+                },
+                "038": {
+                  "ours": 1.7666666666666666,
+                  "chessgpt": 1.9,
+                  "difference": -0.1333333333333333
+                },
+                "039": {
+                  "ours": 4.333333333333333,
+                  "chessgpt": 1.8,
+                  "difference": 2.533333333333333
+                },
+                "047": {
+                  "ours": 1.5666666666666667,
+                  "chessgpt": 1.6,
+                  "difference": -0.03333333333333344
+                }
+              },
+              "sign_test_p_holm": 0.004425048828125,
+              "wilcoxon_exact_p_holm": 0.00016021728515625,
+              "pct_improvement_over_chessgpt": 121.33333333333333
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "rep1_only": {
+          "label": "position level, rep 1 only",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.9313725490196076,
+              "chessgpt_mean": 1.9411764705882353,
+              "mean_paired_difference": 1.9901960784313726,
+              "median_paired_difference": 2.333333333333334,
+              "ours_higher": 13,
+              "ties": 1,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.021270751953125,
+              "wilcoxon_w_plus": 130.0,
+              "wilcoxon_n_nonzero": 16,
+              "wilcoxon_exact_p": 0.00042724609375,
+              "bootstrap_95ci_mean_difference": [
+                1.2254901960784312,
+                2.676470588235294
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.833333333333334,
+                  "chessgpt": 2.5,
+                  "difference": 2.333333333333334
+                },
+                "002": {
+                  "ours": 4.666666666666667,
+                  "chessgpt": 2.0,
+                  "difference": 2.666666666666667
+                },
+                "003": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 4.333333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.333333333333333
+                },
+                "007": {
+                  "ours": 4.333333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.333333333333333
+                },
+                "009": {
+                  "ours": 2.6666666666666665,
+                  "chessgpt": 1.0,
+                  "difference": 1.6666666666666665
+                },
+                "010": {
+                  "ours": 4.333333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.333333333333333
+                },
+                "027": {
+                  "ours": 1.6666666666666667,
+                  "chessgpt": 3.0,
+                  "difference": -1.3333333333333333
+                },
+                "031": {
+                  "ours": 4.666666666666667,
+                  "chessgpt": 5.0,
+                  "difference": -0.33333333333333304
+                },
+                "033+037": {
+                  "ours": 4.666666666666666,
+                  "chessgpt": 1.5,
+                  "difference": 3.166666666666666
+                },
+                "034": {
+                  "ours": 4.333333333333333,
+                  "chessgpt": 1.0,
+                  "difference": 3.333333333333333
+                },
+                "035": {
+                  "ours": 4.0,
+                  "chessgpt": 1.0,
+                  "difference": 3.0
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.3333333333333333,
+                  "chessgpt": 2.0,
+                  "difference": -0.6666666666666667
+                }
+              },
+              "sign_test_p_holm": 0.021270751953125,
+              "wilcoxon_exact_p_holm": 0.00128173828125,
+              "pct_improvement_over_chessgpt": 102.52525252525253
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.8921568627450984,
+              "chessgpt_mean": 1.6764705882352942,
+              "mean_paired_difference": 2.215686274509804,
+              "median_paired_difference": 2.666666666666667,
+              "ours_higher": 14,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.004180908203125,
+              "wilcoxon_w_plus": 133.0,
+              "wilcoxon_n_nonzero": 16,
+              "wilcoxon_exact_p": 0.0001220703125,
+              "bootstrap_95ci_mean_difference": [
+                1.4607843137254901,
+                2.8823529411764706
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.833333333333334,
+                  "chessgpt": 2.0,
+                  "difference": 2.833333333333334
+                },
+                "002": {
+                  "ours": 4.666666666666667,
+                  "chessgpt": 2.0,
+                  "difference": 2.666666666666667
+                },
+                "003": {
+                  "ours": 4.666666666666667,
+                  "chessgpt": 1.0,
+                  "difference": 3.666666666666667
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 4.666666666666667,
+                  "chessgpt": 2.0,
+                  "difference": 2.666666666666667
+                },
+                "007": {
+                  "ours": 4.666666666666667,
+                  "chessgpt": 2.0,
+                  "difference": 2.666666666666667
+                },
+                "009": {
+                  "ours": 2.6666666666666665,
+                  "chessgpt": 1.0,
+                  "difference": 1.6666666666666665
+                },
+                "010": {
+                  "ours": 3.6666666666666665,
+                  "chessgpt": 2.0,
+                  "difference": 1.6666666666666665
+                },
+                "027": {
+                  "ours": 1.6666666666666667,
+                  "chessgpt": 3.0,
+                  "difference": -1.3333333333333333
+                },
+                "031": {
+                  "ours": 4.666666666666667,
+                  "chessgpt": 3.0,
+                  "difference": 1.666666666666667
+                },
+                "033+037": {
+                  "ours": 4.333333333333333,
+                  "chessgpt": 1.5,
+                  "difference": 2.833333333333333
+                },
+                "034": {
+                  "ours": 4.0,
+                  "chessgpt": 1.0,
+                  "difference": 3.0
+                },
+                "035": {
+                  "ours": 4.333333333333333,
+                  "chessgpt": 1.0,
+                  "difference": 3.333333333333333
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.3333333333333333,
+                  "chessgpt": 2.0,
+                  "difference": -0.6666666666666667
+                }
+              },
+              "sign_test_p_holm": 0.00836181640625,
+              "wilcoxon_exact_p_holm": 0.00048828125,
+              "pct_improvement_over_chessgpt": 132.16374269005848
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "exclude_degenerate_run": {
+          "label": "position level, narrator outputs with a degenerate character run removed (only Llama 001 r2)",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.801487491548343,
+              "chessgpt_mean": 2.0470588235294116,
+              "mean_paired_difference": 1.7544286680189318,
+              "median_paired_difference": 1.9999999999999998,
+              "ours_higher": 14,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.004180908203125,
+              "wilcoxon_w_plus": 133.0,
+              "wilcoxon_n_nonzero": 16,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                1.2167004732927655,
+                2.2397227856659905
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.475287356321839,
+                  "chessgpt": 2.8,
+                  "difference": 1.6752873563218396
+                },
+                "002": {
+                  "ours": 4.533333333333333,
+                  "chessgpt": 2.2,
+                  "difference": 2.333333333333333
+                },
+                "003": {
+                  "ours": 4.6,
+                  "chessgpt": 1.9,
+                  "difference": 2.6999999999999997
+                },
+                "004": {
+                  "ours": 4.733333333333333,
+                  "chessgpt": 1.9,
+                  "difference": 2.8333333333333335
+                },
+                "005": {
+                  "ours": 4.533333333333333,
+                  "chessgpt": 1.7,
+                  "difference": 2.833333333333333
+                },
+                "006": {
+                  "ours": 4.266666666666667,
+                  "chessgpt": 2.3,
+                  "difference": 1.9666666666666668
+                },
+                "007": {
+                  "ours": 3.8,
+                  "chessgpt": 1.8,
+                  "difference": 1.9999999999999998
+                },
+                "009": {
+                  "ours": 2.6666666666666665,
+                  "chessgpt": 1.7,
+                  "difference": 0.9666666666666666
+                },
+                "010": {
+                  "ours": 4.4,
+                  "chessgpt": 1.7,
+                  "difference": 2.7
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.9,
+                  "difference": -0.3999999999999999
+                },
+                "031": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 2.3,
+                  "difference": 1.9333333333333336
+                },
+                "033+037": {
+                  "ours": 4.116666666666667,
+                  "chessgpt": 2.0,
+                  "difference": 2.116666666666667
+                },
+                "034": {
+                  "ours": 4.733333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.7333333333333334
+                },
+                "035": {
+                  "ours": 4.266666666666667,
+                  "chessgpt": 2.3,
+                  "difference": 1.9666666666666668
+                },
+                "036": {
+                  "ours": 4.4,
+                  "chessgpt": 2.3,
+                  "difference": 2.1000000000000005
+                },
+                "038": {
+                  "ours": 1.7666666666666666,
+                  "chessgpt": 2.4,
+                  "difference": -0.6333333333333333
+                },
+                "047": {
+                  "ours": 1.6,
+                  "chessgpt": 1.6,
+                  "difference": 0.0
+                }
+              },
+              "sign_test_p_holm": 0.00836181640625,
+              "wilcoxon_exact_p_holm": 0.0006103515625,
+              "pct_improvement_over_chessgpt": 85.70484872506277
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.7347532116294793,
+              "chessgpt_mean": 1.7029411764705882,
+              "mean_paired_difference": 2.031812035158891,
+              "median_paired_difference": 2.4908045977011493,
+              "ours_higher": 14,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.012725830078125,
+              "wilcoxon_w_plus": 147.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000213623046875,
+              "bootstrap_95ci_mean_difference": [
+                1.4833333333333332,
+                2.5154834347532113
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.390804597701149,
+                  "chessgpt": 1.9,
+                  "difference": 2.4908045977011493
+                },
+                "002": {
+                  "ours": 4.5,
+                  "chessgpt": 1.9,
+                  "difference": 2.6
+                },
+                "003": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6,
+                  "difference": 2.9
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6,
+                  "difference": 2.9
+                },
+                "005": {
+                  "ours": 4.566666666666666,
+                  "chessgpt": 1.4,
+                  "difference": 3.1666666666666665
+                },
+                "006": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 2.0,
+                  "difference": 2.2333333333333334
+                },
+                "007": {
+                  "ours": 4.0,
+                  "chessgpt": 1.8,
+                  "difference": 2.2
+                },
+                "009": {
+                  "ours": 2.6333333333333333,
+                  "chessgpt": 1.4,
+                  "difference": 1.2333333333333334
+                },
+                "010": {
+                  "ours": 4.133333333333334,
+                  "chessgpt": 1.5,
+                  "difference": 2.6333333333333337
+                },
+                "027": {
+                  "ours": 1.4333333333333333,
+                  "chessgpt": 1.8,
+                  "difference": -0.3666666666666667
+                },
+                "031": {
+                  "ours": 4.1,
+                  "chessgpt": 1.7,
+                  "difference": 2.3999999999999995
+                },
+                "033+037": {
+                  "ours": 4.066666666666666,
+                  "chessgpt": 1.65,
+                  "difference": 2.4166666666666665
+                },
+                "034": {
+                  "ours": 4.566666666666666,
+                  "chessgpt": 1.8,
+                  "difference": 2.7666666666666666
+                },
+                "035": {
+                  "ours": 4.233333333333333,
+                  "chessgpt": 1.7,
+                  "difference": 2.533333333333333
+                },
+                "036": {
+                  "ours": 4.3,
+                  "chessgpt": 1.7,
+                  "difference": 2.5999999999999996
+                },
+                "038": {
+                  "ours": 1.7666666666666666,
+                  "chessgpt": 1.9,
+                  "difference": -0.1333333333333333
+                },
+                "047": {
+                  "ours": 1.5666666666666667,
+                  "chessgpt": 1.6,
+                  "difference": -0.03333333333333344
+                }
+              },
+              "sign_test_p_holm": 0.012725830078125,
+              "wilcoxon_exact_p_holm": 0.000640869140625,
+              "pct_improvement_over_chessgpt": 119.31193297996941
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        }
+      }
+    },
+    "llama": {
+      "primary_17_positions": {
+        "label": "position level, all reps",
+        "metrics": {
+          "faithfulness": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 3.7735294117647062,
+            "chessgpt_mean": 2.0470588235294116,
+            "mean_paired_difference": 1.7264705882352942,
+            "median_paired_difference": 2.3,
+            "ours_higher": 14,
+            "ties": 0,
+            "chessgpt_higher": 3,
+            "sign_test_p": 0.012725830078125,
+            "wilcoxon_w_plus": 146.0,
+            "wilcoxon_n_nonzero": 17,
+            "wilcoxon_exact_p": 0.000274658203125,
+            "bootstrap_95ci_mean_difference": [
+              1.1205882352941177,
+              2.2735294117647062
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.2,
+                "chessgpt": 2.8,
+                "difference": 1.4000000000000004
+              },
+              "002": {
+                "ours": 4.5,
+                "chessgpt": 2.2,
+                "difference": 2.3
+              },
+              "003": {
+                "ours": 4.7,
+                "chessgpt": 1.9,
+                "difference": 2.8000000000000003
+              },
+              "004": {
+                "ours": 4.7,
+                "chessgpt": 1.9,
+                "difference": 2.8000000000000003
+              },
+              "005": {
+                "ours": 4.5,
+                "chessgpt": 1.7,
+                "difference": 2.8
+              },
+              "006": {
+                "ours": 4.3,
+                "chessgpt": 2.3,
+                "difference": 2.0
+              },
+              "007": {
+                "ours": 4.1,
+                "chessgpt": 1.8,
+                "difference": 2.3
+              },
+              "009": {
+                "ours": 2.2,
+                "chessgpt": 1.7,
+                "difference": 0.5000000000000002
+              },
+              "010": {
+                "ours": 4.4,
+                "chessgpt": 1.7,
+                "difference": 2.7
+              },
+              "027": {
+                "ours": 1.5,
+                "chessgpt": 1.9,
+                "difference": -0.3999999999999999
+              },
+              "031": {
+                "ours": 3.7,
+                "chessgpt": 2.3,
+                "difference": 1.4000000000000004
+              },
+              "033+037": {
+                "ours": 4.45,
+                "chessgpt": 2.0,
+                "difference": 2.45
+              },
+              "034": {
+                "ours": 4.8,
+                "chessgpt": 2.0,
+                "difference": 2.8
+              },
+              "035": {
+                "ours": 4.7,
+                "chessgpt": 2.3,
+                "difference": 2.4000000000000004
+              },
+              "036": {
+                "ours": 4.6,
+                "chessgpt": 2.3,
+                "difference": 2.3
+              },
+              "038": {
+                "ours": 1.4,
+                "chessgpt": 2.4,
+                "difference": -1.0
+              },
+              "047": {
+                "ours": 1.4,
+                "chessgpt": 1.6,
+                "difference": -0.20000000000000018
+              }
+            },
+            "sign_test_p_holm": 0.02545166015625,
+            "wilcoxon_exact_p_holm": 0.0008544921875,
+            "pct_improvement_over_chessgpt": 84.33908045977013,
+            "sign_test_p_holm_family12": 0.02545166015625,
+            "wilcoxon_exact_p_holm_family12": 0.001922607421875
+          },
+          "pedagogical_value": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 3.6558823529411764,
+            "chessgpt_mean": 1.7029411764705882,
+            "mean_paired_difference": 1.9529411764705884,
+            "median_paired_difference": 2.5000000000000004,
+            "ours_higher": 14,
+            "ties": 0,
+            "chessgpt_higher": 3,
+            "sign_test_p": 0.012725830078125,
+            "wilcoxon_w_plus": 147.0,
+            "wilcoxon_n_nonzero": 17,
+            "wilcoxon_exact_p": 0.000213623046875,
+            "bootstrap_95ci_mean_difference": [
+              1.3617647058823528,
+              2.4764705882352938
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.15,
+                "chessgpt": 1.9,
+                "difference": 2.2500000000000004
+              },
+              "002": {
+                "ours": 4.4,
+                "chessgpt": 1.9,
+                "difference": 2.5000000000000004
+              },
+              "003": {
+                "ours": 4.3,
+                "chessgpt": 1.6,
+                "difference": 2.6999999999999997
+              },
+              "004": {
+                "ours": 4.5,
+                "chessgpt": 1.6,
+                "difference": 2.9
+              },
+              "005": {
+                "ours": 4.5,
+                "chessgpt": 1.4,
+                "difference": 3.1
+              },
+              "006": {
+                "ours": 4.2,
+                "chessgpt": 2.0,
+                "difference": 2.2
+              },
+              "007": {
+                "ours": 4.3,
+                "chessgpt": 1.8,
+                "difference": 2.5
+              },
+              "009": {
+                "ours": 2.1,
+                "chessgpt": 1.4,
+                "difference": 0.7000000000000002
+              },
+              "010": {
+                "ours": 4.2,
+                "chessgpt": 1.5,
+                "difference": 2.7
+              },
+              "027": {
+                "ours": 1.5,
+                "chessgpt": 1.8,
+                "difference": -0.30000000000000004
+              },
+              "031": {
+                "ours": 3.7,
+                "chessgpt": 1.7,
+                "difference": 2.0
+              },
+              "033+037": {
+                "ours": 4.199999999999999,
+                "chessgpt": 1.65,
+                "difference": 2.5499999999999994
+              },
+              "034": {
+                "ours": 4.4,
+                "chessgpt": 1.8,
+                "difference": 2.6000000000000005
+              },
+              "035": {
+                "ours": 4.6,
+                "chessgpt": 1.7,
+                "difference": 2.8999999999999995
+              },
+              "036": {
+                "ours": 4.3,
+                "chessgpt": 1.7,
+                "difference": 2.5999999999999996
+              },
+              "038": {
+                "ours": 1.4,
+                "chessgpt": 1.9,
+                "difference": -0.5
+              },
+              "047": {
+                "ours": 1.4,
+                "chessgpt": 1.6,
+                "difference": -0.20000000000000018
+              }
+            },
+            "sign_test_p_holm": 0.02545166015625,
+            "wilcoxon_exact_p_holm": 0.0008544921875,
+            "pct_improvement_over_chessgpt": 114.6804835924007,
+            "sign_test_p_holm_family12": 0.02545166015625,
+            "wilcoxon_exact_p_holm_family12": 0.001708984375
+          }
+        },
+        "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+      },
+      "sensitivity": {
+        "exclude_chessgpt_without_eot": {
+          "label": "position level, ChessGPT responses without <|endoftext|> removed",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.7735294117647062,
+              "chessgpt_mean": 2.0725490196078433,
+              "mean_paired_difference": 1.700980392156863,
+              "median_paired_difference": 2.3,
+              "ours_higher": 14,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.012725830078125,
+              "wilcoxon_w_plus": 146.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.0002899169921875,
+              "bootstrap_95ci_mean_difference": [
+                1.0983660130718955,
+                2.2441176470588236
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.2,
+                  "chessgpt": 2.888888888888889,
+                  "difference": 1.3111111111111113
+                },
+                "002": {
+                  "ours": 4.5,
+                  "chessgpt": 2.25,
+                  "difference": 2.25
+                },
+                "003": {
+                  "ours": 4.7,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 2.8111111111111113
+                },
+                "004": {
+                  "ours": 4.7,
+                  "chessgpt": 2.0,
+                  "difference": 2.7
+                },
+                "005": {
+                  "ours": 4.5,
+                  "chessgpt": 1.7,
+                  "difference": 2.8
+                },
+                "006": {
+                  "ours": 4.3,
+                  "chessgpt": 2.3,
+                  "difference": 2.0
+                },
+                "007": {
+                  "ours": 4.1,
+                  "chessgpt": 1.75,
+                  "difference": 2.3499999999999996
+                },
+                "009": {
+                  "ours": 2.2,
+                  "chessgpt": 1.7,
+                  "difference": 0.5000000000000002
+                },
+                "010": {
+                  "ours": 4.4,
+                  "chessgpt": 1.75,
+                  "difference": 2.6500000000000004
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": -0.38888888888888884
+                },
+                "031": {
+                  "ours": 3.7,
+                  "chessgpt": 2.5,
+                  "difference": 1.2000000000000002
+                },
+                "033+037": {
+                  "ours": 4.45,
+                  "chessgpt": 2.061111111111111,
+                  "difference": 2.3888888888888893
+                },
+                "034": {
+                  "ours": 4.8,
+                  "chessgpt": 2.0,
+                  "difference": 2.8
+                },
+                "035": {
+                  "ours": 4.7,
+                  "chessgpt": 2.3,
+                  "difference": 2.4000000000000004
+                },
+                "036": {
+                  "ours": 4.6,
+                  "chessgpt": 2.3,
+                  "difference": 2.3
+                },
+                "038": {
+                  "ours": 1.4,
+                  "chessgpt": 2.4,
+                  "difference": -1.0
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": -0.15555555555555567
+                }
+              },
+              "sign_test_p_holm": 0.02545166015625,
+              "wilcoxon_exact_p_holm": 0.0008697509765625,
+              "pct_improvement_over_chessgpt": 82.07190160832545
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.6558823529411764,
+              "chessgpt_mean": 1.7075163398692812,
+              "mean_paired_difference": 1.9483660130718954,
+              "median_paired_difference": 2.5250000000000004,
+              "ours_higher": 14,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.012725830078125,
+              "wilcoxon_w_plus": 147.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000213623046875,
+              "bootstrap_95ci_mean_difference": [
+                1.363562091503268,
+                2.4704248366013073
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.15,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 2.2611111111111115
+                },
+                "002": {
+                  "ours": 4.4,
+                  "chessgpt": 1.875,
+                  "difference": 2.5250000000000004
+                },
+                "003": {
+                  "ours": 4.3,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 2.7444444444444445
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6666666666666667,
+                  "difference": 2.833333333333333
+                },
+                "005": {
+                  "ours": 4.5,
+                  "chessgpt": 1.4,
+                  "difference": 3.1
+                },
+                "006": {
+                  "ours": 4.2,
+                  "chessgpt": 2.0,
+                  "difference": 2.2
+                },
+                "007": {
+                  "ours": 4.3,
+                  "chessgpt": 1.75,
+                  "difference": 2.55
+                },
+                "009": {
+                  "ours": 2.1,
+                  "chessgpt": 1.4,
+                  "difference": 0.7000000000000002
+                },
+                "010": {
+                  "ours": 4.2,
+                  "chessgpt": 1.5,
+                  "difference": 2.7
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.7777777777777777,
+                  "difference": -0.2777777777777777
+                },
+                "031": {
+                  "ours": 3.7,
+                  "chessgpt": 1.875,
+                  "difference": 1.8250000000000002
+                },
+                "033+037": {
+                  "ours": 4.199999999999999,
+                  "chessgpt": 1.6833333333333333,
+                  "difference": 2.5166666666666657
+                },
+                "034": {
+                  "ours": 4.4,
+                  "chessgpt": 1.8,
+                  "difference": 2.6000000000000005
+                },
+                "035": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "036": {
+                  "ours": 4.3,
+                  "chessgpt": 1.7,
+                  "difference": 2.5999999999999996
+                },
+                "038": {
+                  "ours": 1.4,
+                  "chessgpt": 1.9,
+                  "difference": -0.5
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": -0.15555555555555567
+                }
+              },
+              "sign_test_p_holm": 0.02545166015625,
+              "wilcoxon_exact_p_holm": 0.0008544921875,
+              "pct_improvement_over_chessgpt": 114.10526315789473
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "case_level_19": {
+          "label": "case level, 19 cases, no FEN merge",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 3.831578947368421,
+              "chessgpt_mean": 2.0842105263157897,
+              "mean_paired_difference": 1.7473684210526317,
+              "median_paired_difference": 2.3,
+              "ours_higher": 16,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.004425048828125,
+              "wilcoxon_w_plus": 183.0,
+              "wilcoxon_n_nonzero": 19,
+              "wilcoxon_exact_p": 7.2479248046875e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.2,
+                2.2421052631578946
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.2,
+                  "chessgpt": 2.8,
+                  "difference": 1.4000000000000004
+                },
+                "002": {
+                  "ours": 4.5,
+                  "chessgpt": 2.2,
+                  "difference": 2.3
+                },
+                "003": {
+                  "ours": 4.7,
+                  "chessgpt": 1.9,
+                  "difference": 2.8000000000000003
+                },
+                "004": {
+                  "ours": 4.7,
+                  "chessgpt": 1.9,
+                  "difference": 2.8000000000000003
+                },
+                "005": {
+                  "ours": 4.5,
+                  "chessgpt": 1.7,
+                  "difference": 2.8
+                },
+                "006": {
+                  "ours": 4.3,
+                  "chessgpt": 2.3,
+                  "difference": 2.0
+                },
+                "007": {
+                  "ours": 4.1,
+                  "chessgpt": 1.8,
+                  "difference": 2.3
+                },
+                "009": {
+                  "ours": 2.2,
+                  "chessgpt": 1.7,
+                  "difference": 0.5000000000000002
+                },
+                "010": {
+                  "ours": 4.4,
+                  "chessgpt": 1.7,
+                  "difference": 2.7
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.9,
+                  "difference": -0.3999999999999999
+                },
+                "031": {
+                  "ours": 3.7,
+                  "chessgpt": 2.3,
+                  "difference": 1.4000000000000004
+                },
+                "033": {
+                  "ours": 4.7,
+                  "chessgpt": 2.1,
+                  "difference": 2.6
+                },
+                "034": {
+                  "ours": 4.8,
+                  "chessgpt": 2.0,
+                  "difference": 2.8
+                },
+                "035": {
+                  "ours": 4.7,
+                  "chessgpt": 2.3,
+                  "difference": 2.4000000000000004
+                },
+                "036": {
+                  "ours": 4.6,
+                  "chessgpt": 2.3,
+                  "difference": 2.3
+                },
+                "037": {
+                  "ours": 4.2,
+                  "chessgpt": 1.9,
+                  "difference": 2.3000000000000003
+                },
+                "038": {
+                  "ours": 1.4,
+                  "chessgpt": 2.4,
+                  "difference": -1.0
+                },
+                "039": {
+                  "ours": 4.2,
+                  "chessgpt": 2.8,
+                  "difference": 1.4000000000000004
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.6,
+                  "difference": -0.20000000000000018
+                }
+              },
+              "sign_test_p_holm": 0.00885009765625,
+              "wilcoxon_exact_p_holm": 0.000217437744140625,
+              "pct_improvement_over_chessgpt": 83.83838383838383
+            },
+            "pedagogical_value": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 3.710526315789474,
+              "chessgpt_mean": 1.7105263157894737,
+              "mean_paired_difference": 2.0,
+              "median_paired_difference": 2.5,
+              "ours_higher": 16,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.004425048828125,
+              "wilcoxon_w_plus": 184.0,
+              "wilcoxon_n_nonzero": 19,
+              "wilcoxon_exact_p": 4.9591064453125e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.4684210526315788,
+                2.4631578947368418
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.2,
+                  "chessgpt": 2.0,
+                  "difference": 2.2
+                },
+                "002": {
+                  "ours": 4.4,
+                  "chessgpt": 1.9,
+                  "difference": 2.5000000000000004
+                },
+                "003": {
+                  "ours": 4.3,
+                  "chessgpt": 1.6,
+                  "difference": 2.6999999999999997
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6,
+                  "difference": 2.9
+                },
+                "005": {
+                  "ours": 4.5,
+                  "chessgpt": 1.4,
+                  "difference": 3.1
+                },
+                "006": {
+                  "ours": 4.2,
+                  "chessgpt": 2.0,
+                  "difference": 2.2
+                },
+                "007": {
+                  "ours": 4.3,
+                  "chessgpt": 1.8,
+                  "difference": 2.5
+                },
+                "009": {
+                  "ours": 2.1,
+                  "chessgpt": 1.4,
+                  "difference": 0.7000000000000002
+                },
+                "010": {
+                  "ours": 4.2,
+                  "chessgpt": 1.5,
+                  "difference": 2.7
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.8,
+                  "difference": -0.30000000000000004
+                },
+                "031": {
+                  "ours": 3.7,
+                  "chessgpt": 1.7,
+                  "difference": 2.0
+                },
+                "033": {
+                  "ours": 4.3,
+                  "chessgpt": 1.6,
+                  "difference": 2.6999999999999997
+                },
+                "034": {
+                  "ours": 4.4,
+                  "chessgpt": 1.8,
+                  "difference": 2.6000000000000005
+                },
+                "035": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "036": {
+                  "ours": 4.3,
+                  "chessgpt": 1.7,
+                  "difference": 2.5999999999999996
+                },
+                "037": {
+                  "ours": 4.1,
+                  "chessgpt": 1.7,
+                  "difference": 2.3999999999999995
+                },
+                "038": {
+                  "ours": 1.4,
+                  "chessgpt": 1.9,
+                  "difference": -0.5
+                },
+                "039": {
+                  "ours": 4.1,
+                  "chessgpt": 1.8,
+                  "difference": 2.3
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.6,
+                  "difference": -0.20000000000000018
+                }
+              },
+              "sign_test_p_holm": 0.00885009765625,
+              "wilcoxon_exact_p_holm": 0.0001983642578125,
+              "pct_improvement_over_chessgpt": 116.92307692307692
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "rep1_only": {
+          "label": "position level, rep 1 only",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.8529411764705883,
+              "chessgpt_mean": 1.9411764705882353,
+              "mean_paired_difference": 1.911764705882353,
+              "median_paired_difference": 2.5,
+              "ours_higher": 13,
+              "ties": 2,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.00738525390625,
+              "wilcoxon_w_plus": 114.0,
+              "wilcoxon_n_nonzero": 15,
+              "wilcoxon_exact_p": 0.00103759765625,
+              "bootstrap_95ci_mean_difference": [
+                1.1176470588235294,
+                2.676470588235294
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 5.0,
+                  "chessgpt": 2.5,
+                  "difference": 2.5
+                },
+                "002": {
+                  "ours": 4.0,
+                  "chessgpt": 2.0,
+                  "difference": 2.0
+                },
+                "003": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 3.0,
+                  "chessgpt": 2.0,
+                  "difference": 1.0
+                },
+                "007": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "009": {
+                  "ours": 2.0,
+                  "chessgpt": 1.0,
+                  "difference": 1.0
+                },
+                "010": {
+                  "ours": 3.0,
+                  "chessgpt": 2.0,
+                  "difference": 1.0
+                },
+                "027": {
+                  "ours": 2.0,
+                  "chessgpt": 3.0,
+                  "difference": -1.0
+                },
+                "031": {
+                  "ours": 5.0,
+                  "chessgpt": 5.0,
+                  "difference": 0.0
+                },
+                "033+037": {
+                  "ours": 4.5,
+                  "chessgpt": 1.5,
+                  "difference": 3.0
+                },
+                "034": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "035": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.0,
+                  "chessgpt": 2.0,
+                  "difference": -1.0
+                }
+              },
+              "sign_test_p_holm": 0.00836181640625,
+              "wilcoxon_exact_p_holm": 0.00311279296875,
+              "pct_improvement_over_chessgpt": 98.48484848484848
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.764705882352941,
+              "chessgpt_mean": 1.6764705882352942,
+              "mean_paired_difference": 2.088235294117647,
+              "median_paired_difference": 2.5,
+              "ours_higher": 14,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.004180908203125,
+              "wilcoxon_w_plus": 131.0,
+              "wilcoxon_n_nonzero": 16,
+              "wilcoxon_exact_p": 0.000335693359375,
+              "bootstrap_95ci_mean_difference": [
+                1.3235294117647058,
+                2.7941176470588234
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "002": {
+                  "ours": 4.0,
+                  "chessgpt": 2.0,
+                  "difference": 2.0
+                },
+                "003": {
+                  "ours": 4.0,
+                  "chessgpt": 1.0,
+                  "difference": 3.0
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 4.0,
+                  "chessgpt": 2.0,
+                  "difference": 2.0
+                },
+                "007": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "009": {
+                  "ours": 2.0,
+                  "chessgpt": 1.0,
+                  "difference": 1.0
+                },
+                "010": {
+                  "ours": 3.0,
+                  "chessgpt": 2.0,
+                  "difference": 1.0
+                },
+                "027": {
+                  "ours": 2.0,
+                  "chessgpt": 3.0,
+                  "difference": -1.0
+                },
+                "031": {
+                  "ours": 5.0,
+                  "chessgpt": 3.0,
+                  "difference": 2.0
+                },
+                "033+037": {
+                  "ours": 4.0,
+                  "chessgpt": 1.5,
+                  "difference": 2.5
+                },
+                "034": {
+                  "ours": 4.0,
+                  "chessgpt": 1.0,
+                  "difference": 3.0
+                },
+                "035": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.0,
+                  "chessgpt": 2.0,
+                  "difference": -1.0
+                }
+              },
+              "sign_test_p_holm": 0.00836181640625,
+              "wilcoxon_exact_p_holm": 0.0013427734375,
+              "pct_improvement_over_chessgpt": 124.56140350877193
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "exclude_degenerate_run": {
+          "label": "position level, narrator outputs with a degenerate character run removed (only Llama 001 r2)",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.7774509803921568,
+              "chessgpt_mean": 2.0470588235294116,
+              "mean_paired_difference": 1.7303921568627452,
+              "median_paired_difference": 2.3,
+              "ours_higher": 14,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.012725830078125,
+              "wilcoxon_w_plus": 146.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.0002899169921875,
+              "bootstrap_95ci_mean_difference": [
+                1.1235294117647059,
+                2.2774509803921568
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.266666666666667,
+                  "chessgpt": 2.8,
+                  "difference": 1.4666666666666668
+                },
+                "002": {
+                  "ours": 4.5,
+                  "chessgpt": 2.2,
+                  "difference": 2.3
+                },
+                "003": {
+                  "ours": 4.7,
+                  "chessgpt": 1.9,
+                  "difference": 2.8000000000000003
+                },
+                "004": {
+                  "ours": 4.7,
+                  "chessgpt": 1.9,
+                  "difference": 2.8000000000000003
+                },
+                "005": {
+                  "ours": 4.5,
+                  "chessgpt": 1.7,
+                  "difference": 2.8
+                },
+                "006": {
+                  "ours": 4.3,
+                  "chessgpt": 2.3,
+                  "difference": 2.0
+                },
+                "007": {
+                  "ours": 4.1,
+                  "chessgpt": 1.8,
+                  "difference": 2.3
+                },
+                "009": {
+                  "ours": 2.2,
+                  "chessgpt": 1.7,
+                  "difference": 0.5000000000000002
+                },
+                "010": {
+                  "ours": 4.4,
+                  "chessgpt": 1.7,
+                  "difference": 2.7
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.9,
+                  "difference": -0.3999999999999999
+                },
+                "031": {
+                  "ours": 3.7,
+                  "chessgpt": 2.3,
+                  "difference": 1.4000000000000004
+                },
+                "033+037": {
+                  "ours": 4.45,
+                  "chessgpt": 2.0,
+                  "difference": 2.45
+                },
+                "034": {
+                  "ours": 4.8,
+                  "chessgpt": 2.0,
+                  "difference": 2.8
+                },
+                "035": {
+                  "ours": 4.7,
+                  "chessgpt": 2.3,
+                  "difference": 2.4000000000000004
+                },
+                "036": {
+                  "ours": 4.6,
+                  "chessgpt": 2.3,
+                  "difference": 2.3
+                },
+                "038": {
+                  "ours": 1.4,
+                  "chessgpt": 2.4,
+                  "difference": -1.0
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.6,
+                  "difference": -0.20000000000000018
+                }
+              },
+              "sign_test_p_holm": 0.02545166015625,
+              "wilcoxon_exact_p_holm": 0.0008697509765625,
+              "pct_improvement_over_chessgpt": 84.53065134099619
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.656535947712418,
+              "chessgpt_mean": 1.7029411764705882,
+              "mean_paired_difference": 1.95359477124183,
+              "median_paired_difference": 2.5000000000000004,
+              "ours_higher": 14,
+              "ties": 0,
+              "chessgpt_higher": 3,
+              "sign_test_p": 0.012725830078125,
+              "wilcoxon_w_plus": 147.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000213623046875,
+              "bootstrap_95ci_mean_difference": [
+                1.3624183006535948,
+                2.476470588235294
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.161111111111111,
+                  "chessgpt": 1.9,
+                  "difference": 2.2611111111111115
+                },
+                "002": {
+                  "ours": 4.4,
+                  "chessgpt": 1.9,
+                  "difference": 2.5000000000000004
+                },
+                "003": {
+                  "ours": 4.3,
+                  "chessgpt": 1.6,
+                  "difference": 2.6999999999999997
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.6,
+                  "difference": 2.9
+                },
+                "005": {
+                  "ours": 4.5,
+                  "chessgpt": 1.4,
+                  "difference": 3.1
+                },
+                "006": {
+                  "ours": 4.2,
+                  "chessgpt": 2.0,
+                  "difference": 2.2
+                },
+                "007": {
+                  "ours": 4.3,
+                  "chessgpt": 1.8,
+                  "difference": 2.5
+                },
+                "009": {
+                  "ours": 2.1,
+                  "chessgpt": 1.4,
+                  "difference": 0.7000000000000002
+                },
+                "010": {
+                  "ours": 4.2,
+                  "chessgpt": 1.5,
+                  "difference": 2.7
+                },
+                "027": {
+                  "ours": 1.5,
+                  "chessgpt": 1.8,
+                  "difference": -0.30000000000000004
+                },
+                "031": {
+                  "ours": 3.7,
+                  "chessgpt": 1.7,
+                  "difference": 2.0
+                },
+                "033+037": {
+                  "ours": 4.199999999999999,
+                  "chessgpt": 1.65,
+                  "difference": 2.5499999999999994
+                },
+                "034": {
+                  "ours": 4.4,
+                  "chessgpt": 1.8,
+                  "difference": 2.6000000000000005
+                },
+                "035": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "036": {
+                  "ours": 4.3,
+                  "chessgpt": 1.7,
+                  "difference": 2.5999999999999996
+                },
+                "038": {
+                  "ours": 1.4,
+                  "chessgpt": 1.9,
+                  "difference": -0.5
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.6,
+                  "difference": -0.20000000000000018
+                }
+              },
+              "sign_test_p_holm": 0.02545166015625,
+              "wilcoxon_exact_p_holm": 0.0008544921875,
+              "pct_improvement_over_chessgpt": 114.71886394166187
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        }
+      }
+    },
+    "gemma_4_31b": {
+      "primary_17_positions": {
+        "label": "position level, all reps",
+        "metrics": {
+          "faithfulness": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 4.105882352941176,
+            "chessgpt_mean": 2.0470588235294116,
+            "mean_paired_difference": 2.0588235294117645,
+            "median_paired_difference": 2.5,
+            "ours_higher": 15,
+            "ties": 0,
+            "chessgpt_higher": 2,
+            "sign_test_p": 0.002349853515625,
+            "wilcoxon_w_plus": 148.0,
+            "wilcoxon_n_nonzero": 17,
+            "wilcoxon_exact_p": 0.000152587890625,
+            "bootstrap_95ci_mean_difference": [
+              1.5000000000000002,
+              2.5529411764705885
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.9,
+                "chessgpt": 2.8,
+                "difference": 2.1000000000000005
+              },
+              "002": {
+                "ours": 5.0,
+                "chessgpt": 2.2,
+                "difference": 2.8
+              },
+              "003": {
+                "ours": 4.9,
+                "chessgpt": 1.9,
+                "difference": 3.0000000000000004
+              },
+              "004": {
+                "ours": 5.0,
+                "chessgpt": 1.9,
+                "difference": 3.1
+              },
+              "005": {
+                "ours": 4.7,
+                "chessgpt": 1.7,
+                "difference": 3.0
+              },
+              "006": {
+                "ours": 5.0,
+                "chessgpt": 2.3,
+                "difference": 2.7
+              },
+              "007": {
+                "ours": 3.7,
+                "chessgpt": 1.8,
+                "difference": 1.9000000000000001
+              },
+              "009": {
+                "ours": 2.9,
+                "chessgpt": 1.7,
+                "difference": 1.2
+              },
+              "010": {
+                "ours": 4.2,
+                "chessgpt": 1.7,
+                "difference": 2.5
+              },
+              "027": {
+                "ours": 1.6,
+                "chessgpt": 1.9,
+                "difference": -0.2999999999999998
+              },
+              "031": {
+                "ours": 4.5,
+                "chessgpt": 2.3,
+                "difference": 2.2
+              },
+              "033+037": {
+                "ours": 4.9,
+                "chessgpt": 2.0,
+                "difference": 2.9000000000000004
+              },
+              "034": {
+                "ours": 4.9,
+                "chessgpt": 2.0,
+                "difference": 2.9000000000000004
+              },
+              "035": {
+                "ours": 4.8,
+                "chessgpt": 2.3,
+                "difference": 2.5
+              },
+              "036": {
+                "ours": 4.9,
+                "chessgpt": 2.3,
+                "difference": 2.6000000000000005
+              },
+              "038": {
+                "ours": 2.2,
+                "chessgpt": 2.4,
+                "difference": -0.19999999999999973
+              },
+              "047": {
+                "ours": 1.7,
+                "chessgpt": 1.6,
+                "difference": 0.09999999999999987
+              }
+            },
+            "sign_test_p_holm": 0.00469970703125,
+            "wilcoxon_exact_p_holm": 0.0006103515625,
+            "pct_improvement_over_chessgpt": 100.57471264367817,
+            "sign_test_p_holm_family12": 0.011749267578125,
+            "wilcoxon_exact_p_holm_family12": 0.00152587890625
+          },
+          "pedagogical_value": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 3.9558823529411766,
+            "chessgpt_mean": 1.7029411764705882,
+            "mean_paired_difference": 2.2529411764705882,
+            "median_paired_difference": 2.9000000000000004,
+            "ours_higher": 14,
+            "ties": 1,
+            "chessgpt_higher": 2,
+            "sign_test_p": 0.004180908203125,
+            "wilcoxon_w_plus": 133.0,
+            "wilcoxon_n_nonzero": 16,
+            "wilcoxon_exact_p": 0.000152587890625,
+            "bootstrap_95ci_mean_difference": [
+              1.6294117647058823,
+              2.788235294117647
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.800000000000001,
+                "chessgpt": 1.9,
+                "difference": 2.900000000000001
+              },
+              "002": {
+                "ours": 4.9,
+                "chessgpt": 1.9,
+                "difference": 3.0000000000000004
+              },
+              "003": {
+                "ours": 4.8,
+                "chessgpt": 1.6,
+                "difference": 3.1999999999999997
+              },
+              "004": {
+                "ours": 4.6,
+                "chessgpt": 1.6,
+                "difference": 2.9999999999999996
+              },
+              "005": {
+                "ours": 4.6,
+                "chessgpt": 1.4,
+                "difference": 3.1999999999999997
+              },
+              "006": {
+                "ours": 4.9,
+                "chessgpt": 2.0,
+                "difference": 2.9000000000000004
+              },
+              "007": {
+                "ours": 4.0,
+                "chessgpt": 1.8,
+                "difference": 2.2
+              },
+              "009": {
+                "ours": 2.6,
+                "chessgpt": 1.4,
+                "difference": 1.2000000000000002
+              },
+              "010": {
+                "ours": 4.1,
+                "chessgpt": 1.5,
+                "difference": 2.5999999999999996
+              },
+              "027": {
+                "ours": 1.4,
+                "chessgpt": 1.8,
+                "difference": -0.40000000000000013
+              },
+              "031": {
+                "ours": 4.5,
+                "chessgpt": 1.7,
+                "difference": 2.8
+              },
+              "033+037": {
+                "ours": 4.75,
+                "chessgpt": 1.65,
+                "difference": 3.1
+              },
+              "034": {
+                "ours": 4.7,
+                "chessgpt": 1.8,
+                "difference": 2.9000000000000004
+              },
+              "035": {
+                "ours": 4.6,
+                "chessgpt": 1.7,
+                "difference": 2.8999999999999995
+              },
+              "036": {
+                "ours": 4.7,
+                "chessgpt": 1.7,
+                "difference": 3.0
+              },
+              "038": {
+                "ours": 1.9,
+                "chessgpt": 1.9,
+                "difference": 0.0
+              },
+              "047": {
+                "ours": 1.4,
+                "chessgpt": 1.6,
+                "difference": -0.20000000000000018
+              }
+            },
+            "sign_test_p_holm": 0.00469970703125,
+            "wilcoxon_exact_p_holm": 0.0006103515625,
+            "pct_improvement_over_chessgpt": 132.29706390328153,
+            "sign_test_p_holm_family12": 0.012542724609375,
+            "wilcoxon_exact_p_holm_family12": 0.00152587890625
+          }
+        },
+        "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+      },
+      "sensitivity": {
+        "exclude_chessgpt_without_eot": {
+          "label": "position level, ChessGPT responses without <|endoftext|> removed",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 4.105882352941176,
+              "chessgpt_mean": 2.0725490196078433,
+              "mean_paired_difference": 2.0333333333333337,
+              "median_paired_difference": 2.5,
+              "ours_higher": 15,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.002349853515625,
+              "wilcoxon_w_plus": 148.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                1.4820261437908497,
+                2.518954248366013
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.9,
+                  "chessgpt": 2.888888888888889,
+                  "difference": 2.0111111111111115
+                },
+                "002": {
+                  "ours": 5.0,
+                  "chessgpt": 2.25,
+                  "difference": 2.75
+                },
+                "003": {
+                  "ours": 4.9,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 3.0111111111111115
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "005": {
+                  "ours": 4.7,
+                  "chessgpt": 1.7,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 5.0,
+                  "chessgpt": 2.3,
+                  "difference": 2.7
+                },
+                "007": {
+                  "ours": 3.7,
+                  "chessgpt": 1.75,
+                  "difference": 1.9500000000000002
+                },
+                "009": {
+                  "ours": 2.9,
+                  "chessgpt": 1.7,
+                  "difference": 1.2
+                },
+                "010": {
+                  "ours": 4.2,
+                  "chessgpt": 1.75,
+                  "difference": 2.45
+                },
+                "027": {
+                  "ours": 1.6,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": -0.28888888888888875
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 2.5,
+                  "difference": 2.0
+                },
+                "033+037": {
+                  "ours": 4.9,
+                  "chessgpt": 2.061111111111111,
+                  "difference": 2.8388888888888895
+                },
+                "034": {
+                  "ours": 4.9,
+                  "chessgpt": 2.0,
+                  "difference": 2.9000000000000004
+                },
+                "035": {
+                  "ours": 4.8,
+                  "chessgpt": 2.3,
+                  "difference": 2.5
+                },
+                "036": {
+                  "ours": 4.9,
+                  "chessgpt": 2.3,
+                  "difference": 2.6000000000000005
+                },
+                "038": {
+                  "ours": 2.2,
+                  "chessgpt": 2.4,
+                  "difference": -0.19999999999999973
+                },
+                "047": {
+                  "ours": 1.7,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 0.14444444444444438
+                }
+              },
+              "sign_test_p_holm": 0.00469970703125,
+              "wilcoxon_exact_p_holm": 0.0006103515625,
+              "pct_improvement_over_chessgpt": 98.10785241248819
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.9558823529411766,
+              "chessgpt_mean": 1.7075163398692812,
+              "mean_paired_difference": 2.2483660130718954,
+              "median_paired_difference": 2.9000000000000004,
+              "ours_higher": 14,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.004180908203125,
+              "wilcoxon_w_plus": 133.0,
+              "wilcoxon_n_nonzero": 16,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                1.6351307189542483,
+                2.7776143790849677
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.800000000000001,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 2.911111111111112
+                },
+                "002": {
+                  "ours": 4.9,
+                  "chessgpt": 1.875,
+                  "difference": 3.0250000000000004
+                },
+                "003": {
+                  "ours": 4.8,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 3.2444444444444445
+                },
+                "004": {
+                  "ours": 4.6,
+                  "chessgpt": 1.6666666666666667,
+                  "difference": 2.9333333333333327
+                },
+                "005": {
+                  "ours": 4.6,
+                  "chessgpt": 1.4,
+                  "difference": 3.1999999999999997
+                },
+                "006": {
+                  "ours": 4.9,
+                  "chessgpt": 2.0,
+                  "difference": 2.9000000000000004
+                },
+                "007": {
+                  "ours": 4.0,
+                  "chessgpt": 1.75,
+                  "difference": 2.25
+                },
+                "009": {
+                  "ours": 2.6,
+                  "chessgpt": 1.4,
+                  "difference": 1.2000000000000002
+                },
+                "010": {
+                  "ours": 4.1,
+                  "chessgpt": 1.5,
+                  "difference": 2.5999999999999996
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.7777777777777777,
+                  "difference": -0.37777777777777777
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 1.875,
+                  "difference": 2.625
+                },
+                "033+037": {
+                  "ours": 4.75,
+                  "chessgpt": 1.6833333333333333,
+                  "difference": 3.0666666666666664
+                },
+                "034": {
+                  "ours": 4.7,
+                  "chessgpt": 1.8,
+                  "difference": 2.9000000000000004
+                },
+                "035": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "036": {
+                  "ours": 4.7,
+                  "chessgpt": 1.7,
+                  "difference": 3.0
+                },
+                "038": {
+                  "ours": 1.9,
+                  "chessgpt": 1.9,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": -0.15555555555555567
+                }
+              },
+              "sign_test_p_holm": 0.00469970703125,
+              "wilcoxon_exact_p_holm": 0.0006103515625,
+              "pct_improvement_over_chessgpt": 131.67464114832535
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "case_level_19": {
+          "label": "case level, 19 cases, no FEN merge",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 4.189473684210527,
+              "chessgpt_mean": 2.0842105263157897,
+              "mean_paired_difference": 2.1052631578947367,
+              "median_paired_difference": 2.5,
+              "ours_higher": 17,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.000728607177734375,
+              "wilcoxon_w_plus": 185.0,
+              "wilcoxon_n_nonzero": 19,
+              "wilcoxon_exact_p": 3.814697265625e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.5947368421052632,
+                2.5526315789473686
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.8,
+                  "chessgpt": 2.8,
+                  "difference": 2.0
+                },
+                "002": {
+                  "ours": 5.0,
+                  "chessgpt": 2.2,
+                  "difference": 2.8
+                },
+                "003": {
+                  "ours": 4.9,
+                  "chessgpt": 1.9,
+                  "difference": 3.0000000000000004
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.9,
+                  "difference": 3.1
+                },
+                "005": {
+                  "ours": 4.7,
+                  "chessgpt": 1.7,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 5.0,
+                  "chessgpt": 2.3,
+                  "difference": 2.7
+                },
+                "007": {
+                  "ours": 3.7,
+                  "chessgpt": 1.8,
+                  "difference": 1.9000000000000001
+                },
+                "009": {
+                  "ours": 2.9,
+                  "chessgpt": 1.7,
+                  "difference": 1.2
+                },
+                "010": {
+                  "ours": 4.2,
+                  "chessgpt": 1.7,
+                  "difference": 2.5
+                },
+                "027": {
+                  "ours": 1.6,
+                  "chessgpt": 1.9,
+                  "difference": -0.2999999999999998
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 2.3,
+                  "difference": 2.2
+                },
+                "033": {
+                  "ours": 4.9,
+                  "chessgpt": 2.1,
+                  "difference": 2.8000000000000003
+                },
+                "034": {
+                  "ours": 4.9,
+                  "chessgpt": 2.0,
+                  "difference": 2.9000000000000004
+                },
+                "035": {
+                  "ours": 4.8,
+                  "chessgpt": 2.3,
+                  "difference": 2.5
+                },
+                "036": {
+                  "ours": 4.9,
+                  "chessgpt": 2.3,
+                  "difference": 2.6000000000000005
+                },
+                "037": {
+                  "ours": 4.9,
+                  "chessgpt": 1.9,
+                  "difference": 3.0000000000000004
+                },
+                "038": {
+                  "ours": 2.2,
+                  "chessgpt": 2.4,
+                  "difference": -0.19999999999999973
+                },
+                "039": {
+                  "ours": 5.0,
+                  "chessgpt": 2.8,
+                  "difference": 2.2
+                },
+                "047": {
+                  "ours": 1.7,
+                  "chessgpt": 1.6,
+                  "difference": 0.09999999999999987
+                }
+              },
+              "sign_test_p_holm": 0.00145721435546875,
+              "wilcoxon_exact_p_holm": 0.000152587890625,
+              "pct_improvement_over_chessgpt": 101.010101010101
+            },
+            "pedagogical_value": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 4.042105263157895,
+              "chessgpt_mean": 1.7105263157894737,
+              "mean_paired_difference": 2.331578947368421,
+              "median_paired_difference": 2.9000000000000004,
+              "ours_higher": 16,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.001312255859375,
+              "wilcoxon_w_plus": 168.0,
+              "wilcoxon_n_nonzero": 18,
+              "wilcoxon_exact_p": 3.814697265625e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.7684210526315787,
+                2.8105263157894735
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.7,
+                  "chessgpt": 2.0,
+                  "difference": 2.7
+                },
+                "002": {
+                  "ours": 4.9,
+                  "chessgpt": 1.9,
+                  "difference": 3.0000000000000004
+                },
+                "003": {
+                  "ours": 4.8,
+                  "chessgpt": 1.6,
+                  "difference": 3.1999999999999997
+                },
+                "004": {
+                  "ours": 4.6,
+                  "chessgpt": 1.6,
+                  "difference": 2.9999999999999996
+                },
+                "005": {
+                  "ours": 4.6,
+                  "chessgpt": 1.4,
+                  "difference": 3.1999999999999997
+                },
+                "006": {
+                  "ours": 4.9,
+                  "chessgpt": 2.0,
+                  "difference": 2.9000000000000004
+                },
+                "007": {
+                  "ours": 4.0,
+                  "chessgpt": 1.8,
+                  "difference": 2.2
+                },
+                "009": {
+                  "ours": 2.6,
+                  "chessgpt": 1.4,
+                  "difference": 1.2000000000000002
+                },
+                "010": {
+                  "ours": 4.1,
+                  "chessgpt": 1.5,
+                  "difference": 2.5999999999999996
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.8,
+                  "difference": -0.40000000000000013
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 1.7,
+                  "difference": 2.8
+                },
+                "033": {
+                  "ours": 4.7,
+                  "chessgpt": 1.6,
+                  "difference": 3.1
+                },
+                "034": {
+                  "ours": 4.7,
+                  "chessgpt": 1.8,
+                  "difference": 2.9000000000000004
+                },
+                "035": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "036": {
+                  "ours": 4.7,
+                  "chessgpt": 1.7,
+                  "difference": 3.0
+                },
+                "037": {
+                  "ours": 4.8,
+                  "chessgpt": 1.7,
+                  "difference": 3.0999999999999996
+                },
+                "038": {
+                  "ours": 1.9,
+                  "chessgpt": 1.9,
+                  "difference": 0.0
+                },
+                "039": {
+                  "ours": 4.9,
+                  "chessgpt": 1.8,
+                  "difference": 3.1000000000000005
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.6,
+                  "difference": -0.20000000000000018
+                }
+              },
+              "sign_test_p_holm": 0.00145721435546875,
+              "wilcoxon_exact_p_holm": 0.000152587890625,
+              "pct_improvement_over_chessgpt": 136.30769230769232
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "rep1_only": {
+          "label": "position level, rep 1 only",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 4.176470588235294,
+              "chessgpt_mean": 1.9411764705882353,
+              "mean_paired_difference": 2.235294117647059,
+              "median_paired_difference": 3.0,
+              "ours_higher": 13,
+              "ties": 2,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.00738525390625,
+              "wilcoxon_w_plus": 116.5,
+              "wilcoxon_n_nonzero": 15,
+              "wilcoxon_exact_p": 0.0003662109375,
+              "bootstrap_95ci_mean_difference": [
+                1.3529411764705883,
+                3.0294117647058822
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 5.0,
+                  "chessgpt": 2.5,
+                  "difference": 2.5
+                },
+                "002": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "003": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "007": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "009": {
+                  "ours": 3.0,
+                  "chessgpt": 1.0,
+                  "difference": 2.0
+                },
+                "010": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "027": {
+                  "ours": 1.0,
+                  "chessgpt": 3.0,
+                  "difference": -2.0
+                },
+                "031": {
+                  "ours": 5.0,
+                  "chessgpt": 5.0,
+                  "difference": 0.0
+                },
+                "033+037": {
+                  "ours": 5.0,
+                  "chessgpt": 1.5,
+                  "difference": 3.5
+                },
+                "034": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "035": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.0,
+                  "chessgpt": 2.0,
+                  "difference": -1.0
+                }
+              },
+              "sign_test_p_holm": 0.00836181640625,
+              "wilcoxon_exact_p_holm": 0.001220703125,
+              "pct_improvement_over_chessgpt": 115.15151515151516
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 4.088235294117647,
+              "chessgpt_mean": 1.6764705882352942,
+              "mean_paired_difference": 2.411764705882353,
+              "median_paired_difference": 3.0,
+              "ours_higher": 14,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.004180908203125,
+              "wilcoxon_w_plus": 131.5,
+              "wilcoxon_n_nonzero": 16,
+              "wilcoxon_exact_p": 0.00030517578125,
+              "bootstrap_95ci_mean_difference": [
+                1.5294117647058822,
+                3.176470588235294
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "002": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "003": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "007": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "009": {
+                  "ours": 3.0,
+                  "chessgpt": 1.0,
+                  "difference": 2.0
+                },
+                "010": {
+                  "ours": 4.0,
+                  "chessgpt": 2.0,
+                  "difference": 2.0
+                },
+                "027": {
+                  "ours": 1.0,
+                  "chessgpt": 3.0,
+                  "difference": -2.0
+                },
+                "031": {
+                  "ours": 5.0,
+                  "chessgpt": 3.0,
+                  "difference": 2.0
+                },
+                "033+037": {
+                  "ours": 4.5,
+                  "chessgpt": 1.5,
+                  "difference": 3.0
+                },
+                "034": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "035": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.0,
+                  "chessgpt": 2.0,
+                  "difference": -1.0
+                }
+              },
+              "sign_test_p_holm": 0.00836181640625,
+              "wilcoxon_exact_p_holm": 0.001220703125,
+              "pct_improvement_over_chessgpt": 143.859649122807
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "exclude_degenerate_run": {
+          "label": "position level, narrator outputs with a degenerate character run removed (only Llama 001 r2)",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 4.105882352941176,
+              "chessgpt_mean": 2.0470588235294116,
+              "mean_paired_difference": 2.0588235294117645,
+              "median_paired_difference": 2.5,
+              "ours_higher": 15,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.002349853515625,
+              "wilcoxon_w_plus": 148.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                1.5000000000000002,
+                2.5529411764705885
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.9,
+                  "chessgpt": 2.8,
+                  "difference": 2.1000000000000005
+                },
+                "002": {
+                  "ours": 5.0,
+                  "chessgpt": 2.2,
+                  "difference": 2.8
+                },
+                "003": {
+                  "ours": 4.9,
+                  "chessgpt": 1.9,
+                  "difference": 3.0000000000000004
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.9,
+                  "difference": 3.1
+                },
+                "005": {
+                  "ours": 4.7,
+                  "chessgpt": 1.7,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 5.0,
+                  "chessgpt": 2.3,
+                  "difference": 2.7
+                },
+                "007": {
+                  "ours": 3.7,
+                  "chessgpt": 1.8,
+                  "difference": 1.9000000000000001
+                },
+                "009": {
+                  "ours": 2.9,
+                  "chessgpt": 1.7,
+                  "difference": 1.2
+                },
+                "010": {
+                  "ours": 4.2,
+                  "chessgpt": 1.7,
+                  "difference": 2.5
+                },
+                "027": {
+                  "ours": 1.6,
+                  "chessgpt": 1.9,
+                  "difference": -0.2999999999999998
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 2.3,
+                  "difference": 2.2
+                },
+                "033+037": {
+                  "ours": 4.9,
+                  "chessgpt": 2.0,
+                  "difference": 2.9000000000000004
+                },
+                "034": {
+                  "ours": 4.9,
+                  "chessgpt": 2.0,
+                  "difference": 2.9000000000000004
+                },
+                "035": {
+                  "ours": 4.8,
+                  "chessgpt": 2.3,
+                  "difference": 2.5
+                },
+                "036": {
+                  "ours": 4.9,
+                  "chessgpt": 2.3,
+                  "difference": 2.6000000000000005
+                },
+                "038": {
+                  "ours": 2.2,
+                  "chessgpt": 2.4,
+                  "difference": -0.19999999999999973
+                },
+                "047": {
+                  "ours": 1.7,
+                  "chessgpt": 1.6,
+                  "difference": 0.09999999999999987
+                }
+              },
+              "sign_test_p_holm": 0.00469970703125,
+              "wilcoxon_exact_p_holm": 0.0006103515625,
+              "pct_improvement_over_chessgpt": 100.57471264367817
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.9558823529411766,
+              "chessgpt_mean": 1.7029411764705882,
+              "mean_paired_difference": 2.2529411764705882,
+              "median_paired_difference": 2.9000000000000004,
+              "ours_higher": 14,
+              "ties": 1,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.004180908203125,
+              "wilcoxon_w_plus": 133.0,
+              "wilcoxon_n_nonzero": 16,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                1.6294117647058823,
+                2.788235294117647
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.800000000000001,
+                  "chessgpt": 1.9,
+                  "difference": 2.900000000000001
+                },
+                "002": {
+                  "ours": 4.9,
+                  "chessgpt": 1.9,
+                  "difference": 3.0000000000000004
+                },
+                "003": {
+                  "ours": 4.8,
+                  "chessgpt": 1.6,
+                  "difference": 3.1999999999999997
+                },
+                "004": {
+                  "ours": 4.6,
+                  "chessgpt": 1.6,
+                  "difference": 2.9999999999999996
+                },
+                "005": {
+                  "ours": 4.6,
+                  "chessgpt": 1.4,
+                  "difference": 3.1999999999999997
+                },
+                "006": {
+                  "ours": 4.9,
+                  "chessgpt": 2.0,
+                  "difference": 2.9000000000000004
+                },
+                "007": {
+                  "ours": 4.0,
+                  "chessgpt": 1.8,
+                  "difference": 2.2
+                },
+                "009": {
+                  "ours": 2.6,
+                  "chessgpt": 1.4,
+                  "difference": 1.2000000000000002
+                },
+                "010": {
+                  "ours": 4.1,
+                  "chessgpt": 1.5,
+                  "difference": 2.5999999999999996
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.8,
+                  "difference": -0.40000000000000013
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 1.7,
+                  "difference": 2.8
+                },
+                "033+037": {
+                  "ours": 4.75,
+                  "chessgpt": 1.65,
+                  "difference": 3.1
+                },
+                "034": {
+                  "ours": 4.7,
+                  "chessgpt": 1.8,
+                  "difference": 2.9000000000000004
+                },
+                "035": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "036": {
+                  "ours": 4.7,
+                  "chessgpt": 1.7,
+                  "difference": 3.0
+                },
+                "038": {
+                  "ours": 1.9,
+                  "chessgpt": 1.9,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 1.4,
+                  "chessgpt": 1.6,
+                  "difference": -0.20000000000000018
+                }
+              },
+              "sign_test_p_holm": 0.00469970703125,
+              "wilcoxon_exact_p_holm": 0.0006103515625,
+              "pct_improvement_over_chessgpt": 132.29706390328153
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        }
+      }
+    },
+    "deepseek_v4_flash": {
+      "primary_17_positions": {
+        "label": "position level, all reps",
+        "metrics": {
+          "faithfulness": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 3.5205882352941176,
+            "chessgpt_mean": 2.0470588235294116,
+            "mean_paired_difference": 1.473529411764706,
+            "median_paired_difference": 1.4500000000000002,
+            "ours_higher": 15,
+            "ties": 0,
+            "chessgpt_higher": 2,
+            "sign_test_p": 0.002349853515625,
+            "wilcoxon_w_plus": 148.0,
+            "wilcoxon_n_nonzero": 17,
+            "wilcoxon_exact_p": 0.0001373291015625,
+            "bootstrap_95ci_mean_difference": [
+              0.9676470588235294,
+              1.9588235294117646
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.25,
+                "chessgpt": 2.8,
+                "difference": 1.4500000000000002
+              },
+              "002": {
+                "ours": 4.1,
+                "chessgpt": 2.2,
+                "difference": 1.8999999999999995
+              },
+              "003": {
+                "ours": 4.2,
+                "chessgpt": 1.9,
+                "difference": 2.3000000000000003
+              },
+              "004": {
+                "ours": 4.5,
+                "chessgpt": 1.9,
+                "difference": 2.6
+              },
+              "005": {
+                "ours": 4.4,
+                "chessgpt": 1.7,
+                "difference": 2.7
+              },
+              "006": {
+                "ours": 3.5,
+                "chessgpt": 2.3,
+                "difference": 1.2000000000000002
+              },
+              "007": {
+                "ours": 3.6,
+                "chessgpt": 1.8,
+                "difference": 1.8
+              },
+              "009": {
+                "ours": 2.9,
+                "chessgpt": 1.7,
+                "difference": 1.2
+              },
+              "010": {
+                "ours": 4.6,
+                "chessgpt": 1.7,
+                "difference": 2.8999999999999995
+              },
+              "027": {
+                "ours": 1.4,
+                "chessgpt": 1.9,
+                "difference": -0.5
+              },
+              "031": {
+                "ours": 4.5,
+                "chessgpt": 2.3,
+                "difference": 2.2
+              },
+              "033+037": {
+                "ours": 3.0,
+                "chessgpt": 2.0,
+                "difference": 1.0
+              },
+              "034": {
+                "ours": 4.5,
+                "chessgpt": 2.0,
+                "difference": 2.5
+              },
+              "035": {
+                "ours": 3.3,
+                "chessgpt": 2.3,
+                "difference": 1.0
+              },
+              "036": {
+                "ours": 3.7,
+                "chessgpt": 2.3,
+                "difference": 1.4000000000000004
+              },
+              "038": {
+                "ours": 1.7,
+                "chessgpt": 2.4,
+                "difference": -0.7
+              },
+              "047": {
+                "ours": 1.7,
+                "chessgpt": 1.6,
+                "difference": 0.09999999999999987
+              }
+            },
+            "sign_test_p_holm": 0.002349853515625,
+            "wilcoxon_exact_p_holm": 0.0004119873046875,
+            "pct_improvement_over_chessgpt": 71.98275862068967,
+            "sign_test_p_holm_family12": 0.011749267578125,
+            "wilcoxon_exact_p_holm_family12": 0.0015106201171875
+          },
+          "pedagogical_value": {
+            "n_units": 17,
+            "units": [
+              "001+039",
+              "002",
+              "003",
+              "004",
+              "005",
+              "006",
+              "007",
+              "009",
+              "010",
+              "027",
+              "031",
+              "033+037",
+              "034",
+              "035",
+              "036",
+              "038",
+              "047"
+            ],
+            "ours_mean": 3.591176470588235,
+            "chessgpt_mean": 1.7029411764705882,
+            "mean_paired_difference": 1.8882352941176472,
+            "median_paired_difference": 2.2,
+            "ours_higher": 16,
+            "ties": 0,
+            "chessgpt_higher": 1,
+            "sign_test_p": 0.000274658203125,
+            "wilcoxon_w_plus": 150.0,
+            "wilcoxon_n_nonzero": 17,
+            "wilcoxon_exact_p": 7.62939453125e-05,
+            "bootstrap_95ci_mean_difference": [
+              1.4058823529411764,
+              2.3352941176470585
+            ],
+            "per_unit": {
+              "001+039": {
+                "ours": 4.2,
+                "chessgpt": 1.9,
+                "difference": 2.3000000000000003
+              },
+              "002": {
+                "ours": 4.2,
+                "chessgpt": 1.9,
+                "difference": 2.3000000000000003
+              },
+              "003": {
+                "ours": 4.4,
+                "chessgpt": 1.6,
+                "difference": 2.8000000000000003
+              },
+              "004": {
+                "ours": 4.4,
+                "chessgpt": 1.6,
+                "difference": 2.8000000000000003
+              },
+              "005": {
+                "ours": 4.6,
+                "chessgpt": 1.4,
+                "difference": 3.1999999999999997
+              },
+              "006": {
+                "ours": 3.6,
+                "chessgpt": 2.0,
+                "difference": 1.6
+              },
+              "007": {
+                "ours": 3.7,
+                "chessgpt": 1.8,
+                "difference": 1.9000000000000001
+              },
+              "009": {
+                "ours": 3.2,
+                "chessgpt": 1.4,
+                "difference": 1.8000000000000003
+              },
+              "010": {
+                "ours": 4.1,
+                "chessgpt": 1.5,
+                "difference": 2.5999999999999996
+              },
+              "027": {
+                "ours": 1.4,
+                "chessgpt": 1.8,
+                "difference": -0.40000000000000013
+              },
+              "031": {
+                "ours": 4.1,
+                "chessgpt": 1.7,
+                "difference": 2.3999999999999995
+              },
+              "033+037": {
+                "ours": 3.25,
+                "chessgpt": 1.65,
+                "difference": 1.6
+              },
+              "034": {
+                "ours": 4.6,
+                "chessgpt": 1.8,
+                "difference": 2.8
+              },
+              "035": {
+                "ours": 3.5,
+                "chessgpt": 1.7,
+                "difference": 1.8
+              },
+              "036": {
+                "ours": 3.9,
+                "chessgpt": 1.7,
+                "difference": 2.2
+              },
+              "038": {
+                "ours": 2.0,
+                "chessgpt": 1.9,
+                "difference": 0.10000000000000009
+              },
+              "047": {
+                "ours": 1.9,
+                "chessgpt": 1.6,
+                "difference": 0.2999999999999998
+              }
+            },
+            "sign_test_p_holm": 0.00054931640625,
+            "wilcoxon_exact_p_holm": 0.00030517578125,
+            "pct_improvement_over_chessgpt": 110.88082901554405,
+            "sign_test_p_holm_family12": 0.001922607421875,
+            "wilcoxon_exact_p_holm_family12": 0.00091552734375
+          }
+        },
+        "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+      },
+      "sensitivity": {
+        "exclude_chessgpt_without_eot": {
+          "label": "position level, ChessGPT responses without <|endoftext|> removed",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.5205882352941176,
+              "chessgpt_mean": 2.0725490196078433,
+              "mean_paired_difference": 1.4480392156862745,
+              "median_paired_difference": 1.4000000000000004,
+              "ours_higher": 15,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.002349853515625,
+              "wilcoxon_w_plus": 148.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.000152587890625,
+              "bootstrap_95ci_mean_difference": [
+                0.9535947712418301,
+                1.9241830065359475
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.25,
+                  "chessgpt": 2.888888888888889,
+                  "difference": 1.3611111111111112
+                },
+                "002": {
+                  "ours": 4.1,
+                  "chessgpt": 2.25,
+                  "difference": 1.8499999999999996
+                },
+                "003": {
+                  "ours": 4.2,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 2.3111111111111113
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 2.0,
+                  "difference": 2.5
+                },
+                "005": {
+                  "ours": 4.4,
+                  "chessgpt": 1.7,
+                  "difference": 2.7
+                },
+                "006": {
+                  "ours": 3.5,
+                  "chessgpt": 2.3,
+                  "difference": 1.2000000000000002
+                },
+                "007": {
+                  "ours": 3.6,
+                  "chessgpt": 1.75,
+                  "difference": 1.85
+                },
+                "009": {
+                  "ours": 2.9,
+                  "chessgpt": 1.7,
+                  "difference": 1.2
+                },
+                "010": {
+                  "ours": 4.6,
+                  "chessgpt": 1.75,
+                  "difference": 2.8499999999999996
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": -0.48888888888888893
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 2.5,
+                  "difference": 2.0
+                },
+                "033+037": {
+                  "ours": 3.0,
+                  "chessgpt": 2.061111111111111,
+                  "difference": 0.9388888888888891
+                },
+                "034": {
+                  "ours": 4.5,
+                  "chessgpt": 2.0,
+                  "difference": 2.5
+                },
+                "035": {
+                  "ours": 3.3,
+                  "chessgpt": 2.3,
+                  "difference": 1.0
+                },
+                "036": {
+                  "ours": 3.7,
+                  "chessgpt": 2.3,
+                  "difference": 1.4000000000000004
+                },
+                "038": {
+                  "ours": 1.7,
+                  "chessgpt": 2.4,
+                  "difference": -0.7
+                },
+                "047": {
+                  "ours": 1.7,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 0.14444444444444438
+                }
+              },
+              "sign_test_p_holm": 0.002349853515625,
+              "wilcoxon_exact_p_holm": 0.000457763671875,
+              "pct_improvement_over_chessgpt": 69.86754966887418
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.591176470588235,
+              "chessgpt_mean": 1.7075163398692812,
+              "mean_paired_difference": 1.8836601307189544,
+              "median_paired_difference": 2.2,
+              "ours_higher": 16,
+              "ties": 0,
+              "chessgpt_higher": 1,
+              "sign_test_p": 0.000274658203125,
+              "wilcoxon_w_plus": 150.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 7.62939453125e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.4058823529411766,
+                2.324183006535948
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.2,
+                  "chessgpt": 1.8888888888888888,
+                  "difference": 2.3111111111111113
+                },
+                "002": {
+                  "ours": 4.2,
+                  "chessgpt": 1.875,
+                  "difference": 2.325
+                },
+                "003": {
+                  "ours": 4.4,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 2.844444444444445
+                },
+                "004": {
+                  "ours": 4.4,
+                  "chessgpt": 1.6666666666666667,
+                  "difference": 2.7333333333333334
+                },
+                "005": {
+                  "ours": 4.6,
+                  "chessgpt": 1.4,
+                  "difference": 3.1999999999999997
+                },
+                "006": {
+                  "ours": 3.6,
+                  "chessgpt": 2.0,
+                  "difference": 1.6
+                },
+                "007": {
+                  "ours": 3.7,
+                  "chessgpt": 1.75,
+                  "difference": 1.9500000000000002
+                },
+                "009": {
+                  "ours": 3.2,
+                  "chessgpt": 1.4,
+                  "difference": 1.8000000000000003
+                },
+                "010": {
+                  "ours": 4.1,
+                  "chessgpt": 1.5,
+                  "difference": 2.5999999999999996
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.7777777777777777,
+                  "difference": -0.37777777777777777
+                },
+                "031": {
+                  "ours": 4.1,
+                  "chessgpt": 1.875,
+                  "difference": 2.2249999999999996
+                },
+                "033+037": {
+                  "ours": 3.25,
+                  "chessgpt": 1.6833333333333333,
+                  "difference": 1.5666666666666667
+                },
+                "034": {
+                  "ours": 4.6,
+                  "chessgpt": 1.8,
+                  "difference": 2.8
+                },
+                "035": {
+                  "ours": 3.5,
+                  "chessgpt": 1.7,
+                  "difference": 1.8
+                },
+                "036": {
+                  "ours": 3.9,
+                  "chessgpt": 1.7,
+                  "difference": 2.2
+                },
+                "038": {
+                  "ours": 2.0,
+                  "chessgpt": 1.9,
+                  "difference": 0.10000000000000009
+                },
+                "047": {
+                  "ours": 1.9,
+                  "chessgpt": 1.5555555555555556,
+                  "difference": 0.34444444444444433
+                }
+              },
+              "sign_test_p_holm": 0.00054931640625,
+              "wilcoxon_exact_p_holm": 0.00030517578125,
+              "pct_improvement_over_chessgpt": 110.31578947368422
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "case_level_19": {
+          "label": "case level, 19 cases, no FEN merge",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 3.5315789473684207,
+              "chessgpt_mean": 2.0842105263157897,
+              "mean_paired_difference": 1.4473684210526316,
+              "median_paired_difference": 1.4000000000000004,
+              "ours_higher": 17,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.000728607177734375,
+              "wilcoxon_w_plus": 184.0,
+              "wilcoxon_n_nonzero": 19,
+              "wilcoxon_exact_p": 5.340576171875e-05,
+              "bootstrap_95ci_mean_difference": [
+                0.9894736842105264,
+                1.8894736842105262
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.4,
+                  "chessgpt": 2.8,
+                  "difference": 1.6000000000000005
+                },
+                "002": {
+                  "ours": 4.1,
+                  "chessgpt": 2.2,
+                  "difference": 1.8999999999999995
+                },
+                "003": {
+                  "ours": 4.2,
+                  "chessgpt": 1.9,
+                  "difference": 2.3000000000000003
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.9,
+                  "difference": 2.6
+                },
+                "005": {
+                  "ours": 4.4,
+                  "chessgpt": 1.7,
+                  "difference": 2.7
+                },
+                "006": {
+                  "ours": 3.5,
+                  "chessgpt": 2.3,
+                  "difference": 1.2000000000000002
+                },
+                "007": {
+                  "ours": 3.6,
+                  "chessgpt": 1.8,
+                  "difference": 1.8
+                },
+                "009": {
+                  "ours": 2.9,
+                  "chessgpt": 1.7,
+                  "difference": 1.2
+                },
+                "010": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.9,
+                  "difference": -0.5
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 2.3,
+                  "difference": 2.2
+                },
+                "033": {
+                  "ours": 2.8,
+                  "chessgpt": 2.1,
+                  "difference": 0.6999999999999997
+                },
+                "034": {
+                  "ours": 4.5,
+                  "chessgpt": 2.0,
+                  "difference": 2.5
+                },
+                "035": {
+                  "ours": 3.3,
+                  "chessgpt": 2.3,
+                  "difference": 1.0
+                },
+                "036": {
+                  "ours": 3.7,
+                  "chessgpt": 2.3,
+                  "difference": 1.4000000000000004
+                },
+                "037": {
+                  "ours": 3.2,
+                  "chessgpt": 1.9,
+                  "difference": 1.3000000000000003
+                },
+                "038": {
+                  "ours": 1.7,
+                  "chessgpt": 2.4,
+                  "difference": -0.7
+                },
+                "039": {
+                  "ours": 4.1,
+                  "chessgpt": 2.8,
+                  "difference": 1.2999999999999998
+                },
+                "047": {
+                  "ours": 1.7,
+                  "chessgpt": 1.6,
+                  "difference": 0.09999999999999987
+                }
+              },
+              "sign_test_p_holm": 0.000728607177734375,
+              "wilcoxon_exact_p_holm": 0.00016021728515625,
+              "pct_improvement_over_chessgpt": 69.44444444444443
+            },
+            "pedagogical_value": {
+              "n_units": 19,
+              "units": [
+                "001",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033",
+                "034",
+                "035",
+                "036",
+                "037",
+                "038",
+                "039",
+                "047"
+              ],
+              "ours_mean": 3.6052631578947367,
+              "chessgpt_mean": 1.7105263157894737,
+              "mean_paired_difference": 1.894736842105263,
+              "median_paired_difference": 2.2,
+              "ours_higher": 18,
+              "ties": 0,
+              "chessgpt_higher": 1,
+              "sign_test_p": 7.62939453125e-05,
+              "wilcoxon_w_plus": 187.0,
+              "wilcoxon_n_nonzero": 19,
+              "wilcoxon_exact_p": 1.9073486328125e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.4526315789473685,
+                2.3
+              ],
+              "per_unit": {
+                "001": {
+                  "ours": 4.4,
+                  "chessgpt": 2.0,
+                  "difference": 2.4000000000000004
+                },
+                "002": {
+                  "ours": 4.2,
+                  "chessgpt": 1.9,
+                  "difference": 2.3000000000000003
+                },
+                "003": {
+                  "ours": 4.4,
+                  "chessgpt": 1.6,
+                  "difference": 2.8000000000000003
+                },
+                "004": {
+                  "ours": 4.4,
+                  "chessgpt": 1.6,
+                  "difference": 2.8000000000000003
+                },
+                "005": {
+                  "ours": 4.6,
+                  "chessgpt": 1.4,
+                  "difference": 3.1999999999999997
+                },
+                "006": {
+                  "ours": 3.6,
+                  "chessgpt": 2.0,
+                  "difference": 1.6
+                },
+                "007": {
+                  "ours": 3.7,
+                  "chessgpt": 1.8,
+                  "difference": 1.9000000000000001
+                },
+                "009": {
+                  "ours": 3.2,
+                  "chessgpt": 1.4,
+                  "difference": 1.8000000000000003
+                },
+                "010": {
+                  "ours": 4.1,
+                  "chessgpt": 1.5,
+                  "difference": 2.5999999999999996
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.8,
+                  "difference": -0.40000000000000013
+                },
+                "031": {
+                  "ours": 4.1,
+                  "chessgpt": 1.7,
+                  "difference": 2.3999999999999995
+                },
+                "033": {
+                  "ours": 3.2,
+                  "chessgpt": 1.6,
+                  "difference": 1.6
+                },
+                "034": {
+                  "ours": 4.6,
+                  "chessgpt": 1.8,
+                  "difference": 2.8
+                },
+                "035": {
+                  "ours": 3.5,
+                  "chessgpt": 1.7,
+                  "difference": 1.8
+                },
+                "036": {
+                  "ours": 3.9,
+                  "chessgpt": 1.7,
+                  "difference": 2.2
+                },
+                "037": {
+                  "ours": 3.3,
+                  "chessgpt": 1.7,
+                  "difference": 1.5999999999999999
+                },
+                "038": {
+                  "ours": 2.0,
+                  "chessgpt": 1.9,
+                  "difference": 0.10000000000000009
+                },
+                "039": {
+                  "ours": 4.0,
+                  "chessgpt": 1.8,
+                  "difference": 2.2
+                },
+                "047": {
+                  "ours": 1.9,
+                  "chessgpt": 1.6,
+                  "difference": 0.2999999999999998
+                }
+              },
+              "sign_test_p_holm": 0.00016021728515625,
+              "wilcoxon_exact_p_holm": 7.62939453125e-05,
+              "pct_improvement_over_chessgpt": 110.76923076923076
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "rep1_only": {
+          "label": "position level, rep 1 only",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.764705882352941,
+              "chessgpt_mean": 1.9411764705882353,
+              "mean_paired_difference": 1.8235294117647058,
+              "median_paired_difference": 2.0,
+              "ours_higher": 13,
+              "ties": 2,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.00738525390625,
+              "wilcoxon_w_plus": 115.0,
+              "wilcoxon_n_nonzero": 15,
+              "wilcoxon_exact_p": 0.00067138671875,
+              "bootstrap_95ci_mean_difference": [
+                1.1176470588235294,
+                2.5294117647058822
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.5,
+                  "chessgpt": 2.5,
+                  "difference": 2.0
+                },
+                "002": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "003": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "007": {
+                  "ours": 3.0,
+                  "chessgpt": 2.0,
+                  "difference": 1.0
+                },
+                "009": {
+                  "ours": 3.0,
+                  "chessgpt": 1.0,
+                  "difference": 2.0
+                },
+                "010": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "027": {
+                  "ours": 2.0,
+                  "chessgpt": 3.0,
+                  "difference": -1.0
+                },
+                "031": {
+                  "ours": 4.0,
+                  "chessgpt": 5.0,
+                  "difference": -1.0
+                },
+                "033+037": {
+                  "ours": 4.5,
+                  "chessgpt": 1.5,
+                  "difference": 3.0
+                },
+                "034": {
+                  "ours": 3.0,
+                  "chessgpt": 1.0,
+                  "difference": 2.0
+                },
+                "035": {
+                  "ours": 2.0,
+                  "chessgpt": 1.0,
+                  "difference": 1.0
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 2.0,
+                  "chessgpt": 2.0,
+                  "difference": 0.0
+                }
+              },
+              "sign_test_p_holm": 0.00738525390625,
+              "wilcoxon_exact_p_holm": 0.00201416015625,
+              "pct_improvement_over_chessgpt": 93.93939393939394
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.823529411764706,
+              "chessgpt_mean": 1.6764705882352942,
+              "mean_paired_difference": 2.1470588235294117,
+              "median_paired_difference": 2.0,
+              "ours_higher": 14,
+              "ties": 2,
+              "chessgpt_higher": 1,
+              "sign_test_p": 0.0009765625,
+              "wilcoxon_w_plus": 118.5,
+              "wilcoxon_n_nonzero": 15,
+              "wilcoxon_exact_p": 0.00018310546875,
+              "bootstrap_95ci_mean_difference": [
+                1.4705882352941178,
+                2.7941176470588234
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.5,
+                  "chessgpt": 2.0,
+                  "difference": 2.5
+                },
+                "002": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "003": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "004": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "005": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "006": {
+                  "ours": 5.0,
+                  "chessgpt": 2.0,
+                  "difference": 3.0
+                },
+                "007": {
+                  "ours": 4.0,
+                  "chessgpt": 2.0,
+                  "difference": 2.0
+                },
+                "009": {
+                  "ours": 3.0,
+                  "chessgpt": 1.0,
+                  "difference": 2.0
+                },
+                "010": {
+                  "ours": 4.0,
+                  "chessgpt": 2.0,
+                  "difference": 2.0
+                },
+                "027": {
+                  "ours": 2.0,
+                  "chessgpt": 3.0,
+                  "difference": -1.0
+                },
+                "031": {
+                  "ours": 4.0,
+                  "chessgpt": 3.0,
+                  "difference": 1.0
+                },
+                "033+037": {
+                  "ours": 4.5,
+                  "chessgpt": 1.5,
+                  "difference": 3.0
+                },
+                "034": {
+                  "ours": 3.0,
+                  "chessgpt": 1.0,
+                  "difference": 2.0
+                },
+                "035": {
+                  "ours": 3.0,
+                  "chessgpt": 1.0,
+                  "difference": 2.0
+                },
+                "036": {
+                  "ours": 5.0,
+                  "chessgpt": 1.0,
+                  "difference": 4.0
+                },
+                "038": {
+                  "ours": 1.0,
+                  "chessgpt": 1.0,
+                  "difference": 0.0
+                },
+                "047": {
+                  "ours": 2.0,
+                  "chessgpt": 2.0,
+                  "difference": 0.0
+                }
+              },
+              "sign_test_p_holm": 0.00201416015625,
+              "wilcoxon_exact_p_holm": 0.000732421875,
+              "pct_improvement_over_chessgpt": 128.07017543859646
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        },
+        "exclude_degenerate_run": {
+          "label": "position level, narrator outputs with a degenerate character run removed (only Llama 001 r2)",
+          "metrics": {
+            "faithfulness": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.5205882352941176,
+              "chessgpt_mean": 2.0470588235294116,
+              "mean_paired_difference": 1.473529411764706,
+              "median_paired_difference": 1.4500000000000002,
+              "ours_higher": 15,
+              "ties": 0,
+              "chessgpt_higher": 2,
+              "sign_test_p": 0.002349853515625,
+              "wilcoxon_w_plus": 148.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 0.0001373291015625,
+              "bootstrap_95ci_mean_difference": [
+                0.9676470588235294,
+                1.9588235294117646
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.25,
+                  "chessgpt": 2.8,
+                  "difference": 1.4500000000000002
+                },
+                "002": {
+                  "ours": 4.1,
+                  "chessgpt": 2.2,
+                  "difference": 1.8999999999999995
+                },
+                "003": {
+                  "ours": 4.2,
+                  "chessgpt": 1.9,
+                  "difference": 2.3000000000000003
+                },
+                "004": {
+                  "ours": 4.5,
+                  "chessgpt": 1.9,
+                  "difference": 2.6
+                },
+                "005": {
+                  "ours": 4.4,
+                  "chessgpt": 1.7,
+                  "difference": 2.7
+                },
+                "006": {
+                  "ours": 3.5,
+                  "chessgpt": 2.3,
+                  "difference": 1.2000000000000002
+                },
+                "007": {
+                  "ours": 3.6,
+                  "chessgpt": 1.8,
+                  "difference": 1.8
+                },
+                "009": {
+                  "ours": 2.9,
+                  "chessgpt": 1.7,
+                  "difference": 1.2
+                },
+                "010": {
+                  "ours": 4.6,
+                  "chessgpt": 1.7,
+                  "difference": 2.8999999999999995
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.9,
+                  "difference": -0.5
+                },
+                "031": {
+                  "ours": 4.5,
+                  "chessgpt": 2.3,
+                  "difference": 2.2
+                },
+                "033+037": {
+                  "ours": 3.0,
+                  "chessgpt": 2.0,
+                  "difference": 1.0
+                },
+                "034": {
+                  "ours": 4.5,
+                  "chessgpt": 2.0,
+                  "difference": 2.5
+                },
+                "035": {
+                  "ours": 3.3,
+                  "chessgpt": 2.3,
+                  "difference": 1.0
+                },
+                "036": {
+                  "ours": 3.7,
+                  "chessgpt": 2.3,
+                  "difference": 1.4000000000000004
+                },
+                "038": {
+                  "ours": 1.7,
+                  "chessgpt": 2.4,
+                  "difference": -0.7
+                },
+                "047": {
+                  "ours": 1.7,
+                  "chessgpt": 1.6,
+                  "difference": 0.09999999999999987
+                }
+              },
+              "sign_test_p_holm": 0.002349853515625,
+              "wilcoxon_exact_p_holm": 0.0004119873046875,
+              "pct_improvement_over_chessgpt": 71.98275862068967
+            },
+            "pedagogical_value": {
+              "n_units": 17,
+              "units": [
+                "001+039",
+                "002",
+                "003",
+                "004",
+                "005",
+                "006",
+                "007",
+                "009",
+                "010",
+                "027",
+                "031",
+                "033+037",
+                "034",
+                "035",
+                "036",
+                "038",
+                "047"
+              ],
+              "ours_mean": 3.591176470588235,
+              "chessgpt_mean": 1.7029411764705882,
+              "mean_paired_difference": 1.8882352941176472,
+              "median_paired_difference": 2.2,
+              "ours_higher": 16,
+              "ties": 0,
+              "chessgpt_higher": 1,
+              "sign_test_p": 0.000274658203125,
+              "wilcoxon_w_plus": 150.0,
+              "wilcoxon_n_nonzero": 17,
+              "wilcoxon_exact_p": 7.62939453125e-05,
+              "bootstrap_95ci_mean_difference": [
+                1.4058823529411764,
+                2.3352941176470585
+              ],
+              "per_unit": {
+                "001+039": {
+                  "ours": 4.2,
+                  "chessgpt": 1.9,
+                  "difference": 2.3000000000000003
+                },
+                "002": {
+                  "ours": 4.2,
+                  "chessgpt": 1.9,
+                  "difference": 2.3000000000000003
+                },
+                "003": {
+                  "ours": 4.4,
+                  "chessgpt": 1.6,
+                  "difference": 2.8000000000000003
+                },
+                "004": {
+                  "ours": 4.4,
+                  "chessgpt": 1.6,
+                  "difference": 2.8000000000000003
+                },
+                "005": {
+                  "ours": 4.6,
+                  "chessgpt": 1.4,
+                  "difference": 3.1999999999999997
+                },
+                "006": {
+                  "ours": 3.6,
+                  "chessgpt": 2.0,
+                  "difference": 1.6
+                },
+                "007": {
+                  "ours": 3.7,
+                  "chessgpt": 1.8,
+                  "difference": 1.9000000000000001
+                },
+                "009": {
+                  "ours": 3.2,
+                  "chessgpt": 1.4,
+                  "difference": 1.8000000000000003
+                },
+                "010": {
+                  "ours": 4.1,
+                  "chessgpt": 1.5,
+                  "difference": 2.5999999999999996
+                },
+                "027": {
+                  "ours": 1.4,
+                  "chessgpt": 1.8,
+                  "difference": -0.40000000000000013
+                },
+                "031": {
+                  "ours": 4.1,
+                  "chessgpt": 1.7,
+                  "difference": 2.3999999999999995
+                },
+                "033+037": {
+                  "ours": 3.25,
+                  "chessgpt": 1.65,
+                  "difference": 1.6
+                },
+                "034": {
+                  "ours": 4.6,
+                  "chessgpt": 1.8,
+                  "difference": 2.8
+                },
+                "035": {
+                  "ours": 3.5,
+                  "chessgpt": 1.7,
+                  "difference": 1.8
+                },
+                "036": {
+                  "ours": 3.9,
+                  "chessgpt": 1.7,
+                  "difference": 2.2
+                },
+                "038": {
+                  "ours": 2.0,
+                  "chessgpt": 1.9,
+                  "difference": 0.10000000000000009
+                },
+                "047": {
+                  "ours": 1.9,
+                  "chessgpt": 1.6,
+                  "difference": 0.2999999999999998
+                }
+              },
+              "sign_test_p_holm": 0.00054931640625,
+              "wilcoxon_exact_p_holm": 0.00030517578125,
+              "pct_improvement_over_chessgpt": 110.88082901554405
+            }
+          },
+          "holm_family": "4 tests in this block (2 metrics x sign/Wilcoxon)"
+        }
+      }
+    }
+  },
+  "narrator_vs_narrator": {
+    "pairs": {
+      "llama - gemma_4_31b": {
+        "faithfulness": {
+          "a_mean": 3.7735294117647062,
+          "b_mean": 4.105882352941176,
+          "mean_difference": -0.33235294117647074,
+          "median_difference": -0.30000000000000004,
+          "a_higher": 2,
+          "ties": 0,
+          "b_higher": 15,
+          "sign_test_p": 0.002349853515625,
+          "wilcoxon_exact_p": 0.0020599365234375,
+          "bootstrap_95ci_mean_difference": [
+            -0.4882352941176471,
+            -0.17058823529411768
+          ],
+          "sign_test_p_holm12": 0.021148681640625,
+          "wilcoxon_exact_p_holm12": 0.020599365234375
+        },
+        "pedagogical_value": {
+          "a_mean": 3.6558823529411764,
+          "b_mean": 3.9558823529411766,
+          "mean_difference": -0.3,
+          "median_difference": -0.40000000000000036,
+          "a_higher": 3,
+          "ties": 2,
+          "b_higher": 12,
+          "sign_test_p": 0.03515625,
+          "wilcoxon_exact_p": 0.0047607421875,
+          "bootstrap_95ci_mean_difference": [
+            -0.44705882352941195,
+            -0.14705882352941171
+          ],
+          "sign_test_p_holm12": 0.2109375,
+          "wilcoxon_exact_p_holm12": 0.0380859375
+        }
+      },
+      "llama - deepseek_v4_flash": {
+        "faithfulness": {
+          "a_mean": 3.7735294117647062,
+          "b_mean": 3.5205882352941176,
+          "mean_difference": 0.2529411764705883,
+          "median_difference": 0.20000000000000018,
+          "a_higher": 11,
+          "ties": 0,
+          "b_higher": 6,
+          "sign_test_p": 0.332305908203125,
+          "wilcoxon_exact_p": 0.1488494873046875,
+          "bootstrap_95ci_mean_difference": [
+            -0.03823529411764708,
+            0.5558823529411764
+          ],
+          "sign_test_p_holm12": 0.996917724609375,
+          "wilcoxon_exact_p_holm12": 0.59539794921875
+        },
+        "pedagogical_value": {
+          "a_mean": 3.6558823529411764,
+          "b_mean": 3.591176470588235,
+          "mean_difference": 0.06470588235294118,
+          "median_difference": 0.09999999999999964,
+          "a_higher": 9,
+          "ties": 0,
+          "b_higher": 8,
+          "sign_test_p": 1.0,
+          "wilcoxon_exact_p": 0.65234375,
+          "bootstrap_95ci_mean_difference": [
+            -0.19999999999999998,
+            0.3235294117647058
+          ],
+          "sign_test_p_holm12": 1.0,
+          "wilcoxon_exact_p_holm12": 1.0
+        }
+      },
+      "gemma_4_31b - deepseek_v4_flash": {
+        "faithfulness": {
+          "a_mean": 4.105882352941176,
+          "b_mean": 3.5205882352941176,
+          "mean_difference": 0.585294117647059,
+          "median_difference": 0.5,
+          "a_higher": 13,
+          "ties": 3,
+          "b_higher": 1,
+          "sign_test_p": 0.0018310546875,
+          "wilcoxon_exact_p": 0.0008544921875,
+          "bootstrap_95ci_mean_difference": [
+            0.30588235294117655,
+            0.8852941176470591
+          ],
+          "sign_test_p_holm12": 0.0201416015625,
+          "wilcoxon_exact_p_holm12": 0.01025390625
+        },
+        "pedagogical_value": {
+          "a_mean": 3.9558823529411766,
+          "b_mean": 3.591176470588235,
+          "mean_difference": 0.3647058823529412,
+          "median_difference": 0.2999999999999998,
+          "a_higher": 11,
+          "ties": 3,
+          "b_higher": 3,
+          "sign_test_p": 0.057373046875,
+          "wilcoxon_exact_p": 0.020263671875,
+          "bootstrap_95ci_mean_difference": [
+            0.09999999999999994,
+            0.6411764705882353
+          ],
+          "sign_test_p_holm12": 0.286865234375,
+          "wilcoxon_exact_p_holm12": 0.141845703125
+        }
+      }
+    },
+    "friedman": {
+      "faithfulness": {
+        "n_blocks": 17,
+        "k": 3,
+        "chi2": 15.046153846153839,
+        "p_asymptotic_df2": 0.0005404670293209257,
+        "p_permutation": 0.0004999500049995,
+        "n_perm": 10000,
+        "mean_ranks": [
+          1.7647058823529411,
+          2.735294117647059,
+          1.5
+        ],
+        "order": [
+          "llama",
+          "gemma_4_31b",
+          "deepseek_v4_flash"
+        ]
+      },
+      "pedagogical_value": {
+        "n_blocks": 17,
+        "k": 3,
+        "chi2": 6.888888888888881,
+        "p_asymptotic_df2": 0.03192249183489583,
+        "p_permutation": 0.032596740325967405,
+        "n_perm": 10000,
+        "mean_ranks": [
+          1.7647058823529411,
+          2.5,
+          1.7352941176470589
+        ],
+        "order": [
+          "llama",
+          "gemma_4_31b",
+          "deepseek_v4_flash"
+        ]
+      }
+    }
+  },
+  "geometric_vs_fallback": {
+    "geometric": {
+      "faithfulness": {
+        "n_positions": 13,
+        "positions": [
+          "001+039",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "010",
+          "031",
+          "033+037",
+          "034",
+          "035",
+          "036"
+        ],
+        "llama": 4.434615384615385,
+        "gemma_4_31b": 4.723076923076923,
+        "deepseek_v4_flash": 4.0115384615384615,
+        "chessgpt": 2.0923076923076924,
+        "pooled": 4.38974358974359,
+        "llama_minus_chessgpt": 2.3423076923076924,
+        "llama_higher_ties_lower": [
+          13,
+          0,
+          0
+        ],
+        "gemma_4_31b_minus_chessgpt": 2.630769230769231,
+        "gemma_4_31b_higher_ties_lower": [
+          13,
+          0,
+          0
+        ],
+        "deepseek_v4_flash_minus_chessgpt": 1.919230769230769,
+        "deepseek_v4_flash_higher_ties_lower": [
+          13,
+          0,
+          0
+        ],
+        "pooled_minus_chessgpt": 2.2974358974358973,
+        "pooled_higher_ties_lower": [
+          13,
+          0,
+          0
+        ]
+      },
+      "pedagogical_value": {
+        "n_positions": 13,
+        "positions": [
+          "001+039",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "010",
+          "031",
+          "033+037",
+          "034",
+          "035",
+          "036"
+        ],
+        "llama": 4.288461538461538,
+        "gemma_4_31b": 4.611538461538462,
+        "deepseek_v4_flash": 4.042307692307692,
+        "chessgpt": 1.7115384615384615,
+        "pooled": 4.314102564102564,
+        "llama_minus_chessgpt": 2.576923076923077,
+        "llama_higher_ties_lower": [
+          13,
+          0,
+          0
+        ],
+        "gemma_4_31b_minus_chessgpt": 2.9000000000000004,
+        "gemma_4_31b_higher_ties_lower": [
+          13,
+          0,
+          0
+        ],
+        "deepseek_v4_flash_minus_chessgpt": 2.330769230769231,
+        "deepseek_v4_flash_higher_ties_lower": [
+          13,
+          0,
+          0
+        ],
+        "pooled_minus_chessgpt": 2.602564102564102,
+        "pooled_higher_ties_lower": [
+          13,
+          0,
+          0
+        ]
+      }
+    },
+    "fallback": {
+      "faithfulness": {
+        "n_positions": 4,
+        "positions": [
+          "009",
+          "027",
+          "038",
+          "047"
+        ],
+        "llama": 1.625,
+        "gemma_4_31b": 2.1,
+        "deepseek_v4_flash": 1.9249999999999998,
+        "chessgpt": 1.9,
+        "pooled": 1.8833333333333333,
+        "llama_minus_chessgpt": -0.27499999999999997,
+        "llama_higher_ties_lower": [
+          1,
+          0,
+          3
+        ],
+        "gemma_4_31b_minus_chessgpt": 0.20000000000000007,
+        "gemma_4_31b_higher_ties_lower": [
+          2,
+          0,
+          2
+        ],
+        "deepseek_v4_flash_minus_chessgpt": 0.024999999999999967,
+        "deepseek_v4_flash_higher_ties_lower": [
+          2,
+          0,
+          2
+        ],
+        "pooled_minus_chessgpt": -0.016666666666666663,
+        "pooled_higher_ties_lower": [
+          1,
+          1,
+          2
+        ]
+      },
+      "pedagogical_value": {
+        "n_positions": 4,
+        "positions": [
+          "009",
+          "027",
+          "038",
+          "047"
+        ],
+        "llama": 1.6,
+        "gemma_4_31b": 1.825,
+        "deepseek_v4_flash": 2.125,
+        "chessgpt": 1.675,
+        "pooled": 1.85,
+        "llama_minus_chessgpt": -0.07500000000000001,
+        "llama_higher_ties_lower": [
+          1,
+          0,
+          3
+        ],
+        "gemma_4_31b_minus_chessgpt": 0.14999999999999997,
+        "gemma_4_31b_higher_ties_lower": [
+          1,
+          1,
+          2
+        ],
+        "deepseek_v4_flash_minus_chessgpt": 0.45,
+        "deepseek_v4_flash_higher_ties_lower": [
+          3,
+          0,
+          1
+        ],
+        "pooled_minus_chessgpt": 0.175,
+        "pooled_higher_ties_lower": [
+          1,
+          0,
+          3
+        ]
+      }
+    }
+  },
+  "consistency": {
+    "faithfulness": {
+      "llama": {
+        "mean_within_position_sd": 0.7058136516713058,
+        "positions_with_zero_sd": 0
+      },
+      "gemma_4_31b": {
+        "mean_within_position_sd": 0.6120164829335852,
+        "positions_with_zero_sd": 3
+      },
+      "deepseek_v4_flash": {
+        "mean_within_position_sd": 1.054211312006265,
+        "positions_with_zero_sd": 0
+      },
+      "chessgpt": {
+        "mean_within_position_sd": 1.0934744263407108,
+        "positions_with_zero_sd": 0
+      }
+    },
+    "pedagogical_value": {
+      "llama": {
+        "mean_within_position_sd": 0.627593706246432,
+        "positions_with_zero_sd": 0
+      },
+      "gemma_4_31b": {
+        "mean_within_position_sd": 0.5976684946332904,
+        "positions_with_zero_sd": 0
+      },
+      "deepseek_v4_flash": {
+        "mean_within_position_sd": 0.8967214020654021,
+        "positions_with_zero_sd": 0
+      },
+      "chessgpt": {
+        "mean_within_position_sd": 0.6651547912157654,
+        "positions_with_zero_sd": 0
+      }
+    }
+  },
+  "human_agreement": {
+    "response_level": {
+      "faithfulness": {
+        "n": 200,
+        "rho": 0.07142765348155855,
+        "p_perm": 0.3251674832516748,
+        "n_perm": 10000,
+        "ties_x": 190,
+        "ties_y": 195
+      },
+      "pedagogical_value": {
+        "n": 200,
+        "rho": 0.15384134255316523,
+        "p_perm": 0.028997100289971003,
+        "n_perm": 10000,
+        "ties_x": 190,
+        "ties_y": 196
+      }
+    },
+    "position_level": {
+      "faithfulness": {
+        "n": 17,
+        "rho": 0.0063701710886706715,
+        "p_perm": 0.9829017098290171,
+        "n_perm": 10000,
+        "ties_x": 9,
+        "ties_y": 8
+      },
+      "pedagogical_value": {
+        "n": 17,
+        "rho": 0.26784834271023955,
+        "p_perm": 0.28987101289871015,
+        "n_perm": 10000,
+        "ties_x": 9,
+        "ties_y": 9
+      }
+    },
+    "n_responses": 200,
+    "human_mean": 0.041749999999999995
+  },
+  "descriptives": {
+    "llama": {
+      "n": 200,
+      "mean_all_cases_incl_032": {
+        "faithfulness": 3.815,
+        "pedagogical_value": 3.665
+      },
+      "score_distribution": {
+        "faithfulness": {
+          "1": 18,
+          "2": 25,
+          "3": 24,
+          "4": 42,
+          "5": 91
+        },
+        "pedagogical_value": {
+          "1": 18,
+          "2": 27,
+          "3": 17,
+          "4": 80,
+          "5": 58
+        }
+      },
+      "claims": 658,
+      "exact_quotes": 645,
+      "normalised_quotes": 652,
+      "contradicted_claims": 104,
+      "reviews_with_contradicted_claim": 49,
+      "rerequested_reviews": 7,
+      "mean_prompt_tokens": 3289.855,
+      "mean_completion_tokens": 1611.55,
+      "cost_usd": 0.07760956
+    },
+    "gemma_4_31b": {
+      "n": 200,
+      "mean_all_cases_incl_032": {
+        "faithfulness": 4.16,
+        "pedagogical_value": 3.97
+      },
+      "score_distribution": {
+        "faithfulness": {
+          "1": 15,
+          "2": 22,
+          "3": 12,
+          "4": 18,
+          "5": 133
+        },
+        "pedagogical_value": {
+          "1": 17,
+          "2": 20,
+          "3": 19,
+          "4": 40,
+          "5": 104
+        }
+      },
+      "claims": 602,
+      "exact_quotes": 598,
+      "normalised_quotes": 599,
+      "contradicted_claims": 86,
+      "reviews_with_contradicted_claim": 43,
+      "rerequested_reviews": 0,
+      "mean_prompt_tokens": 3263.13,
+      "mean_completion_tokens": 1424.59,
+      "cost_usd": 0.06801484
+    },
+    "deepseek_v4_flash": {
+      "n": 200,
+      "mean_all_cases_incl_032": {
+        "faithfulness": 3.515,
+        "pedagogical_value": 3.565
+      },
+      "score_distribution": {
+        "faithfulness": {
+          "1": 18,
+          "2": 46,
+          "3": 32,
+          "4": 23,
+          "5": 81
+        },
+        "pedagogical_value": {
+          "1": 15,
+          "2": 30,
+          "3": 46,
+          "4": 45,
+          "5": 64
+        }
+      },
+      "claims": 523,
+      "exact_quotes": 507,
+      "normalised_quotes": 508,
+      "contradicted_claims": 121,
+      "reviews_with_contradicted_claim": 89,
+      "rerequested_reviews": 7,
+      "mean_prompt_tokens": 3266.345,
+      "mean_completion_tokens": 1631.38,
+      "cost_usd": 0.0781855
+    },
+    "chessgpt": {
+      "n": 200,
+      "mean_all_cases_incl_032": {
+        "faithfulness": 2.07,
+        "pedagogical_value": 1.7
+      },
+      "score_distribution": {
+        "faithfulness": {
+          "1": 65,
+          "2": 97,
+          "3": 12,
+          "4": 11,
+          "5": 15
+        },
+        "pedagogical_value": {
+          "1": 79,
+          "2": 107,
+          "3": 9,
+          "4": 5,
+          "5": 0
+        }
+      },
+      "claims": 582,
+      "exact_quotes": 559,
+      "normalised_quotes": 563,
+      "contradicted_claims": 314,
+      "reviews_with_contradicted_claim": 163,
+      "rerequested_reviews": 4,
+      "mean_prompt_tokens": 3257.715,
+      "mean_completion_tokens": 1588.965,
+      "cost_usd": 0.07518612
+    }
+  },
+  "ledger_total_usd": 0.30193481
+}

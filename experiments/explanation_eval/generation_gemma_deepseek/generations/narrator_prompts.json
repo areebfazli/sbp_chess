@@ -1,0 +1,302 @@
+{
+  "source_sha256": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+  "n_cases": 20,
+  "geometric_fact_cases": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "010",
+    "031",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "039"
+  ],
+  "fallback_cases": [
+    "009",
+    "027",
+    "032",
+    "038",
+    "047"
+  ],
+  "distinct_user_prompts": 11,
+  "byte_identical_to_llama_run": true,
+  "prompts": {
+    "001": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played O-O instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why O-O is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "002": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played O-O instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why O-O is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "003": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played O-O instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on e2.\nExplain to a beginner why Nxe5 was avoided and why O-O is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on e2"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "004": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played Bxa6 instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why Bxa6 is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "005": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played Bxf7+ instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why Bxf7+ is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "006": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played O-O instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why O-O is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "007": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played Bxf7+ instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why Bxf7+ is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "009": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Bxf7+ but rejected it (rule: prevent_tactical_blunders) and played O-O instead.\nVerified geometric fact(s): moving the bishop from c4 — playing Bxf7+ loses material for White.\nExplain to a beginner why Bxf7+ was avoided and why O-O is safer.",
+      "facts": {
+        "from": "c4",
+        "mover": "bishop",
+        "me": "White",
+        "facts": []
+      },
+      "fallback_used": true,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "010": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played Bxa6 instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why Bxa6 is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "027": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered h3 but rejected it (rule: prevent_tactical_blunders) and played Na3 instead.\nVerified geometric fact(s): moving the pawn from h2 — playing h3 loses material for White.\nExplain to a beginner why h3 was avoided and why Na3 is safer.",
+      "facts": {
+        "from": "h2",
+        "mover": "pawn",
+        "me": "White",
+        "facts": []
+      },
+      "fallback_used": true,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "031": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played O-O-O instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on e2.\nExplain to a beginner why Nxe5 was avoided and why O-O-O is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on e2"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "032": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Bxf7+ but rejected it (rule: prevent_tactical_blunders) and played None instead.\nVerified geometric fact(s): moving the bishop from c4 — playing Bxf7+ loses material for White.\nExplain to a beginner why Bxf7+ was avoided and why None is safer.",
+      "facts": {
+        "from": "c4",
+        "mover": "bishop",
+        "me": "White",
+        "facts": []
+      },
+      "fallback_used": true,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "033": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Ng5 but rejected it (rule: prevent_tactical_blunders) and played Bf1 instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Ng5 was avoided and why Bf1 is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "034": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Ng5 but rejected it (rule: prevent_tactical_blunders) and played Be2 instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Ng5 was avoided and why Be2 is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "035": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Ng5 but rejected it (rule: prevent_tactical_blunders) and played Bb3 instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on e2.\nExplain to a beginner why Ng5 was avoided and why Bb3 is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on e2"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "036": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played Bxf7+ instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why Bxf7+ is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "037": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Ng5 but rejected it (rule: prevent_tactical_blunders) and played Bf1 instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Ng5 was avoided and why Bf1 is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "038": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Bxf7+ but rejected it (rule: prevent_tactical_blunders) and played O-O instead.\nVerified geometric fact(s): moving the bishop from c4 — playing Bxf7+ loses material for White.\nExplain to a beginner why Bxf7+ was avoided and why O-O is safer.",
+      "facts": {
+        "from": "c4",
+        "mover": "bishop",
+        "me": "White",
+        "facts": []
+      },
+      "fallback_used": true,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "039": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered Nxe5 but rejected it (rule: prevent_tactical_blunders) and played O-O instead.\nVerified geometric fact(s): moving the knight from f3 — the black bishop on g4 would then attack White's queen on d1.\nExplain to a beginner why Nxe5 was avoided and why O-O is safer.",
+      "facts": {
+        "from": "f3",
+        "mover": "knight",
+        "me": "White",
+        "facts": [
+          "the black bishop on g4 would then attack White's queen on d1"
+        ]
+      },
+      "fallback_used": false,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    },
+    "047": {
+      "system": "You are a friendly, expert chess coach explaining to a beginner why an engine avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, diagonals, or files that are not in the facts. Keep it to at most 3 sentences.",
+      "user": "The engine considered h3 but rejected it (rule: prevent_tactical_blunders) and played Na3 instead.\nVerified geometric fact(s): moving the pawn from h2 — playing h3 loses material for White.\nExplain to a beginner why h3 was avoided and why Na3 is safer.",
+      "facts": {
+        "from": "h2",
+        "mover": "pawn",
+        "me": "White",
+        "facts": []
+      },
+      "fallback_used": true,
+      "original_model_name_in_source": "llama-3.3-70b-versatile"
+    }
+  }
+}

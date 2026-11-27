@@ -1,0 +1,19 @@
+{
+  "source_file": "thesis_project/regenerate_final_explanations.py",
+  "source_sha256": "cc451125a6ebba06005008c3d9e8ba06a6480004877109951fa6cc5aaec7ed47",
+  "segments": {
+    "GEN_MODEL": "GEN_MODEL   = \"llama-3.3-70b-versatile\"",
+    "PN": "PN = {chess.PAWN:\"pawn\", chess.KNIGHT:\"knight\", chess.BISHOP:\"bishop\",\n      chess.ROOK:\"rook\", chess.QUEEN:\"queen\", chess.KING:\"king\"}",
+    "compute_facts": "def compute_facts(fen, considered_san):\n    \"\"\"Return verified geometric facts: which friendly high-value piece the considered\n    move newly exposes, and to which enemy slider (a real discovered-attack computation).\"\"\"\n    board = chess.Board(fen)\n    color = board.turn\n    me  = \"White\" if color == chess.WHITE else \"Black\"\n    opp = \"Black\" if color == chess.WHITE else \"White\"\n    try:\n        mv = board.parse_san(considered_san)\n    except Exception:\n        return None\n    from_name = chess.square_name(mv.from_square)\n    mover = board.piece_at(mv.from_square)\n    b2 = board.copy(); b2.push(mv)\n\n    facts = []\n    for sq in chess.SQUARES:\n        p = b2.piece_at(sq)\n        if not (p and p.color == color and p.piece_type in (chess.QUEEN, chess.ROOK, chess.KING)):\n            continue\n        after  = set(b2.attackers(not color, sq))\n        before = set(board.attackers(not color, sq)) if board.piece_at(sq) and board.piece_at(sq).color == color else set()\n        for a in (after - before):\n            ap = b2.piece_at(a)\n            if ap and ap.piece_type in (chess.BISHOP, chess.ROOK, chess.QUEEN):\n                facts.append(f\"the {opp.lower()} {PN[ap.piece_type]} on {chess.square_name(a)} \"\n                             f\"would then attack {me}'s {PN[p.piece_type]} on {chess.square_name(sq)}\")\n    return {\"from\": from_name, \"mover\": PN.get(mover.piece_type, \"piece\") if mover else \"piece\",\n            \"me\": me, \"facts\": facts}",
+    "GEN_SYSTEM": "GEN_SYSTEM = (\"You are a friendly, expert chess coach explaining to a beginner why an engine \"\n              \"avoided a move. Use ONLY the verified facts provided. Do NOT invent squares, pieces, \"\n              \"diagonals, or files that are not in the facts. Keep it to at most 3 sentences.\")",
+    "generate_explanation": "def generate_explanation(row, tr):\n    facts = \"; \".join(tr[\"facts\"]) if tr[\"facts\"] else \\\n        f\"playing {row['Considered Move']} loses material for {tr['me']}\"\n    user = (f\"The engine considered {row['Considered Move']} but rejected it (rule: {row['Blocked By']}) \"\n            f\"and played {row['Selected Move']} instead.\\n\"\n            f\"Verified geometric fact(s): moving the {tr['mover']} from {tr['from']} — {facts}.\\n\"\n            f\"Explain to a beginner why {row['Considered Move']} was avoided and why {row['Selected Move']} is safer.\")\n    return chat(GEN_MODEL, GEN_SYSTEM, user, 0.4)"
+  },
+  "segment_sha256": {
+    "GEN_MODEL": "859e3687a038e42288c7e63983bd8ac8a365366ec405079a21412e35d80e73e4",
+    "PN": "f9fed15b18c7aa625a041bde5e5a4b203db79d8230890b1e4096842295ec1730",
+    "compute_facts": "ebbd6c4bef757c4710e9210ec2fcd8d8ab7ef04d06810941d9b78c116ca0bf0d",
+    "GEN_SYSTEM": "f7ff84bf533548b3902ec3089309bdd346d1df3467e58fada2e084579cb2c9d9",
+    "generate_explanation": "e97a160cb31e273e4363fe599bddd89ec0386cc8adf253b84e9bc6fca2f2c718"
+  },
+  "method": "ast.get_source_segment of top-level definitions; executed in an isolated namespace with `chess` and a capturing stub for `chat`; module main/client never executed"
+}

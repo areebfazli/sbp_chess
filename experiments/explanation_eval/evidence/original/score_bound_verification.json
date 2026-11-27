@@ -1,0 +1,283 @@
+{
+  "uci_log_sha256": "411d69049e08400d021b07f54ab1b94ad46235e6acc0917e369b08f3a56fe5e6",
+  "changed_successor_scores": [
+    {
+      "test_id": "001",
+      "move_role": "selected",
+      "original_cp_white": -48,
+      "raw_bound_marker_side_to_move": "upperbound",
+      "correct_white_bound": "lowerbound",
+      "completed_estimate": {
+        "centipawns_white": -58,
+        "mate_moves_white": null,
+        "depth": 14,
+        "nodes": 79769,
+        "pv_san": [
+          "Qf6",
+          "d3",
+          "h5",
+          "h3",
+          "Bxf3",
+          "Qxf3",
+          "Qxf3",
+          "gxf3",
+          "Bd6",
+          "a4",
+          "Nge7",
+          "Na3",
+          "a6"
+        ],
+        "pv_final_fen": "r3k2r/1pp1npp1/p1nb4/4p2p/P1BpP3/N2P1P1P/1PP2P2/R1B2RK1 w kq - 0 12",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "002",
+      "move_role": "selected",
+      "original_cp_white": 30,
+      "raw_bound_marker_side_to_move": "lowerbound",
+      "correct_white_bound": "upperbound",
+      "completed_estimate": {
+        "centipawns_white": 29,
+        "mate_moves_white": null,
+        "depth": 15,
+        "nodes": 182336,
+        "pv_san": [
+          "Bh5",
+          "d3",
+          "a6",
+          "Bd5",
+          "Bd6",
+          "Bxc6+",
+          "bxc6",
+          "g4",
+          "Bg6",
+          "Nxe5",
+          "Bxe5",
+          "f4",
+          "Bd6",
+          "f5",
+          "Qh4"
+        ],
+        "pv_final_fen": "r3k1nr/2p2ppp/p1pb2b1/5P2/3pP1Pq/3P3P/PPP5/RNBQ1RK1 w kq - 1 14",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "027",
+      "move_role": "considered",
+      "original_cp_white": -13,
+      "raw_bound_marker_side_to_move": "lowerbound",
+      "correct_white_bound": "upperbound",
+      "completed_estimate": {
+        "centipawns_white": -21,
+        "mate_moves_white": null,
+        "depth": 14,
+        "nodes": 103331,
+        "pv_san": [
+          "d5",
+          "Nxd4",
+          "exd4",
+          "d3",
+          "Bd6",
+          "Be2",
+          "Ne7",
+          "Nd2",
+          "O-O",
+          "O-O",
+          "c5",
+          "f4"
+        ],
+        "pv_final_fen": "r1bq1rk1/pp2nppp/3b4/2pp4/3pPP2/3P3P/PPPNB1P1/R1BQ1RK1 b - - 0 10",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "027",
+      "move_role": "selected",
+      "original_cp_white": -76,
+      "raw_bound_marker_side_to_move": "upperbound",
+      "correct_white_bound": "lowerbound",
+      "completed_estimate": {
+        "centipawns_white": -84,
+        "mate_moves_white": null,
+        "depth": 16,
+        "nodes": 174616,
+        "pv_san": [
+          "d5",
+          "exd5",
+          "Bxa3",
+          "bxa3",
+          "Qxd5",
+          "Be2",
+          "Bf5",
+          "Nxd4",
+          "exd4",
+          "Bf3",
+          "Qe5+",
+          "Qe2",
+          "Qxe2+",
+          "Bxe2",
+          "Bxc2"
+        ],
+        "pv_final_fen": "r3k1nr/ppp2ppp/8/8/3p4/P7/P1bPBPPP/R1B1K2R w KQkq - 0 12",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "033",
+      "move_role": "selected",
+      "original_cp_white": -89,
+      "raw_bound_marker_side_to_move": "upperbound",
+      "correct_white_bound": "lowerbound",
+      "completed_estimate": {
+        "centipawns_white": -94,
+        "mate_moves_white": null,
+        "depth": 16,
+        "nodes": 145463,
+        "pv_san": [
+          "Nge7",
+          "d3",
+          "Be6",
+          "Be2",
+          "h6",
+          "a3",
+          "Ng6",
+          "h4",
+          "Be7",
+          "h5",
+          "Nf8",
+          "Nbd2"
+        ],
+        "pv_final_fen": "r2qkn1r/ppp1bpp1/2n1b2p/4p2P/3pP3/P2P1N2/1PPNBPP1/R1BQK2R b - - 2 11",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "037",
+      "move_role": "selected",
+      "original_cp_white": -89,
+      "raw_bound_marker_side_to_move": "upperbound",
+      "correct_white_bound": "lowerbound",
+      "completed_estimate": {
+        "centipawns_white": -94,
+        "mate_moves_white": null,
+        "depth": 16,
+        "nodes": 145463,
+        "pv_san": [
+          "Nge7",
+          "d3",
+          "Be6",
+          "Be2",
+          "h6",
+          "a3",
+          "Ng6",
+          "h4",
+          "Be7",
+          "h5",
+          "Nf8",
+          "Nbd2"
+        ],
+        "pv_final_fen": "r2qkn1r/ppp1bpp1/2n1b2p/4p2P/3pP3/P2P1N2/1PPNBPP1/R1BQK2R b - - 2 11",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "038",
+      "move_role": "considered",
+      "original_cp_white": 61,
+      "raw_bound_marker_side_to_move": "lowerbound",
+      "correct_white_bound": "upperbound",
+      "completed_estimate": {
+        "centipawns_white": 64,
+        "mate_moves_white": null,
+        "depth": 15,
+        "nodes": 137984,
+        "pv_san": [
+          "Kxf7",
+          "Qxg4",
+          "d3",
+          "Nc3",
+          "h6",
+          "Qh5+",
+          "g6",
+          "Qf3+",
+          "Nf6",
+          "Qxd3",
+          "Qxd3",
+          "cxd3",
+          "Rd8",
+          "Rb1"
+        ],
+        "pv_final_fen": "3r1b1r/ppp2k2/2n2npp/4p3/4P3/2NP3N/PP1P1PPP/1RB1K2R b K - 2 12",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "039",
+      "move_role": "selected",
+      "original_cp_white": -48,
+      "raw_bound_marker_side_to_move": "upperbound",
+      "correct_white_bound": "lowerbound",
+      "completed_estimate": {
+        "centipawns_white": -58,
+        "mate_moves_white": null,
+        "depth": 14,
+        "nodes": 79769,
+        "pv_san": [
+          "Qf6",
+          "d3",
+          "h5",
+          "h3",
+          "Bxf3",
+          "Qxf3",
+          "Qxf3",
+          "gxf3",
+          "Bd6",
+          "a4",
+          "Nge7",
+          "Na3",
+          "a6"
+        ],
+        "pv_final_fen": "r3k2r/1pp1npp1/p1nb4/4p2p/P1BpP3/N2P1P1P/1PP2P2/R1B2RK1 w kq - 0 12",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    },
+    {
+      "test_id": "047",
+      "move_role": "selected",
+      "original_cp_white": 44,
+      "raw_bound_marker_side_to_move": "lowerbound",
+      "correct_white_bound": "upperbound",
+      "completed_estimate": {
+        "centipawns_white": 39,
+        "mate_moves_white": null,
+        "depth": 15,
+        "nodes": 120106,
+        "pv_san": [
+          "Bg4",
+          "Be2",
+          "Nc6",
+          "O-O",
+          "e5",
+          "h3",
+          "Bxa3",
+          "hxg4",
+          "Be7",
+          "d4",
+          "exd4",
+          "Re1",
+          "O-O-O",
+          "Bd3",
+          "Bb4",
+          "Rf1"
+        ],
+        "pv_final_fen": "2kr2nr/ppp2ppp/2n5/3q4/1b1p2P1/3B1N2/PPP2PP1/R1BQ1RK1 b - - 5 11",
+        "score_type": "last_completed_non_bound_search_estimate"
+      }
+    }
+  ],
+  "all_candidate_selected_orderings_preserved": true,
+  "scope": "Post-review verification. Original review evidence and ratings were not overwritten. Completed estimates are still finite-search evaluations, not proofs.",
+  "issue": "Original score_bound marker is from side-to-move perspective while centipawns_white is White-relative. For Black-to-move positions, lower/upper bound directions must be reversed."
+}

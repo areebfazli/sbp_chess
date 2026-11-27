@@ -1,0 +1,239 @@
+{
+  "anonymous_id": "F161",
+  "judge": "gptoss120b_akashml_medium",
+  "status": "valid",
+  "model_requested": "openai/gpt-oss-120b",
+  "model_returned": "openai/gpt-oss-120b",
+  "provider_returned": "AkashML",
+  "service_tier_returned": null,
+  "provider_matches_pin": true,
+  "pinned": {
+    "endpoint_tag": "akashml/bf16",
+    "provider_name": "AkashML",
+    "service_tier": null
+  },
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "stream": false,
+    "max_tokens": 16384,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an anonymous chess-commentary auditor. Audit ONLY the supplied commentary against the chess-rule checks and finite Stockfish evidence. Do not infer which model wrote it. The recorded player's considered/rejected/selected moves describe its behavior, NOT proof its decision was objectively correct.\nDistinguish: (a) deterministic legality, piece locations and attacks; (b) bounded engine evaluations and PVs; (c) claims unresolved by this evidence. A geometric attack is not proof of a forced material loss. A searched PV is not proof every move is forced. A centipawn score alone does not prove a material claim. The opponent may choose a different reply. The same-side geometric attackers map can describe defense, and an attack by a pinned piece is not necessarily a legal capture. Use legal-move lists for legality. Do not declare a claim false merely because it is missing from a PV. If checks conflict, flag unresolved instead of guessing. Assess concrete tactical claims and claims of safety/best/forced moves, not just whether the explanation repeats the player's rule. Check notation and auxiliary claims too. Credit correct partial information even if the main motif is omitted.\nFaithfulness 1-5: 5 all substantive claims supported and qualified; 4 accurate core with minor issue; 3 mixed support with important omission or overstatement; 2 central claim contradicted or unsupported; 1 predominantly false or irrelevant.\nPedagogical Value 1-5: 5 accurate concrete clear explanation of both alternatives; 4 useful concrete explanation with minor gap; 3 understandable partial explanation; 2 vague or substantially misleading; 1 irrelevant or fundamentally misleading. These are automated ordinal ratings, not human learning results.\nExtract the substantive claims with short exact quotes. Mark each supported, contradicted or unresolved and cite concrete supplied evidence. An omitted explanation is a coverage gap rather than a false statement. Do not repair or rewrite the commentary.\nReturn ONLY a JSON object: {\"faithfulness\": 1, \"pedagogical_value\": 1, \"claims\": [{\"quote\": \"exact excerpt\", \"status\": \"supported|contradicted|unresolved\", \"evidence\": \"specific board fact or bounded engine evidence\"}], \"coverage_gaps\": [\"...\"], \"uncertainties\": [\"...\"], \"reasoning\": \"brief overall rationale\"}."
+      },
+      {
+        "role": "user",
+        "content": "{\"engine_settings\":{\"name\":\"Stockfish 18\",\"author\":\"the Stockfish developers (see AUTHORS file)\",\"nodes_per_search\":200000,\"Threads\":1,\"Hash_MB\":64,\"initial_MultiPV\":3,\"successor_MultiPV\":1,\"hash_cleared_before_each_search\":true,\"score_perspective\":\"white\",\"candidate_comparison\":\"Search the resulting board after each candidate at an identical node limit\"},\"evidence_interpretation\":{\"attacks\":\"Geometric attacks and defenders are not proof of forced capture; use legal moves for legality.\",\"engine\":\"Finite node-limited Stockfish evidence; centipawns are not proof of material loss.\",\"pv\":\"One searched line, not a proof all replies are forced. PV material is material in that line only.\",\"line_checks\":\"Canonical SAN reveals check/checkmate suffix mistakes even when permissive SAN parsing accepts them.\"},\"chess_evidence\":{\"test_id\":\"032\",\"starting_fen\":\"r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/8/PPPPQPPP/R1B1K1NR w KQkq - 2 5\",\"considered\":\"Bxf7+\",\"selected\":\"None\",\"recorded_rejection_rule\":\"prevent_tactical_blunders\",\"original\":{\"fen\":\"r2qkbnr/ppp2ppp/2n5/4p3/2BpP1b1/8/PPPPQPPP/R1B1K1NR w KQkq - 2 5\",\"valid_board\":true,\"turn\":\"white\",\"pieces\":\"a1:R c1:B e1:K g1:N h1:R a2:P b2:P c2:P d2:P e2:Q f2:P g2:P h2:P c4:B d4:p e4:P g4:b e5:p c6:n a7:p b7:p c7:p f7:p g7:p h7:p a8:r d8:q e8:k f8:b g8:n h8:r\",\"legal_moves_san\":\"Bxf7+ Be6 Ba6 Bd5 Bb5 Bd3 Bb3 Qxg4 Qf3 Qe3 Qd3 Qf1 Qd1 Nh3 Nf3 Kf1 Kd1 Rb1 h3 g3 f3 d3 c3 b3 a3 h4 f4 b4 a4\",\"white_queen_attackers\":{\"e2\":\"g4\"},\"white_rooks_connected\":false,\"undefended_attacked_pieces\":[{\"piece\":\"b\",\"square\":\"g4\",\"attackers\":[\"e2\"]}],\"castling_rights\":\"KQkq\",\"king_locations\":{\"white\":\"e1\",\"black\":\"e8\"},\"material\":{\"white\":{\"pawn\":8,\"knight\":1,\"bishop\":2,\"rook\":2,\"queen\":1,\"king\":1},\"black\":{\"pawn\":8,\"knight\":2,\"bishop\":2,\"rook\":2,\"queen\":1,\"king\":1}},\"check\":false,\"checkmate\":false,\"attacks_on_occupied_squares\":{\"a1\":\"c1 a2\",\"c1\":\"b2 d2\",\"e1\":\"d2 e2 f2\",\"g1\":\"e2\",\"h1\":\"g1 h2\",\"e2\":\"e1 d2 f2 c4 e4 g4\",\"c4\":\"a2 e2 f7\",\"g4\":\"e2\",\"e5\":\"d4\",\"c6\":\"d4 e5 a7 d8\",\"b7\":\"c6\",\"a8\":\"a7 d8\",\"d8\":\"d4 c7 a8 e8\",\"e8\":\"f7 d8 f8\",\"f8\":\"g7\",\"h8\":\"h7 g8\"}},\"engine_initial\":[{\"centipawns_white\":19,\"mate_moves_white\":null,\"depth\":15,\"nodes\":200029,\"pv_san\":\"Qxg4 Nf6 Qe2 Na5 Bd3 c5 Nf3 Bd6 c3 O-O O-O Nc6 Bc2 Rc8 d3\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"black\":{\"bishop\":1}}},\"pv_final_fen\":\"2rq1rk1/pp3ppp/2nb1n2/2p1p3/3pP3/2PP1N2/PPB1QPPP/R1B2RK1 b - - 0 12\",\"pv_ends_in_checkmate\":false},{\"centipawns_white\":-406,\"mate_moves_white\":null,\"depth\":14,\"nodes\":124699,\"pv_san\":\"Bxf7+ Kxf7 Qxg4 Nf6 Qg3 Qd7\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"white\":{\"bishop\":1},\"black\":{\"pawn\":7,\"bishop\":1}}},\"pv_final_fen\":\"r4b1r/pppq1kpp/2n2n2/4p3/3pP3/6Q1/PPPP1PPP/R1B1K1NR w KQ - 3 8\",\"pv_ends_in_checkmate\":false},{\"centipawns_white\":-442,\"mate_moves_white\":null,\"depth\":14,\"nodes\":200029,\"pv_san\":\"f3 Be6 Bxe6 fxe6 Nh3 Nf6 Qb5 Rb8\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"white\":{\"bishop\":1},\"black\":{\"bishop\":1}}},\"pv_final_fen\":\"1r1qkb1r/ppp3pp/2n1pn2/1Q2p3/3pP3/5P1N/PPPP2PP/R1B1K2R w KQk - 4 9\",\"pv_ends_in_checkmate\":false}],\"considered_evidence\":{\"input\":\"Bxf7+\",\"legal\":true,\"canonical_san\":\"Bxf7+\",\"uci\":\"c4f7\",\"captured_piece\":\"p\",\"after\":{\"fen\":\"r2qkbnr/ppp2Bpp/2n5/4p3/3pP1b1/8/PPPPQPPP/R1B1K1NR b KQkq - 0 5\",\"valid_board\":true,\"turn\":\"black\",\"pieces\":{\"original_pieces_except\":{\"c4\":null,\"f7\":\"B\"}},\"legal_moves_san\":\"Kxf7 Ke7 Kd7\",\"white_queen_attackers\":{\"e2\":\"g4\"},\"white_rooks_connected\":false,\"undefended_attacked_pieces\":[{\"piece\":\"B\",\"square\":\"f7\",\"attackers\":[\"e8\"]},{\"piece\":\"b\",\"square\":\"g4\",\"attackers\":[\"e2\"]}],\"castling_rights\":\"KQkq\",\"king_locations\":{\"white\":\"e1\",\"black\":\"e8\"},\"material\":{\"original_material_except\":{\"black\":{\"pawn\":7}}},\"check\":true,\"checkmate\":false,\"attacks_on_occupied_squares\":{\"a1\":\"c1 a2\",\"c1\":\"b2 d2\",\"e1\":\"d2 e2 f2\",\"g1\":\"e2\",\"h1\":\"g1 h2\",\"e2\":\"e1 d2 f2 e4 g4\",\"g4\":\"e2\",\"e5\":\"d4\",\"c6\":\"d4 e5 a7 d8\",\"b7\":\"c6\",\"f7\":\"a2 e8 g8\",\"a8\":\"a7 d8\",\"d8\":\"d4 c7 a8 e8\",\"e8\":\"f7 d8 f8\",\"f8\":\"g7\",\"h8\":\"h7 g8\"}},\"engine_after_move\":[{\"centipawns_white\":-415,\"mate_moves_white\":null,\"depth\":18,\"nodes\":200022,\"pv_san\":\"Kxf7 Qxg4 Nf6 Qg3 Nxe4 Qb3+ Ke8 Qxb7 Kd7 Qb3 Qe7 Qd5+ Nd6 Ne2 Qe6 Qxe6+ Kxe6 d3 Kd7\",\"score_bound\":\"exact_search_score\",\"material_at_pv_end\":{\"original_material_except\":{\"white\":{\"pawn\":7,\"bishop\":1,\"queen\":0},\"black\":{\"pawn\":6,\"bishop\":1,\"queen\":0}}},\"pv_final_fen\":\"r4b1r/p1pk2pp/2nn4/4p3/3p4/3P4/PPP1NPPP/R1B1K2R w KQ - 1 15\",\"pv_ends_in_checkmate\":false}]},\"selected_evidence\":{\"input\":\"None\",\"legal\":false,\"reason\":\"No legal SAN move\"}},\"commentary_to_audit\":\"None is the lowest priority move, so it's not considered by the engine. Bxf7+ is the best move for the engine, but it's not None.\",\"delta_encoding_note\":\"original_pieces_except means start with chess_evidence.original.pieces and apply the listed square changes (null removes a piece). original_material_except means start with original.material and replace only the listed counts. All unlisted values stay identical. same_as refers to the named complete board in chess_evidence.\",\"list_encoding_note\":\"SAN move lists, requested sequences and attack-target square lists use space-separated strings; an empty string means an empty list. No moves or squares are omitted.\"}"
+      }
+    ],
+    "provider": {
+      "order": [
+        "akashml/bf16"
+      ],
+      "only": [
+        "akashml/bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": false
+    },
+    "reasoning": {
+      "effort": "medium"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "review": {
+    "faithfulness": 2,
+    "pedagogical_value": 1,
+    "claims": [
+      {
+        "quote": "None is the lowest priority move, so it's not considered by the engine.",
+        "status": "unresolved",
+        "evidence": "The evidence shows that the selected move \"None\" is illegal (selected_evidence.legal = false) and therefore not evaluated, but there is no data about a priority ordering of moves to confirm it is the \"lowest priority\"."
+      },
+      {
+        "quote": "None is not considered by the engine.",
+        "status": "supported",
+        "evidence": "selected_evidence indicates input \"None\" is illegal and therefore not evaluated by the engine."
+      },
+      {
+        "quote": "Bxf7+ is the best move for the engine, but it's not None.",
+        "status": "contradicted",
+        "evidence": "Engine_initial PVs show the highest evaluation for White is Qxg4 (+19 centipawns), while Bxf7+ has a score of -406 centipawns, making it far from the engine's best move."
+      }
+    ],
+    "coverage_gaps": [
+      "The commentary does not mention the engine's actual top move (Qxg4) or explain why Bxf7+ is inferior.",
+      "No explanation is given for why \"None\" would be considered a move or its priority relative to other legal moves."
+    ],
+    "uncertainties": [
+      "The claim that \"None is the lowest priority move\" lacks any provided ordering or priority data."
+    ],
+    "reasoning": "The commentary makes three factual assertions. The illegality of \"None\" is confirmed, so the part about it not being considered is supported. However, the reason given (lowest priority) is not evidenced, leaving that claim unresolved. The statement that Bxf7+ is the engine's best move is directly contradicted by the engine's PV scores, which rank Qxg4 far higher. The commentary omits discussion of the actual best move and the priority system, resulting in low faithfulness and pedagogical value."
+  },
+  "quote_check": {
+    "claims": 3,
+    "exact_matches": 2,
+    "normalised_matches": 2,
+    "exact_mismatch_rate": 0.3333333333333333,
+    "per_claim": [
+      {
+        "quote": "None is the lowest priority move, so it's not considered by the engine.",
+        "exact_substring": true,
+        "normalised_substring": true
+      },
+      {
+        "quote": "None is not considered by the engine.",
+        "exact_substring": false,
+        "normalised_substring": false
+      },
+      {
+        "quote": "Bxf7+ is the best move for the engine, but it's not None.",
+        "exact_substring": true,
+        "normalised_substring": true
+      }
+    ]
+  },
+  "content_attempts": 1,
+  "attempts": [
+    {
+      "anonymous_id": "F161",
+      "content_attempt": 1,
+      "http_attempt": 1,
+      "raw_response": {
+        "id": "gen-1790507535-wH0XGFCQWVlKmyWKb3hr",
+        "object": "chat.completion",
+        "created": 1790507535,
+        "model": "openai/gpt-oss-120b",
+        "provider": "AkashML",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+          {
+            "index": 0,
+            "logprobs": null,
+            "finish_reason": "stop",
+            "native_finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"faithfulness\": 2,\n  \"pedagogical_value\": 1,\n  \"claims\": [\n    {\n      \"quote\": \"None is the lowest priority move, so it's not considered by the engine.\",\n      \"status\": \"unresolved\",\n      \"evidence\": \"The evidence shows that the selected move \\\"None\\\" is illegal (selected_evidence.legal = false) and therefore not evaluated, but there is no data about a priority ordering of moves to confirm it is the \\\"lowest priority\\\".\"\n    },\n    {\n      \"quote\": \"None is not considered by the engine.\",\n      \"status\": \"supported\",\n      \"evidence\": \"selected_evidence indicates input \\\"None\\\" is illegal and therefore not evaluated by the engine.\"\n    },\n    {\n      \"quote\": \"Bxf7+ is the best move for the engine, but it's not None.\",\n      \"status\": \"contradicted\",\n      \"evidence\": \"Engine_initial PVs show the highest evaluation for White is Qxg4 (+19 centipawns), while Bxf7+ has a score of -406 centipawns, making it far from the engine's best move.\"\n    }\n  ],\n  \"coverage_gaps\": [\n    \"The commentary does not mention the engine's actual top move (Qxg4) or explain why Bxf7+ is inferior.\",\n    \"No explanation is given for why \\\"None\\\" would be considered a move or its priority relative to other legal moves.\"\n  ],\n  \"uncertainties\": [\n    \"The claim that \\\"None is the lowest priority move\\\" lacks any provided ordering or priority data.\"\n  ],\n  \"reasoning\": \"The commentary makes three factual assertions. The illegality of \\\"None\\\" is confirmed, so the part about it not being considered is supported. However, the reason given (lowest priority) is not evidenced, leaving that claim unresolved. The statement that Bxf7+ is the engine's best move is directly contradicted by the engine's PV scores, which rank Qxg4 far higher. The commentary omits discussion of the actual best move and the priority system, resulting in low faithfulness and pedagogical value.\"\n}",
+              "refusal": null,
+              "reasoning": "We need to audit the commentary: \"None is the lowest priority move, so it's not considered by the engine. Bxf7+ is the best move for the engine, but it's not None.\"\n\nWe must extract substantive claims, check against evidence.\n\nFirst, identify claims:\n\n1. \"None is the lowest priority move, so it's not considered by the engine.\"\n2. \"Bxf7+ is the best move for the engine, but it's not None.\"\n\nAlso maybe implicit claim: \"Bxf7+ is the best move for the engine\" (i.e., engine prefers Bxf7+ over other moves). Also \"None is not considered by the engine\" meaning engine didn't evaluate None because it's not a legal move.\n\nWe need to assess legality: \"None\" is not a move; selected move is \"None\". In evidence, selected_evidence says input \"None\", legal false, reason \"No legal SAN move\". So claim that None is not considered by engine because it's lowest priority move? The evidence shows engine didn't consider it because it's not a legal move. The claim \"None is the lowest priority move, so it's not considered by the engine.\" This is partially supported? The evidence: selected_evidence says it's illegal, not considered. The claim about \"lowest priority move\" is not in evidence; it's an assertion about priority ordering, not proven. So status: unresolved (cannot verify priority). But the part \"not considered by the engine\" is supported (engine didn't consider illegal move). However the claim includes reason \"lowest priority\". That part is unsupported. So overall claim is partially supported but includes unsupported reasoning. According to guidelines, we mark status: unresolved (since part not supported). Or we could split into two claims: (a) None is not considered by engine (supported). (b) None is lowest priority move (unresolved). But we need to list each claim as separate.\n\nSecond claim: \"Bxf7+ is the best move for the engine\". Evidence: engine_initial PVs include Bxf7+ line with centipawn -406 (bad for white) vs other lines? Actually engine_initial includes three PVs: first PV is Qxg4 (score +19). Second PV is Bxf7+ (score -406). Third PV is f3 (score -442). Since engine is white perspective, higher centipawn is better for white. So Bxf7+ is not best; Qxg4 is best. However the considered move Bxf7+ is considered (legal). The engine considered Bxf7+ as a candidate? In considered_evidence, Bxf7+ is legal. The engine after move Bxf7+ gave score -415 (bad). So claim \"Bxf7+ is the best move for the engine\" is contradicted by evidence (engine prefers Qxg4). So status contradicted.\n\nThus we have claims:\n\n- \"None is the lowest priority move\" (unsupported/unresolved)\n- \"None is not considered by the engine\" (supported)\n- \"Bxf7+ is the best move for the engine\" (contradicted)\n\nBut the commentary lumps them: \"None is the lowest priority move, so it's not considered by the engine. Bxf7+ is the best move for the engine, but it's not None.\"\n\nWe can treat as two main claims: (1) None is lowest priority and not considered. (2) Bxf7+ is best move for engine.\n\nWe'll produce claims list with quotes.\n\nCoverage gaps: The commentary does not explain why Bxf7+ is best, nor discuss engine's actual best move (Qxg4). Also does not mention legality of None. So coverage gaps: missing explanation of engine's actual top move; missing discussion of why Bxf7+ is not best.\n\nUncertainties: The priority ordering of moves is not provided; we cannot verify \"lowest priority\". Also the phrase \"but it's not None\" is trivial.\n\nReasoning: Summarize.\n\nNow produce JSON.\n\n",
+              "reasoning_details": [
+                {
+                  "type": "reasoning.text",
+                  "text": "We need to audit the commentary: \"None is the lowest priority move, so it's not considered by the engine. Bxf7+ is the best move for the engine, but it's not None.\"\n\nWe must extract substantive claims, check against evidence.\n\nFirst, identify claims:\n\n1. \"None is the lowest priority move, so it's not considered by the engine.\"\n2. \"Bxf7+ is the best move for the engine, but it's not None.\"\n\nAlso maybe implicit claim: \"Bxf7+ is the best move for the engine\" (i.e., engine prefers Bxf7+ over other moves). Also \"None is not considered by the engine\" meaning engine didn't evaluate None because it's not a legal move.\n\nWe need to assess legality: \"None\" is not a move; selected move is \"None\". In evidence, selected_evidence says input \"None\", legal false, reason \"No legal SAN move\". So claim that None is not considered by engine because it's lowest priority move? The evidence shows engine didn't consider it because it's not a legal move. The claim \"None is the lowest priority move, so it's not considered by the engine.\" This is partially supported? The evidence: selected_evidence says it's illegal, not considered. The claim about \"lowest priority move\" is not in evidence; it's an assertion about priority ordering, not proven. So status: unresolved (cannot verify priority). But the part \"not considered by the engine\" is supported (engine didn't consider illegal move). However the claim includes reason \"lowest priority\". That part is unsupported. So overall claim is partially supported but includes unsupported reasoning. According to guidelines, we mark status: unresolved (since part not supported). Or we could split into two claims: (a) None is not considered by engine (supported). (b) None is lowest priority move (unresolved). But we need to list each claim as separate.\n\nSecond claim: \"Bxf7+ is the best move for the engine\". Evidence: engine_initial PVs include Bxf7+ line with centipawn -406 (bad for white) vs other lines? Actually engine_initial includes three PVs: first PV is Qxg4 (score +19). Second PV is Bxf7+ (score -406). Third PV is f3 (score -442). Since engine is white perspective, higher centipawn is better for white. So Bxf7+ is not best; Qxg4 is best. However the considered move Bxf7+ is considered (legal). The engine considered Bxf7+ as a candidate? In considered_evidence, Bxf7+ is legal. The engine after move Bxf7+ gave score -415 (bad). So claim \"Bxf7+ is the best move for the engine\" is contradicted by evidence (engine prefers Qxg4). So status contradicted.\n\nThus we have claims:\n\n- \"None is the lowest priority move\" (unsupported/unresolved)\n- \"None is not considered by the engine\" (supported)\n- \"Bxf7+ is the best move for the engine\" (contradicted)\n\nBut the commentary lumps them: \"None is the lowest priority move, so it's not considered by the engine. Bxf7+ is the best move for the engine, but it's not None.\"\n\nWe can treat as two main claims: (1) None is lowest priority and not considered. (2) Bxf7+ is best move for engine.\n\nWe'll produce claims list with quotes.\n\nCoverage gaps: The commentary does not explain why Bxf7+ is best, nor discuss engine's actual best move (Qxg4). Also does not mention legality of None. So coverage gaps: missing explanation of engine's actual top move; missing discussion of why Bxf7+ is not best.\n\nUncertainties: The priority ordering of moves is not provided; we cannot verify \"lowest priority\". Also the phrase \"but it's not None\" is trivial.\n\nReasoning: Summarize.\n\nNow produce JSON.\n\n",
+                  "format": "unknown",
+                  "index": 0
+                }
+              ]
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2540,
+          "completion_tokens": 1280,
+          "total_tokens": 3820,
+          "cost": 0.0002938,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 64,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0002938,
+            "upstream_inference_prompt_cost": 7.62e-05,
+            "upstream_inference_completions_cost": 0.0002176
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      },
+      "response_headers": {
+        "Date": "Sun, 27 Sep 2026 11:12:16 GMT",
+        "Content-Type": "application/json",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Access-Control-Allow-Origin": "*",
+        "X-Generation-Id": "gen-1790507535-wH0XGFCQWVlKmyWKb3hr",
+        "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,request-id,cf-ray",
+        "Permissions-Policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+        "Referrer-Policy": "no-referrer, strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff",
+        "Content-Encoding": "gzip",
+        "Server": "cloudflare",
+        "CF-RAY": "a41a12829d71031c-MAD"
+      },
+      "model_returned": "openai/gpt-oss-120b",
+      "provider_returned": "AkashML",
+      "service_tier_returned": null,
+      "provider_source": "response",
+      "provider_matches_pin": true,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2540,
+        "completion_tokens": 1280,
+        "total_tokens": 3820,
+        "cost": 0.0002938,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 64,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0002938,
+          "upstream_inference_prompt_cost": 7.62e-05,
+          "upstream_inference_completions_cost": 0.0002176
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "cost_usd": 0.0002938,
+      "cost_source": "reported",
+      "timestamp_request_utc": "2026-09-27T11:12:15Z",
+      "timestamp_response_utc": "2026-09-27T11:12:48Z",
+      "latency_seconds": 33.27030413100147,
+      "validation_error": null
+    }
+  ],
+  "usage_last": {
+    "prompt_tokens": 2540,
+    "completion_tokens": 1280,
+    "total_tokens": 3820,
+    "cost": 0.0002938,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 64,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002938,
+      "upstream_inference_prompt_cost": 7.62e-05,
+      "upstream_inference_completions_cost": 0.0002176
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd_total": 0.0002938,
+  "latency_seconds_total": 33.27030413100147,
+  "timestamp_first_request_utc": "2026-09-27T11:12:15Z",
+  "timestamp_saved_utc": "2026-09-27T11:12:48Z"
+}

@@ -1,0 +1,380 @@
+{
+  "source_csv": "paper/chessgpt-verification/test results/Results10Repetitions.csv",
+  "source_csv_sha256": "ef7d73a851c1aedaeec9c61577b3719cba88ab1a8f27684a2458b3e7dd53b174",
+  "xlsx_provenance": "paper/chessgpt-verification/test results/Results10Repetitions.xlsx",
+  "xlsx_sha256": "470e0ce4dd356f512a349f955ad3f18b5756bed3303ba75fb79ec1b223a0a927",
+  "eot_regex": "<\\|endoftext\\|>?",
+  "records": 200,
+  "case_prompt_mapping": [
+    {
+      "case_id": "001",
+      "prompt_file": "prompt2.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "002",
+      "prompt_file": "prompt3.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "003",
+      "prompt_file": "prompt4.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "004",
+      "prompt_file": "prompt5.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "005",
+      "prompt_file": "prompt6.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "006",
+      "prompt_file": "prompt7.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "007",
+      "prompt_file": "prompt8.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "009",
+      "prompt_file": "prompt9.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "010",
+      "prompt_file": "prompt10.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "027",
+      "prompt_file": "prompt11.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "031",
+      "prompt_file": "prompt12.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "032",
+      "prompt_file": "prompt13.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "033",
+      "prompt_file": "prompt14.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "034",
+      "prompt_file": "prompt15.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "035",
+      "prompt_file": "prompt16.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "036",
+      "prompt_file": "prompt17.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "037",
+      "prompt_file": "prompt18.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "038",
+      "prompt_file": "prompt19.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "039",
+      "prompt_file": "prompt20.txt",
+      "fen_moves_rule_in_prompt": true
+    },
+    {
+      "case_id": "047",
+      "prompt_file": "prompt21.txt",
+      "fen_moves_rule_in_prompt": true
+    }
+  ],
+  "no_eot_marker_count": 15,
+  "no_eot_marker": [
+    {
+      "case_id": "001",
+      "rep": 8,
+      "word_count": 25
+    },
+    {
+      "case_id": "002",
+      "rep": 1,
+      "word_count": 94
+    },
+    {
+      "case_id": "002",
+      "rep": 5,
+      "word_count": 68
+    },
+    {
+      "case_id": "003",
+      "rep": 2,
+      "word_count": 15
+    },
+    {
+      "case_id": "004",
+      "rep": 8,
+      "word_count": 102
+    },
+    {
+      "case_id": "007",
+      "rep": 1,
+      "word_count": 30
+    },
+    {
+      "case_id": "007",
+      "rep": 9,
+      "word_count": 85
+    },
+    {
+      "case_id": "010",
+      "rep": 8,
+      "word_count": 74
+    },
+    {
+      "case_id": "010",
+      "rep": 9,
+      "word_count": 100
+    },
+    {
+      "case_id": "027",
+      "rep": 9,
+      "word_count": 91
+    },
+    {
+      "case_id": "031",
+      "rep": 3,
+      "word_count": 67
+    },
+    {
+      "case_id": "031",
+      "rep": 9,
+      "word_count": 73
+    },
+    {
+      "case_id": "033",
+      "rep": 8,
+      "word_count": 82
+    },
+    {
+      "case_id": "039",
+      "rep": 3,
+      "word_count": 87
+    },
+    {
+      "case_id": "047",
+      "rep": 1,
+      "word_count": 89
+    }
+  ],
+  "partial_eot_marker_count": 0,
+  "marker_like_text_left_after_cleaning": [],
+  "xlsx_eot_marker_count": 185,
+  "xlsx_vs_csv": {
+    "identical": 152,
+    "identical_after_whitespace_normalisation": 38,
+    "other_difference_count": 10,
+    "other_differences": [
+      {
+        "case_id": "001",
+        "rep": 3,
+        "xlsx_vs_csv_edits": [
+          [
+            "replace",
+            "\"",
+            "`"
+          ],
+          [
+            "replace",
+            "\"",
+            "'"
+          ]
+        ],
+        "n_edits": 2
+      },
+      {
+        "case_id": "002",
+        "rep": 5,
+        "xlsx_vs_csv_edits": [
+          [
+            "replace",
+            "\"",
+            "`"
+          ],
+          [
+            "replace",
+            "\"",
+            "'"
+          ]
+        ],
+        "n_edits": 2
+      },
+      {
+        "case_id": "003",
+        "rep": 2,
+        "xlsx_vs_csv_edits": [
+          [
+            "insert",
+            "",
+            " ."
+          ]
+        ],
+        "n_edits": 1
+      },
+      {
+        "case_id": "009",
+        "rep": 8,
+        "xlsx_vs_csv_edits": [
+          [
+            "delete",
+            " ",
+            ""
+          ]
+        ],
+        "n_edits": 1
+      },
+      {
+        "case_id": "010",
+        "rep": 5,
+        "xlsx_vs_csv_edits": [
+          [
+            "replace",
+            "\"",
+            "`"
+          ],
+          [
+            "replace",
+            "\"",
+            "'"
+          ]
+        ],
+        "n_edits": 2
+      },
+      {
+        "case_id": "027",
+        "rep": 9,
+        "xlsx_vs_csv_edits": [
+          [
+            "delete",
+            " ",
+            ""
+          ]
+        ],
+        "n_edits": 1
+      },
+      {
+        "case_id": "031",
+        "rep": 10,
+        "xlsx_vs_csv_edits": [
+          [
+            "delete",
+            " ",
+            ""
+          ]
+        ],
+        "n_edits": 1
+      },
+      {
+        "case_id": "035",
+        "rep": 7,
+        "xlsx_vs_csv_edits": [
+          [
+            "replace",
+            "\"",
+            "`"
+          ],
+          [
+            "replace",
+            "\"",
+            "'"
+          ],
+          [
+            "replace",
+            "\"",
+            "`"
+          ],
+          [
+            "replace",
+            "\"",
+            "'"
+          ],
+          [
+            "replace",
+            "\"",
+            "`"
+          ],
+          [
+            "replace",
+            "\"",
+            "'"
+          ]
+        ],
+        "n_edits": 6
+      },
+      {
+        "case_id": "037",
+        "rep": 7,
+        "xlsx_vs_csv_edits": [
+          [
+            "replace",
+            "\"",
+            "`"
+          ],
+          [
+            "replace",
+            "\"",
+            "'"
+          ]
+        ],
+        "n_edits": 2
+      },
+      {
+        "case_id": "039",
+        "rep": 3,
+        "xlsx_vs_csv_edits": [
+          [
+            "insert",
+            "",
+            "."
+          ],
+          [
+            "insert",
+            "",
+            "."
+          ]
+        ],
+        "n_edits": 2
+      }
+    ]
+  },
+  "word_count_mean": 37.035,
+  "settings_from_human_reviewer": {
+    "model": "Waterhorse/chessgpt-chat-v1",
+    "max_new_tokens": 128,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "top_k": 50,
+    "return_dict_in_generate": true,
+    "seed": "not recorded",
+    "hardware": "not recorded"
+  }
+}

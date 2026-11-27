@@ -1,0 +1,16 @@
+{
+ "seed": 2026092801,
+ "n_items": 78,
+ "n_main": 68,
+ "n_consistency_check": 10,
+ "rule": "per position: one case (random if merged); per system: random rep; plus 4 non-zero + 6 zero earlier-scored ChessGPT items not in the main set, 032 excluded; shuffled",
+ "source_sha256": {
+  "llama_3_3_70b": "36f0efd9a37b02986c8b7150654a7d3bb74204fa2664e578a9a6355b4dcbd967",
+  "gemma_4_31b": "2db0996e88deba101b1a14d38ae29a74d2d98a312d96403e932369469babc6d9",
+  "deepseek_v4_flash": "a7d54d62c71eb57d727e5cafeb365380b53fea00ec1a1c0fc7b40fb59b7cdace",
+  "chessgpt": "fbf660f49770513308ea042c8fda011e054b56581c2c94524a243ecc1acc3e7c",
+  "human_xlsx": "7999ef55872b2ad95f13f9593cbf3f5fba09b7e1ed88bc7cd245a06770f326bd",
+  "eval_cases": "713e695defb5d008217ea3f1eb9f7e425ede482cdcecc84546039a4f06837577"
+ },
+ "workbook_sha256": "09a1670a8a3266744582efd5245be554810a3a7c6a93338b3cb19a9dda12e6af"
+}
